@@ -53,13 +53,20 @@ export default function ContactForm() {
         <form onSubmit={handleSubmit}>
             
             {/* ⭐ Honeypot Field (Hidden from users) */}
+            {/* The neutral name and ignore flags stop browsers and password managers filling it */}
             <input
                 type="text"
-                name="company"
+                name="hp_check"
                 value={formData.company}
-                onChange={handleChange}
+                onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                 style={{ display: "none" }}
                 autoComplete="off"
+                tabIndex="-1"
+                aria-hidden="true"
+                data-lpignore="true"
+                data-1p-ignore="true"
+                data-bwignore="true"
+                data-form-type="other"
             />
 
             {/* Name */}
@@ -97,9 +104,11 @@ export default function ContactForm() {
             {/* Message */}
             <textarea
                 name="message"
-                placeholder="Tell us about your project or challenge..."
+                placeholder="Message (required): Tell us about your project or challenge..."
+                aria-label="Message (required)"
                 value={formData.message}
                 onChange={handleChange}
+                required
                 rows="4"
                 style={{ ...inputStyle, resize: "none" }}
             />

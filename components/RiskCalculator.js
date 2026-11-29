@@ -7,6 +7,7 @@ export default function RiskCalculator() {
     const [showForm, setShowForm] = useState(false);
     const [showResult, setShowResult] = useState(false);
     const [formData, setFormData] = useState({ name: '', email: '', company: '' });
+    const [sendFailed, setSendFailed] = useState(false);
 
     const questions = [
         "Does your facility have a fully implemented Safety Management System that strictly enforces a Permit to Work (PTW) process for high-risk operations like Work at Height or confined space entry?",
@@ -28,8 +29,9 @@ export default function RiskCalculator() {
     const handleSubmit = async (e) => {
         e.preventDefault();
         // This quietly sends the lead to your existing email system
+        let failed = false;
         try {
-            await fetch('/api/contact', {
+            const res = await fetch('/api/contact', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -39,9 +41,12 @@ export default function RiskCalculator() {
                     message: `NEW LEAD from Calculator! They scored ${score} out of 100.`
                 })
             });
+            failed = !res.ok;
         } catch (err) {
             console.error(err);
+            failed = true;
         }
+        setSendFailed(failed);
         setShowForm(false);
         setShowResult(true);
     };
@@ -74,7 +79,7 @@ export default function RiskCalculator() {
                     <h3 style={{ fontSize: '1.3em', color: '#002B5B', marginBottom: '20px', textAlign: 'center' }}>You're done! Where should we send your Risk Score?</h3>
                     <input type="text" placeholder="Your Name" required value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
                     <input type="email" placeholder="Your Email" required value={formData.email} onChange={(e) => setFormData({...formData, email: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
-                    <input type="text" name="company" placeholder="Company" value={formData.company} onChange={(e) => setFormData({...formData, company: e.target.value})} style={{ display: 'none' }} tabIndex="-1" autoComplete="off" />
+                    <input type="text" name="hp_check" value={formData.company} onChange={(e) => setFormData({...formData, company: e.target.value})} style={{ display: 'none' }} tabIndex="-1" autoComplete="off" aria-hidden="true" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" />
                     <button type="submit" style={{ width: '100%', padding: '15px', fontSize: '1.1em', backgroundColor: '#eab308', color: '#002B5B', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 'bold' }}>Get My Score</button>
                 </form>
             )}
@@ -89,7 +94,13 @@ export default function RiskCalculator() {
                     <p style={{ color: '#555', fontSize: '1.1em', lineHeight: '1.6' }}>
                         {score > 70 ? "Great job! Your facility has a strong safety foundation, but there is always room to optimize." : score > 40 ? "You have some safety measures in place, but critical gaps exist that could expose your facility to risk." : "High Risk Detected. We strongly recommend an immediate consultation to address these compliance and safety gaps."}
                     </p>
-                    <p style={{ marginTop: '20px', color: '#888' }}>We will be in touch shortly to discuss your results.</p>
+                    {sendFailed ? (
+                        <p role="alert" style={{ marginTop: '20px', color: '#b91c1c', fontWeight: 'bold', lineHeight: '1.6' }}>
+                            Your details were not sent, so we have not received them. Please email us at <a href="mailto:chandarsingh@insafetyservices.com" style={{ color: '#b91c1c' }}>chandarsingh@insafetyservices.com</a>.
+                        </p>
+                    ) : (
+                        <p style={{ marginTop: '20px', color: '#888' }}>We will be in touch shortly to discuss your results.</p>
+                    )}
                 </div>
             )}
         </div>

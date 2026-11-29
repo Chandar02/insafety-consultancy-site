@@ -41,7 +41,7 @@ export async function POST(req) {
         }
 
         const body = await req.json();
-        const { name, email, message, company } = body;
+        const { name, email, mobile, message, company } = body;
 
         // HONEYPOT CHECK: If 'company' is filled out, it is a bot.
         // We return success: true so the bot thinks it worked, but we DO NOT send an email.
@@ -60,13 +60,27 @@ export async function POST(req) {
 
         const resend = new Resend(process.env.RESEND_API_KEY);
 
-        await resend.emails.send({
+        const { error } = await resend.emails.send({
             from: "Contact Form <contact@insafetyservices.com>",
             to: process.env.GMAIL_USER,
-            reply_to: email,
+            replyTo: email,
             subject: `New Contact Form Submission from ${name}`,
-            text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+            text: `Name: ${name}\nEmail: ${email}\nMobile: ${mobile || "Not provided"}\n\nMessage:\n${message}`,
         });
+
+        // Resend returns errors instead of throwing them. Log only the error
+        // type and status code, because the error message can contain addresses.
+        if (error) {
+            console.error(
+                "Contact form: email not sent by Resend:",
+                error.name,
+                error.statusCode
+            );
+            return NextResponse.json(
+                { success: false, message: "Your message could not be sent." },
+                { status: 502 }
+            );
+        }
 
         return NextResponse.json({ success: true });
     } catch (error) {
