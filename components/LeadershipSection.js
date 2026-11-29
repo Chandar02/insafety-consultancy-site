@@ -74,7 +74,7 @@ export default function LeadershipSection() {
 }}>
 
                         <img 
-                            src="/Chandar Profile Image.jpg" 
+                            src="/chandar-profile-2026.jpg" 
                             alt="Chandar Profile Image" 
                             style={{ 
                                 width: '100%', 

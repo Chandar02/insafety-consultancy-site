@@ -11,7 +11,7 @@ export default function PersonSchema() {
     "jobTitle": "Founder & Principal Consultant – HSE",
     "description": "Chandarsingh Mehta is a globally recognised HSE leader with 35+ years of international experience in safety consulting, process safety, risk management, and operational resilience. He has advised multinational organisations including UBS, Credit Suisse, Maersk, IBM, and Nokia, and has delivered safety solutions across APAC, EMEA, and India.",
     "url": "https://www.insafetyservices.com/",
-    "image": "https://www.insafetyservices.com/Chandar Profile Image.jpg",
+    "image": "https://www.insafetyservices.com/chandar-profile-2026.jpg",
     "email": "chandarsingh@insafetyservices.com",
     "telephone": "+91-90827-66847",
     "sameAs": [
