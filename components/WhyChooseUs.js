@@ -57,7 +57,7 @@ export default function WhyChooseUs() {
                 className="two-column"
                 style={{ 
                     display: 'grid',
-                    gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))',
+                    gridTemplateColumns: 'repeat(auto-fit, minmax(min(400px, 100%), 1fr))',
                     gap: '30px',
                     maxWidth: '1200px',
                     margin: '0 auto'
