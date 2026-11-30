@@ -567,7 +567,7 @@ export default function MNCDeskPage() {
             maxWidth: "1000px",
             margin: "0 auto",
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(400px, 1fr))",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(400px, 100%), 1fr))",
             gap: "28px",
           }}
         >
