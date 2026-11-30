@@ -119,7 +119,26 @@ export default function MNCDeskPage() {
       {/* =====================
           HERO SECTION
           ===================== */}
+      {/* Phones: leave 32px between the header and the top box. The fixed
+          header is 75px tall and overlaps the page (75 + 32 = 107). Browsers
+          matched by @supports use a sticky header that takes its own space. */}
+      <style>{`
+        @media (max-width: 600px) {
+          .mnc-hero {
+            padding-top: 107px !important;
+            padding-bottom: 32px !important;
+          }
+        }
+        @supports (-moz-appearance: none) or (-webkit-touch-callout: none) {
+          @media (max-width: 600px) {
+            .mnc-hero {
+              padding-top: 32px !important;
+            }
+          }
+        }
+      `}</style>
       <section
+        className="mnc-hero"
         style={{
           backgroundColor: "#1f3e66",
           padding: "130px 5% 70px",
