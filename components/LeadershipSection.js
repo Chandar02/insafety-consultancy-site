@@ -182,10 +182,10 @@ export default function LeadershipSection() {
                     <Image
                         src="/Companies.png"
                         alt="Global brands where our principal consultant has led safety initiatives"
-                        layout="responsive"
-                        width={900}
-                        height={300}
-                        objectFit="contain"
+                        width={4043}
+                        height={559}
+                        style={{ width: '100%', height: 'auto' }}
+                        sizes="(max-width: 900px) 80vw, 850px"
                     />
                 </div>
             </div>
