@@ -631,3 +631,13 @@ h1, h2, h3, h4, h5, h6 {
     /* CTA button */ 
     .contact-button { font-size: 0.9rem; padding: 8px 14px; white-space: nowrap; }
 }
+/* =========================================================
+   VISION & MISSION — ONE COLUMN ON PHONES
+   Kept here so it applies from first load.
+========================================================= */
+@media (max-width: 768px) {
+  #vision-mission .two-column {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+  }
+}

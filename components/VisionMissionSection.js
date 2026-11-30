@@ -132,16 +132,6 @@ export default function VisionMissionSection() {
                     </div>
                 </div>
             </div>
-
-            {/* Responsive Styles */}
-            <style jsx>{`
-                @media (max-width: 768px) {
-                    .two-column {
-                        grid-template-columns: 1fr !important;
-                        gap: 40px !important;
-                    }
-                }
-            `}</style>
         </section>
     );
 }
