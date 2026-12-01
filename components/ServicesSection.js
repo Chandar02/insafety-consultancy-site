@@ -149,7 +149,7 @@ export default function ServicesSection() {
                 {
                     title: 'Fire Prevention and Fire Fighting System Integrity',
                     items: [
-                        'Fire Risk Assessment', 'Fire Suppression System Installation', 'Fire Detection and Alarm Systems', 'Fire Pump Installation and Maintenance', 'Fire Extinguisher Servicing and Inspection', 'Fire Suppression System Upgrades', 'Fire Safety Training', 'Emergency Lighting and Exit Signage', 'Fire Safety Plan Development', 'Fire Alarm Monitoring Services', 'AMC and emergency repairs for fire prevention and firefighting systems', 'Liaisoning with Fire Offices, certifications (Form-A, B etc.)', 'NOCs for legal compliances', 'Fireproofing and Passive Fire Protection', 'Fire Investigation and Analysis', 'Fire Safety Code Compliance', 'Fire Drill and Evacuation Exercises', 'Fire Safety Consultation'
+                        'Fire Risk Assessment', 'Fire Suppression System Installation', 'Fire Detection and Alarm Systems', 'Fire Pump Installation and Maintenance', 'Fire Extinguisher Servicing and Inspection', 'Fire Suppression System Upgrades', 'Fire Safety Training', 'Emergency Lighting and Exit Signage', 'Fire Safety Plan Development', 'Fire Alarm Monitoring Services', 'AMC and emergency repairs for fire prevention and firefighting systems', 'Liaisoning with Fire Offices', 'NOCs for legal compliances', 'Fireproofing and Passive Fire Protection', 'Fire Investigation and Analysis', 'Fire Safety Code Compliance', 'Fire Drill and Evacuation Exercises', 'Fire Safety Consultation'
                     ]
                 },
                 {
