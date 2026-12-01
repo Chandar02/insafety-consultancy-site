@@ -34,9 +34,9 @@ export default function ServicesSection() {
     const servicesData = [
         { 
             title: '1. Strategic Design & Risk Integration',
-            subLine: 'Where leadership intent and design decisions shape long-term risk.',
-            subtitle: 'Core Focus: Building Safety and Resilience into Your Assets and Operations from the Concept and Planning Stages.',
-            summary: `Safety that is designed in is safer, more efficient, and more compliant. Our strategic services ensure that risk is quantified, mitigated, and controlled before construction or implementation begins, reducing costly rework and ensuring long-term sustainability. We focus on the "P" (Plan) stage of your operations to avoid costly risks later.`,
+            subLine: "Where early leadership and design decisions shape long-term risk.",
+            subtitle: "Core Focus: Building safety and resilience into your assets and operations from concept and planning.",
+            summary: "A hazard removed on the drawing board costs far less than one fixed after commissioning. We help you measure the risk and control it before construction or rollout starts, so there's less rework later. This is the \"P\" (Plan) stage.",
             detailedServices: [
                 {
                     title: 'Life Safety Code Design (NFPA-101/NBC)',
@@ -52,12 +52,12 @@ export default function ServicesSection() {
                 },
                 {
                     title: 'Design Safety Review (DSR) & HAZOP Facilitation',
-                    description: 'High-level, dedicated advisory service for concept and pre-design risk reviews. Facilitation of Hazard and Operability (HAZOP) Studies. Safety in Design Workshops.',
+                    description: "Dedicated advice for risk reviews at concept and pre-design stage, Hazard and Operability (HAZOP) study facilitation and Safety in Design workshops.",
                     items: []
                 },
                 {
                     title: 'Warehouse Design for Dangerous Goods',
-                    description: 'Designing a hazardous material warehouse requires careful consideration of safety, compliance, and efficiency.',
+                    description: "A hazardous material warehouse has to be safe, compliant and efficient, and much of that is settled at design stage.",
                     items: [
                         'Hazardous Material Storage Consultation', 'Compliance Assessment', 'Safety Systems Design', 'Material Handling Equipment Selection', 'Emergency Response Planning', 'Environmental Impact Assessment', 'Permitting and Regulatory Compliance', 'Training and Education', 'Security Systems Design', 'Sustainability and Energy Efficiency'
                     ]
@@ -66,9 +66,9 @@ export default function ServicesSection() {
         },
         { 
             title: '2. Compliance Assurance & Operational Systems',
-            subLine: 'Where risk controls, systems, and governance are embedded into daily operations.',
-            subtitle: 'Core Focus: Implementing, Certifying, and Governing Robust HSE Management Systems to Ensure Sustainable Compliance and Continuous Improvement.',
-            summary: `This category moves beyond initial design to focus on the daily execution and long-term sustainability of your safety and risk programs. We provide the systems and assurance necessary to meet regulatory mandates and achieve global standards like ISO certification. We handle the "D" (Do) and "C" (Check) of your safety cycle.`,
+            subLine: "Where risk controls and management systems become part of daily work.",
+            subtitle: "Core Focus: Setting up and running HSE management systems that keep you compliant and keep improving.",
+            summary: "A good design still has to be run well. We help you set up the systems and checks that meet legal duties and support certification to standards such as ISO 45001. This covers the \"D\" (Do) and \"C\" (Check) stages.",
             detailedServices: [
                 {
                     title: 'Sustainable Safety Management System (SMS) Implementation',
@@ -110,9 +110,9 @@ export default function ServicesSection() {
         },
         { 
             title: '3. Emergency & Crisis Resilience',
-            subLine: 'Where organisations prepare for disruption, respond effectively, and recover.',
-            subtitle: 'Core Focus: Preparing for, Managing, and Rapidly Recovering from High-Impact Incidents, Crises, and Disruptions to Protect People, Assets, and Reputation.',
-            summary: `Resilience is the ultimate test of an organization's safety systems. Our services move beyond simple compliance to build a robust framework that ensures rapid response, minimized impact, and swift business continuity following any crisis or emergency. We provide the definitive planning, training, and systems required for the "C" (Check) and "A" (Act) stages.`,
+            subLine: "Where you get ready for disruption, respond to it and recover.",
+            subtitle: "Core Focus: Preparing for and managing serious incidents and crises, then recovering quickly, to protect people, assets and reputation.",
+            summary: "An emergency is when a safety system gets its real test. We help with the plans, training and systems that let you respond fast, limit the damage and get the business going again. This sits in the \"C\" (Check) and \"A\" (Act) stages.",
             detailedServices: [
                 {
                     title: 'Business Continuity & Disaster Recovery Management',
@@ -121,7 +121,7 @@ export default function ServicesSection() {
                     ]
                 },
                 {
-                    title: 'Comprehensive Crisis Management',
+                    title: "Crisis Management",
                     items: [
                         'Risk Assessment and Preparedness', 'Crisis Response and Coordination', 'Crisis Communication and Public Relations', 'Stakeholder Management', 'Media Monitoring and Analysis', 'Incident Investigation and Analysis', 'Training and Simulation Exercises', 'Business Continuity Planning (Crisis focus)', 'Legal and Regulatory Compliance', 'Reputation Management and Recovery'
                     ]
@@ -142,9 +142,9 @@ export default function ServicesSection() {
         },
         { 
             title: '4. Specialized Assets & Technical Services',
-            subLine: 'Where high-risk physical assets and environments are made safe and compliant.',
-            subtitle: 'Core Focus: Ensuring the Safety, Integrity, and Compliance of Complex, High-Risk Physical Assets, Equipment, and Specialized Systems.',
-            summary: `These services provide the specific, in-depth technical expertise required to manage the operational risks associated with specialized infrastructure, machinery, and highly regulated physical environments. We ensure your critical assets are compliant, maintained, and safe for use.`,
+            subLine: "Where high-risk equipment and sites are made safe and compliant.",
+            subtitle: "Core Focus: Safety, integrity and compliance of complex, high-risk assets, equipment and specialised systems.",
+            summary: "Machinery, infrastructure and tightly regulated sites bring risks that need specialist technical knowledge. We help you keep critical assets compliant, maintained and safe to use.",
             detailedServices: [
                 {
                     title: 'Fire Prevention and Fire Fighting System Integrity',
@@ -159,7 +159,7 @@ export default function ServicesSection() {
                     ]
                 },
                 {
-                    title: 'Electrical & Electrical Safety Audits',
+                    title: "Electrical Safety Audits",
                     items: [
                         'Electrical Safety Inspection', 'Code Compliance Evaluation', 'Load Analysis', 'Power Quality Assessment', 'Energy Efficiency Review', 'Emergency Power Systems Evaluation', 'Arc Flash Hazard Analysis', 'Electrical Documentation Review', 'Electrical System Maintenance Assessment', 'Electrical Safety Training'
                     ]
@@ -208,18 +208,18 @@ export default function ServicesSection() {
                 },
                 {
                     title: 'OT/IT Safety & Cyber-Physical Security',
-                    description: 'Risk assessment for operational technology (OT) environments. Security integration of physical systems (CCTV, Access) with IT networks. SCADA/DCS system security review.',
+                    description: "Risk assessment for operational technology (OT) environments, review of how CCTV and access control connect with IT networks, and SCADA/DCS security review.",
                     items: []
                 },
                 {
                     title: 'Fleet & Transportation Safety Management',
                     items: [
-                        'Logistics Risk Assurance: Comprehensive safety and compliance audits for entire vehicle fleets, including maintenance standards, route risk analysis, and telematics integration.',
-                        'Driver Competency & Wellness Programs: Development and delivery of high-impact training and evaluation for driver fitness, competency, and critical fatigue management.',
-                        'Journey Management Planning (JMP): Creation of customized, mandatory protocols for high-risk routes, long-haul operations, and the specialized transport of dangerous or hazardous goods.',
-                        'Vehicle Integrity & Regulatory Compliance: Verification of vehicle maintenance protocols (PUIs, PMs) and assurance of full adherence to all local and international motor carrier safety laws and transportation regulations.'
+                        "Logistics Risk Assurance: Safety and compliance audits across your vehicle fleet, covering maintenance standards, route risk and telematics.",
+                        "Driver Competency & Wellness Programs: Training and assessment on driver fitness and competence, with close attention to fatigue.",
+                        "Journey Management Planning (JMP): Written rules for high-risk routes, long-haul runs and the movement of dangerous or hazardous goods.",
+                        "Vehicle Integrity & Regulatory Compliance: Checks on maintenance routines (PUIs, PMs) against the local and international transport safety rules that apply to you."
                     ],
-                    description: 'Your transportation fleet is the backbone of your supply chain, but it is also one of your highest risk exposures. We provide specialized safety programs to secure your mobile assets, manage road risk, and ensure that every delivery, shipment, or journey is a compliant, efficient, and reliable step in your operations. We turn transportation risk into a reliable asset.'
+                    description: "Your fleet keeps the supply chain moving, and it's often one of your biggest risks. We run safety programmes for vehicles, drivers and journeys so that deliveries arrive safely and within the rules."
                 }
             ]
         },
@@ -231,7 +231,7 @@ export default function ServicesSection() {
                 Services & Solutions
             </h2>
             <p style={{ fontSize: '1.08em', color: '#555', maxWidth: '900px', margin: '0 auto 50px', lineHeight: '1.7' }}>
-    Transforming Your Safety & Risk Lifecycle: The categories below group our HSE services across the full risk lifecycle — from strategy and design to operations and response — aligned with the Plan-Do-Check-Act framework and adapted to how your business actually works.
+    Transforming Your Safety & Risk Lifecycle: we&apos;ve grouped our HSE services below by stage, from strategy and design through to operations and response. The grouping follows Plan-Do-Check-Act, and we adjust it to the way your business works.
 </p>
             {/* Link to the study page */}
             <div style={{ maxWidth: '1000px', margin: '0 auto 40px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '20px', textAlign: 'left', padding: '26px 30px', backgroundColor: primaryColor, borderLeft: `6px solid ${accentColor}`, borderRadius: '8px' }}>
@@ -249,9 +249,9 @@ export default function ServicesSection() {
                 </h2>
                 
                 <div style={{ fontSize: '1.08em', lineHeight: '1.7', color: '#555', marginBottom: '25px' }}>
-                    <p style={{ marginBottom: '12px' }}>We deliver proven safety and risk frameworks — and adapt them to fit how your business actually operates.</p>
-                    <p style={{ marginBottom: '12px' }}>Every engagement begins with understanding your business model, risk exposure, operating realities, and decision environment. Only then do we design and implement HSE solutions that are practical, compliant, and effective.</p>
-                    <p style={{ marginBottom: '0' }}>We work across the full risk journey — from intent, to translation, to impact.</p>
+                    <p style={{ marginBottom: '12px' }}>We use proven safety and risk methods, then adapt them to the way your business really operates.</p>
+                    <p style={{ marginBottom: '12px' }}>Before suggesting anything, we learn your business model, risk exposure, day-to-day realities and how decisions are made. After that we design and put in place HSE measures that are practical, compliant and effective.</p>
+                    <p style={{ marginBottom: '0' }}>The work runs from intent, through translation, to impact.</p>
                 </div>
 
                 {/* 3-Line Emphasis Block */}
@@ -274,7 +274,7 @@ export default function ServicesSection() {
                 </div>
 
                 <p style={{ fontSize: '1.08em', lineHeight: '1.7', color: '#555', margin: '0' }}>
-                    Our role is to connect all three — so risk is understood, controlled, and managed where it is created and where it is experienced.
+                    Our job is to join up all three, so a good decision at the top still means something on site.
                 </p>
             </div>
 
@@ -361,7 +361,7 @@ export default function ServicesSection() {
                 textAlign: 'center'
             }}>
                 <p style={{ fontSize: '1.08em', lineHeight: '1.7', color: '#555', margin: '0', fontWeight: '500' }}>
-                    No two organisations receive the same solution. All services are tailored based on business context, risk profile, workforce realities, and regulatory environment.
+                    Your business isn&apos;t quite like anyone else&apos;s. We shape each service around what you do, the risks you carry, your people and the rules you work under.
                 </p>
             </div>
         </section>

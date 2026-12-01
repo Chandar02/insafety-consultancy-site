@@ -38,8 +38,8 @@ export default function ContactFooter() {
                         marginBottom: '25px',
                         lineHeight: '1.6'
                     }}>
-                        We provide strategic HSE expertise across the globe, ensuring
-                        <span style={{ fontWeight: 'bold', color: yellowAccent }}> safety is built-in, not bolted on.</span>
+                        We offer HSE advice to clients around the world, with
+                        <span style={{ fontWeight: 'bold', color: yellowAccent }}> safety built in from the start.</span>
                     </p>
 
                     <p style={{ fontWeight: 'bold', color: yellowAccent, marginBottom: '8px', fontSize: '1.02em' }}>
@@ -64,7 +64,7 @@ export default function ContactFooter() {
                 {/* Column 3: Direct Contact & Compliance */}
                 <div>
                     <h3 style={{ fontSize: '1.5em', marginBottom: '15px', color: whiteText, borderBottom: `2px solid ${yellowAccent}`, paddingBottom: '8px' }}>
-                        Contact US
+                        Contact Us
                     </h3>
                     <p style={{ margin: '10px 0', color: whiteText, fontSize: '1.02em', lineHeight: '1.6' }}>
                         <span style={{ fontWeight: 'bold', color: whiteText, marginRight: '5px' }}>Email:</span>

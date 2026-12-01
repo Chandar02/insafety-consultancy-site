@@ -33,7 +33,7 @@ export const FAQS = [
   },
   {
     q: "What is behavioural safety (BBS) training and does InSafety Services provide it in India?",
-    a: "Behavioural Based Safety (BBS) training is a structured approach to identifying and changing unsafe behaviours in the workplace through observation, feedback, and reinforcement. InSafety Services delivers BBS programmes, safety culture transformation, and safety leadership coaching across Indian industries, incorporating frameworks such as the cultural maturity model, Just Culture, and mindspace-based behavioural change strategies. Training is available in English, Hindi, and Marathi.",
+    a: "Behavioural Based Safety (BBS) training helps people notice unsafe behaviour at work and change it through observation, feedback and reinforcement. We deliver BBS programmes across Indian industries, along with safety culture work and coaching for leaders. The methods draw on a cultural maturity model, Just Culture and mindspace-based ideas about what shapes behaviour. Training is available in English, Hindi and Marathi.",
   },
   {
     q: "What is a Business Continuity Plan (BCP) and who needs one in India?",

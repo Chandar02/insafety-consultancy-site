@@ -26,17 +26,15 @@ export default function HeroSection() {
                 </h1>
                 <div className="hero-subtitle">
                     <p>
-                        At <strong>InSafety Services</strong>, we help you translate intent into
-                        execution across the entire lifecycle of design, projects, and operations.
+                        At <strong>InSafety Services</strong>, we help you turn good safety intentions
+                        into things that happen on site, whether you&apos;re designing a facility,
+                        building it or running it.
                     </p>
                     <p>
-                        Led by industry veteran{" "}
-                        <strong>Chandarsingh Mehta (35+ years of global experience)</strong>, we
-                        deliver pragmatic{" "}
-                        <strong>
-                            HSE (Health, Safety and Environment)
-                        </strong>{" "}
-                        solutions designed to meet the unique challenges of any landscape.
+                        <strong>Chandarsingh Mehta (35+ years of global experience)</strong>{" "}
+                        leads the work. You get practical{" "}
+                        <strong>HSE (Health, Safety and Environment)</strong>{" "}
+                        advice that fits the way your site runs.
                     </p>
                     <p style={{ fontWeight: 600 }}>
                         We bring safety solutions that actually work on the ground.

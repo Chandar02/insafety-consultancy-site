@@ -48,7 +48,7 @@ const DetailedIndustryList = ({ items, note }) => (
 const industriesData = [
     {
         title: '1. High-Hazard & Highly Regulated Industries',
-        subtitle: 'Top priority section',
+        subtitle: "Where one failure can have severe consequences",
         industries: [
             'Oil & Gas (Upstream, Midstream, Downstream)',
             'Petrochemical Refineries & Distillation Units',
@@ -71,7 +71,7 @@ const industriesData = [
             'Ports, Shipyards & Terminals',
             'Educational Campuses & Institutional Buildings'
         ],
-        note: 'Life Safety Code (NFPA 101 / NBC) applied at design, retrofit, audit, and compliance stages.'
+        note: "We apply the Life Safety Code (NFPA 101) and the NBC at design, retrofit, audit and compliance stages."
     },
     {
         title: '3. Manufacturing, Warehousing & Supply Chain',
@@ -142,16 +142,16 @@ export default function IndustriesSection() {
             {/* Intro Paragraphs */}
             <div style={{ maxWidth: '950px', margin: '0 auto 15px' }}>
                 <p style={{ fontSize: '1.08em', color: '#555', lineHeight: '1.7', marginBottom: '12px' }}>
-                    We support organisations across diverse industries by addressing risk where it is created, managed, and experienced — from leadership intent and regulatory obligations to frontline operations and emergency response.
+                    Risk gets created in boardrooms and design offices as much as on the shop floor. We work wherever it sits, from leadership decisions and legal duties to daily operations and emergency response.
                 </p>
                 <p style={{ fontSize: '1.08em', color: '#555', lineHeight: '1.7', marginBottom: '0' }}>
-                    Our HSE solutions span the full business and risk lifecycle, combining proven frameworks with customised execution aligned to each industry's operating reality.
+                    The methods are proven ones. How we apply them depends on the way your industry really works.
                 </p>
             </div>
             
             {/* Sub-line */}
             <p style={{ fontSize: '0.98em', color: '#777', fontStyle: 'italic', maxWidth: '900px', margin: '20px auto 50px', lineHeight: '1.6' }}>
-                Industries are grouped by risk environment and asset complexity, not just sector labels.
+                We&apos;ve grouped these by type of risk and complexity of assets, so sector names only tell part of the story.
             </p>
 
             {/* NEW GRID LAYOUT REPLACING ACCORDIONS */}
@@ -196,7 +196,7 @@ export default function IndustriesSection() {
                 textAlign: 'center'
             }}>
                 <p style={{ fontSize: '1.08em', lineHeight: '1.7', color: '#555', margin: '0', fontWeight: '500' }}>
-                    If your industry is not listed, our risk-led HSE principles remain fully applicable — every engagement begins with understanding your business, risk exposure, and operating context.
+                    Can&apos;t see your industry here? The same risk-led approach still applies. We start by understanding your business, what could go wrong and the setting you work in.
                 </p>
             </div>
         </section>

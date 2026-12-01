@@ -7,28 +7,28 @@ const lightBgColor = '#e9f1fa';
 
 const cardData = [
     {
-        title: 'Unmatched Global Expertise & Leadership',
+        title: "Experience Across High-Risk Industries",
         description:
-            "InSafety Services is founded and led by Mr. Chandarsingh Mehta, a global HSE leader with over 35 years of experience across high-risk, highly regulated, and operationally complex environments. Our leadership experience spans strategy, design, operations, crisis response, and regulatory engagement — ensuring decisions made at the top translate into protection where work actually happens.",
+            "Mr. Chandarsingh Mehta founded InSafety Services and leads it. He brings over 35 years of experience in high-risk and tightly regulated operations, covering strategy, design, operations, crisis response and dealings with regulators. That helps decisions taken at the top turn into protection where the work is done.",
     },
     {
-        title: 'Strategic Integration: Safety is Built-In, Not Bolted On',
+        title: "Safety Built In From the Start",
         description:
-            "We embed safety and risk at the earliest possible stage — strategy, policy, and design — while remaining equally effective in operational, corrective, and post-incident environments. From concept and planning to governance, operations, and audits, our approach reduces systemic risk, avoids costly rework, and strengthens long-term resilience.",
+            "We like to get involved while strategy, policy and design can still change, because that's the easiest time to remove a risk. We're also useful once a site is running, or after something has gone wrong. From concept to audit, the aim is fewer weak points in the system and less expensive rework.",
     },
     {
-        title: 'Standard Where Required. Customised Where It Matters.',
+        title: "Standard Methods, Fitted to You",
         description:
-            "We deliver proven, industry-accepted HSE frameworks — and tailor their depth, focus, and execution to your business, risk profile, and operating reality. Whether implementing standard compliance programs or designing bespoke risk controls, our solutions are practical, scalable, and grounded in how work is actually performed.",
+            "We use accepted HSE frameworks and decide how deep to take them based on your business and its risks. Some jobs need a standard compliance programme. Others need controls designed from scratch. Either way, the result has to be practical and based on how the work is really done.",
     },
     {
-        title: 'Direct Impact on Business & Risk Outcomes',
+        title: "What It Does for Your Business",
         description: null,
         listItems: [
-            'Reducing high-consequence safety and operational risks',
-            'Protecting people, assets, and business continuity',
-            'Improving operational efficiency and decision quality',
-            'Strengthening credibility with regulators, clients, and stakeholders'
+            "Cut serious safety and operational risks",
+            "Protect people and assets, and keep the business running",
+            "Run operations better and make sounder decisions",
+            "Earn more confidence from regulators and clients"
         ]
     },
 ];
@@ -44,10 +44,10 @@ export default function WhyChooseUs() {
                 </h2>
                 <div style={{ maxWidth: '900px', margin: '0 auto' }}>
                     <p style={{ fontSize: '1.08em', color: '#555', lineHeight: '1.7', marginBottom: '12px' }}>
-                        Choosing a safety partner is not just about compliance — it is about how risk is understood, designed out, managed, and controlled across your business.
+                        Meeting the law is the minimum. A good safety partner also helps you understand your risks, design out what you can and keep control of the rest.
                     </p>
                     <p style={{ fontSize: '1.08em', color: '#555', lineHeight: '1.7', marginBottom: '0' }}>
-                        Organisations choose InSafety Services because we connect leadership intent, regulatory expectations, and frontline realities into one integrated, risk-led HSE approach.
+                        We connect what your leadership intends, what regulators expect and what happens at the frontline, with the biggest risks first.
                     </p>
                 </div>
             </div>
@@ -106,7 +106,7 @@ export default function WhyChooseUs() {
                                     lineHeight: '1.7', 
                                     marginBottom: '12px' 
                                 }}>
-                                    Our work delivers measurable value by:
+                                    The work is meant to help you:
                                 </p>
                                 <ul style={{ 
                                     margin: '0', 
@@ -141,7 +141,7 @@ export default function WhyChooseUs() {
                     margin: '0',
                     fontWeight: '500'
                 }}>
-                    We operate across the full risk spectrum — from boardroom decisions to frontline execution — ensuring risk is controlled where it is created and where it is experienced.
+                    We work with directors and with the people on the tools. Risk has to be handled at both ends.
                 </p>
             </div>
 

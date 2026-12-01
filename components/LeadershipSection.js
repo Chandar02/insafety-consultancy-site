@@ -15,7 +15,7 @@ const specializations = [
     'Fleet, Transport & Journey Risk Management',
     'Global OHS Strategy & Governance',
     'HSSE Culture & Behavioral Safety Transformation',
-    'Life Safety Code Advisory (NFPA 101 / NBC – Design, Audit & Retrofit)',
+    'Life Safety Code Advisory (NFPA 101 / NBC: Design, Audit & Retrofit)',
     'Regulatory Compliance & Management Systems (ISO 45001, ISO 14001, NFPA, NBC)',
     'Safety by Design / Prevention through Design',
     'Safety Governance for Large Infrastructure & Capital Projects',
@@ -43,7 +43,7 @@ export default function LeadershipSection() {
             </h2>
             <p style={{ fontSize: '1.15em', marginBottom: '60px', color: secondaryTextColor, fontWeight: '500', lineHeight: '1.5' }}>
                 Chandarsingh Mehta<br/>
-                Founder & Principal Consultant – Risk-Led HSE Transformation
+                Founder & Principal Consultant, InSafety Services
             </p>
 
             {/* MAIN CONTENT GRID */}
@@ -86,16 +86,16 @@ export default function LeadershipSection() {
                     </div>
 
                     <p style={{ lineHeight: '1.7', color: '#555', marginBottom: '18px', fontSize: '1.05em' }}>
-                        A globally recognized HSE leader, Chandarsingh Mehta has led enterprise-wide safety, risk, and operational resilience transformations across highly regulated and high-risk industries.
+                        Chandarsingh Mehta has led company-wide changes in safety, risk and operational resilience in high-risk and tightly regulated industries.
                     </p>
                     <p style={{ lineHeight: '1.7', color: '#555', marginBottom: '18px', fontSize: '1.05em' }}>
-                        Over a <strong>35+ year international career</strong>, he has advised and led safety programs for multinational organizations including <strong>UBS, Credit Suisse, Maersk, IBM, Nokia</strong>, and leading manufacturing, logistics, chemical, and infrastructure enterprises.
+                        In an international career of <strong>35+ years</strong>, he has held HSE roles at <strong>UBS, Credit Suisse, Maersk, IBM and Nokia</strong>. His work has also taken in manufacturing, logistics, chemical and infrastructure businesses.
                     </p>
                     <p style={{ lineHeight: '1.7', color: '#555', marginBottom: '18px', fontSize: '1.05em' }}>
-                        His experience spans strategy, design, operations, crisis response, and regulatory engagement—ensuring leadership decisions translate into real risk reduction where work is actually performed.
+                        He has worked on strategy, design, operations, crisis response and dealings with regulators. What counts is whether a leadership decision lowers risk where the work is actually done.
                     </p>
                     <p style={{ lineHeight: '1.7', color: '#555', marginBottom: '0', fontSize: '1.05em' }}>
-                        His work across <strong>APAC, EMEA, and global markets</strong> delivers solutions that perform consistently across regulatory, cultural, and operational environments.
+                        His work across <strong>APAC, EMEA and global markets</strong> has had to hold up under different regulators, cultures and ways of working.
                     </p>
                 </div>
 
@@ -141,7 +141,7 @@ export default function LeadershipSection() {
                         borderTop: `1px solid #e0e0e0`,
                         fontWeight: '500'
                     }}>
-                        Expertise spanning strategic intent, system translation, and frontline execution across the full risk lifecycle.
+                        That experience runs from setting direction, through building systems, to what happens at the frontline.
                     </p>
                 </div>
             </div>

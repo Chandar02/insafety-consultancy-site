@@ -9,7 +9,7 @@ export default function PersonSchema() {
     "name": "Chandarsingh Mehta",
     "alternateName": "Chandar Mehta",
     "jobTitle": "Founder & Principal Consultant – HSE",
-    "description": "Chandarsingh Mehta is an HSE consultant with more than 35 years of experience in safety, process safety, risk management and business resilience. He has worked with multinational organisations in banking, shipping, technology, chemicals and heavy industry across APAC, EMEA and India.",
+    "description": "Chandarsingh Mehta is an HSE consultant with more than 35 years of experience in safety, process safety, risk management and business resilience. He has held HSE roles at UBS, Credit Suisse, Maersk, IBM and Nokia, and has worked with multinational organisations in banking, shipping, technology, chemicals and heavy industry across APAC, EMEA and India.",
     "url": "https://www.insafetyservices.com/",
     "image": "https://www.insafetyservices.com/chandar-profile-2026.jpg",
     "email": "chandarsingh@insafetyservices.com",

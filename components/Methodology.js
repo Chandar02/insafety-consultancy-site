@@ -9,7 +9,7 @@ const methodologySteps = [
         letter: 'P',
         title: 'P: Strategic Plan & Design',
         coreFocus: 'Risk is Designed Out Early',
-        description: "We integrate safety and risk into your project's DNA, assessing exposure from concept through detailed design and early decision-making. This approach reduces high-consequence risk, ensures regulatory compliance, and prevents costly retrofits later.",
+        description: "We look at safety and risk from the first concept through to detailed design, while changes are still easy to make. That lowers the chance of serious events, helps you meet legal requirements and avoids expensive retrofits.",
         keyServices: 'Safety by Design, Life Safety Code (NFPA-101 and NBC) Design & Audit, Risk Management (QRA & HAZOP), Process Safety Management (PSM).',
         bgColor: '#e3f2fd',
         // NEW: Professional Clipboard/Blueprint Icon
@@ -27,7 +27,7 @@ const methodologySteps = [
         letter: 'D',
         title: 'D: Execute & Implement',
         coreFocus: 'Translating Risk Controls into Daily Operations',
-        description: "We implement HSE management systems, procedures, supervision models, and training that translate strategy into consistent operational practice — across employees, contractors, and transport operations.",
+        description: "This is where plans meet the job. We put in management systems, procedures, supervision and training that your employees, contractors and transport teams can follow.",
         keyServices: 'Safety Management System (SMS), Permit to Work System (PTW), Work at Height, Transportation Safety.',
         bgColor: '#cfe8fc',
         // NEW: Professional Gears/Execution Icon
@@ -42,7 +42,7 @@ const methodologySteps = [
         letter: 'C',
         title: 'C: Audit & Check Assurance',
         coreFocus: 'Risk Assurance & Performance Verification',
-        description: "We verify that risk controls are working as intended through audits, inspections, performance benchmarking, and incident analysis across sites, assets, and operations.",
+        description: "Are the controls doing their job? We find out through audits, inspections, benchmarking and a close look at incidents across your sites, assets and operations.",
         keyServices: 'Safety Audits, Incident Management, Performance Benchmarking.',
         bgColor: '#b2d9ff',
         // NEW: Professional Audit/Checklist Icon
@@ -57,7 +57,7 @@ const methodologySteps = [
         letter: 'A',
         title: 'A: Act for Continuous Improvement',
         coreFocus: 'Resilience, Recovery & Learning',
-        description: "We strengthen organisational resilience by converting incidents, audits, and disruptions into system improvements — ensuring rapid recovery, stronger controls, and sustained risk reduction.",
+        description: "Incidents, audits and disruptions all teach something. We turn those lessons into changes, so you recover faster, tighten your controls and keep risk down.",
         keyServices: 'Safety Leadership, Cultural Transformation, Training & Education, Emergency & Crisis Management.',
         bgColor: '#94c8ff',
         // NEW: Professional Refresh/Continuous Improvement Icon
@@ -81,10 +81,10 @@ export default function Methodology() {
                     Our Strategic Methodology
                 </h2>
                 <p style={{ fontSize: '1.15em', color: '#555', fontWeight: '500', margin: '0 auto 10px', maxWidth: '900px', lineHeight: '1.6' }}>
-                    A Risk-Led, End-to-End Approach to HSE Transformation
+                    A risk-led approach built on the Plan, Do, Check, Act cycle
                 </p>
                 <p style={{ fontSize: '1.08em', color: '#666', margin: '0 auto', maxWidth: '900px', lineHeight: '1.7' }}>
-                    From leadership intent and design decisions to frontline execution, incident response, and continuous improvement.
+                    It runs from leadership and design decisions through site work and incident response, then feeds what you learn back in.
                 </p>
             </div>
             
@@ -186,7 +186,7 @@ export default function Methodology() {
                     margin: '0',
                     fontWeight: '500'
                 }}>
-                    This methodology allows us to operate across the full risk spectrum — from boardroom decisions to frontline exposure — managing risk where it is created and where it is experienced.
+                    None of this should stay on paper. Each stage has to show up in the way work gets done.
                 </p>
             </div>
         </section>

@@ -45,17 +45,10 @@ export default function VisionMissionSection() {
                         color: '#333',
                         fontWeight: '300',
                     }}>
-                        <p style={{ marginBottom: '6px' }}>Our core philosophy is simple.</p>
-                        <p style={{ marginBottom: '6px' }}><strong>Safety is built in, not bolted on.</strong></p>
-                        <p style={{ marginBottom: '6px' }}>We support organisations at every life-cycle stage.</p>
-                        <p style={{ marginBottom: '6px' }}>But our strength lies upstream.</p>
-                        <p style={{ marginBottom: '6px' }}>Early decisions shape long-term risk.</p>
-                        <p style={{ marginBottom: '6px', color: '#1a1a1a' }}>Design determines outcomes.</p>
-<p style={{ marginBottom: '6px' }}>This approach builds resilience.</p>
-<p style={{ marginBottom: '16px' }}>Protecting people, assets, and reputation.</p>
-
-<p style={{ marginBottom: '6px', fontWeight: '700' }}>There is no one-size-fits-all solution in safety.</p>
-<p style={{ marginBottom: '0' }}>Each solution is designed only after understanding your operations, risks, and decision context.</p>                    </div>
+                        <p style={{ marginBottom: '16px' }}><strong>Safety works best when it&apos;s built in from the start.</strong></p>
+                        <p style={{ marginBottom: '16px' }}>We can help at any stage of a project or a plant&apos;s life, though we&apos;re most useful early on. Choices made at design stage settle much of the risk you&apos;ll live with later. Get them right and you protect your people, assets and reputation.</p>
+                        <p style={{ marginBottom: '6px', fontWeight: '700' }}>No two sites are the same.</p>
+                        <p style={{ marginBottom: '0' }}>So we first learn how you operate, where your risks sit and how decisions get made. Then we suggest what to do.</p>                    </div>
                 </div>
 
                 {/* Right Column: Vision and Mission Boxes */}
@@ -90,9 +83,9 @@ export default function VisionMissionSection() {
                                 margin: '0',
                             }}
                         >
-                            To be the trusted partner in helping organisations achieve
-                            enduring operational safety, environmental stewardship,
-                            and human wellbeing.
+                            To be the partner organisations trust to keep their operations
+                            safe, look after the environment and protect people&apos;s wellbeing
+                            over the long run.
                         </p>
                     </div>
 
@@ -125,9 +118,9 @@ export default function VisionMissionSection() {
                                 margin: '0',
                             }}
                         >
-                            To deliver integrated, practical, and forward-looking
-                            HSE solutions that strengthen business performance and
-                            safeguard stakeholder trust.
+                            To give practical, joined-up HSE advice that looks ahead, helps
+                            your business perform and keeps the trust of the people who
+                            depend on it.
                         </p>
                     </div>
                 </div>
