@@ -191,9 +191,9 @@ export default function MajorHazardRiskStudiesPage() {
           <p>Deliverables are the worksheets, an action register and the report, followed by action closure follow-up.</p>
           <h3>Experience behind it</h3>
           <p>
-            Chairing studies across 155 P&amp;IDs over six months at an integrated steel complex. An inorganic chemical
-            plant with exothermic batch reactions, studied in full. A five-product pharmaceutical API study. Studies
-            on cryogenic gas installations, too.
+            Experience includes chairing studies across 155 P&amp;IDs over six months at an integrated steel complex.
+            It also covers an entire inorganic chemical plant with exothermic batch reactions and a five-product
+            pharmaceutical API study, plus leading studies on cryogenic gas installations.
           </p>
         </section>
 
@@ -256,8 +256,8 @@ export default function MajorHazardRiskStudiesPage() {
           <h2>Hazardous area classification (HAC)</h2>
           <p>
             Places where flammable gas or vapour may be present are divided into zones, so that electrical equipment
-            can be selected to suit. We follow IS 5572 and IEC 60079-10-1. You get a release source schedule and zone
-            drawings.
+            can be selected to suit. For gases and vapours we follow IS 5572 and IEC 60079-10-1. You get a release
+            source schedule and zone drawings.
           </p>
           <p>
             In India, PESO is usually what drives this work. Electrical equipment used in hazardous areas covered by the
@@ -271,7 +271,8 @@ export default function MajorHazardRiskStudiesPage() {
           <h2>Major accident hazard (MAH) safety report</h2>
           <p>
             This applies to sites whose hazardous chemicals reach the legal threshold quantities, under the MSIHC
-            Rules, 1989 and, in Maharashtra, the 2003 major accident hazard rules.
+            Rules, 1989 and, in Maharashtra, the Maharashtra Factories (Control of Industrial Major Accident Hazards)
+            Rules, 2003.
           </p>
           <p>We prepare the report and its supporting studies. The occupier submits it.</p>
         </section>

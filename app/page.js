@@ -37,7 +37,7 @@ export default function Home() {
         {/* SECTION 2 – Services */}
         <section id="services" aria-label="HSE Services">
           <ServicesSection />
-          <p style={{ textAlign: 'center', padding: '10px 5% 40px' }}>
+          <p style={{ textAlign: 'center', marginTop: '-50px', padding: '0 5% 50px', backgroundColor: '#f4f7fa', position: 'relative' }}>
             <a href="/major-hazard-risk-studies" style={{ color: '#1f3e66', fontWeight: 700 }}>
               HAZOP, QRA and process safety studies: see what each one covers
             </a>
