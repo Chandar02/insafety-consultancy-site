@@ -79,6 +79,12 @@ export default function Home() {
             Common questions from EHS heads, operations leaders, procurement teams and multinational corporations operating in India.
           </p>
 
+          {/* The sign shows + when an answer is closed and − when it is open */}
+          <style>{`
+            #faq .faq-icon::after { content: '+'; }
+            #faq details[open] .faq-icon::after { content: '−'; }
+          `}</style>
+
           {FAQS.map(({ q, a }, i) => (
             <details
               key={i}
@@ -100,7 +106,7 @@ export default function Home() {
                 }}
               >
                 {q}
-                <span style={{ fontSize: '1.4em', color: '#4a7dbf', marginLeft: '12px', flexShrink: 0 }}>+</span>
+                <span className="faq-icon" aria-hidden="true" style={{ fontSize: '1.4em', color: '#4a7dbf', marginLeft: '12px', flexShrink: 0 }} />
               </summary>
               <p style={{ marginTop: '12px', color: '#444', lineHeight: '1.8', fontSize: '0.97em' }}>
                 {a}
