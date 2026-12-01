@@ -133,6 +133,7 @@ export const metadata = {
 import "./globals.css";
 import Header from "../components/Header";
 import GoogleAnalytics from "../components/GoogleAnalytics";
+import BackToTop from "../components/BackToTop";
 
 /* ============================
    STRUCTURED DATA
@@ -158,6 +159,7 @@ export default function RootLayout({ children }) {
         <main style={{ margin: 0, padding: 0 }}>
           {children}
         </main>
+        <BackToTop />
         <GoogleAnalytics />
       </body>
     </html>
