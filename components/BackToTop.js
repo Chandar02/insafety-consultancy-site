@@ -26,7 +26,7 @@ const css = `
     .back-to-top { top: 4px; right: 60px; }
 }
 @media (min-width: 1280px) {
-    .back-to-top { display: block; right: 1px; bottom: 16px; width: 38px; height: 38px; border-radius: 50%; font-size: 11px; line-height: 1.1; }
+    .back-to-top { display: block; right: 1px; bottom: 16px; width: 38px; height: 38px; border-radius: 50%; font-size: 11px; line-height: 1.1; padding: 0 6px; }
 }
 `;
 
