@@ -233,6 +233,15 @@ export default function ServicesSection() {
             <p style={{ fontSize: '1.08em', color: '#555', maxWidth: '900px', margin: '0 auto 50px', lineHeight: '1.7' }}>
     Transforming Your Safety & Risk Lifecycle: The categories below group our HSE services across the full risk lifecycle — from strategy and design to operations and response — aligned with the Plan-Do-Check-Act framework and adapted to how your business actually works.
 </p>
+            {/* Link to the study page */}
+            <div style={{ maxWidth: '1000px', margin: '0 auto 40px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '20px', textAlign: 'left', padding: '26px 30px', backgroundColor: primaryColor, borderLeft: `6px solid ${accentColor}`, borderRadius: '8px' }}>
+                <div style={{ flex: '1 1 320px', minWidth: 0 }}>
+                    <h3 style={{ color: '#ffffff', fontSize: '1.35em', marginBottom: '8px' }}>HAZOP, QRA and Process Safety Studies</h3>
+                    <p style={{ color: '#e3ebf6', lineHeight: '1.6', margin: 0 }}>HAZOP, QRA, LOPA or something else? Start with the question your plant needs answered.</p>
+                </div>
+                <a href="/major-hazard-risk-studies" className="cta-btn">Find the study you need</a>
+            </div>
+
             {/* NEW: How We Work Section */}
             <div style={{ maxWidth: '1000px', margin: '0 auto 60px', textAlign: 'left', padding: '30px', backgroundColor: 'white', borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
                 <h2 style={{ fontSize: '2em', color: primaryColor, marginBottom: '20px' }}>

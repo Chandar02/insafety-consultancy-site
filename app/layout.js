@@ -139,7 +139,6 @@ import GoogleAnalytics from "../components/GoogleAnalytics";
    ============================ */
 import OrganizationSchema from "../components/schema/OrganizationSchema";
 import PersonSchema from "../components/schema/PersonSchema";
-import FAQSchema from "../components/schema/FAQSchema";
 import ServiceSchema from "../components/schema/ServiceSchema";
 
 /* ============================
@@ -152,7 +151,6 @@ export default function RootLayout({ children }) {
         {/* Structured Data – Invisible to users, read by Google */}
         <OrganizationSchema />
         <PersonSchema />
-        <FAQSchema />
         <ServiceSchema />
       </head>
       <body style={{ margin: 0, padding: 0 }}>
