@@ -166,6 +166,7 @@ export default function ServicesSection() {
                 },
                 {
                     title: 'MHE/CHE Assessments & Certification',
+                    description: "Certification is to OEM, Indian and international standards. It isn't a statutory competent person certificate.",
                     items: [
                         'Inspection and Condition Assessment (Mobile/Counter-Balanced Handling Equipment)', 'Performance Testing', 'Safety Compliance Assessment', 'Compliance with Environmental Regulations', 'Operator Training and Certification', 'Risk Assessment and Management', 'Maintenance and Service Planning', 'Certification and Compliance Verification', 'Cost Analysis and Efficiency Improvement', 'Technical Consultation and Expert Advice'
                     ]
