@@ -22,10 +22,12 @@ import ContactFooter from '@/components/ContactFooter';
 import WhyChooseUs from '../components/WhyChooseUs';
 import Methodology from '../components/Methodology';
 import RiskCalculator from '../components/RiskCalculator';
+import FAQSchema from '../components/schema/FAQSchema';
 
 export default function Home() {
     return (
         <div id="home-wrapper" style={{ overflowX: 'hidden' }}>
+            <FAQSchema />
             <main id="home">
 
         {/* SECTION 1 – Hero */}
