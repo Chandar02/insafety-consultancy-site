@@ -22,7 +22,7 @@ export default function OrganizationSchema() {
       "height": 100
     },
     "image": "https://www.insafetyservices.com/InSafety_Logo_Full.svg",
-    "description": "InSafety Services is India's trusted HSE (Health, Safety and Environment) consulting firm, delivering risk-led safety solutions across QRA, HAZOP, process safety, industrial hygiene, emergency response planning, safety training, and ISO 45001 implementation for industries across India and global markets.",
+    "description": "InSafety Services is an HSE consultancy based in Thane, Maharashtra. It helps Indian and global clients with QRA, HAZOP, process safety, industrial hygiene, emergency planning, safety training and ISO 45001.",
     "slogan": "Solutions for Today's Challenges, Assurance for Tomorrow",
     "foundingDate": "2025",
     "address": {
@@ -146,7 +146,7 @@ export default function OrganizationSchema() {
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Quantitative Risk Assessment (QRA)" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "HAZOP Study & Facilitation" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DISH / CIMAH / PNGRB Safety Reports" } },
-        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "ISO 45001 Implementation & Certification" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "ISO 45001 Implementation Support" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Industrial Hygiene Surveys (Noise, Illumination, Air Monitoring)" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency Response Planning (OEP / Offsite ERP)" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Continuity Plan (BCP) & Crisis Management" } },

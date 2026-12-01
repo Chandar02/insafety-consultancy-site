@@ -7,18 +7,17 @@ export const dynamic = "force-static";
 export const metadata = {
   title: "Global MNC Desk | HSE Compliance for Foreign Companies in India",
   description:
-    "Strategic HSE Integration for Multinational Corporations Operating or Expanding in India. Risk management, legal compliance, process safety and crisis management bridging international standards with Indian statutory requirements.",
+    "Safety support for multinational companies in India. Risk management, legal compliance, process safety and crisis management that link your global standards with Indian law.",
   keywords: [
     "HSE consultant for MNC India",
     "EHS compliance foreign companies India",
     "multinational safety consultant India",
     "European MNC safety compliance India",
     "ISO 45001 India MNC",
-    "CBAM compliance India",
-    "ESG assurance India",
+    "ESG safety reporting India",
     "data centre safety India NFPA",
     "machine safety ISO 12100 India",
-    "Factories Act compliance MNC",
+    "OSH Code compliance MNC",
     "global enterprise safety India",
     "safety consultant for foreign companies India",
     "international standards Indian compliance bridge",
@@ -31,7 +30,7 @@ export const metadata = {
   openGraph: {
     title: "Global MNC Desk | HSE Compliance for Foreign Companies in India",
     description:
-      "Strategic HSE Integration for Multinational Corporations Operating or Expanding in India. Bridging international standards with Indian statutory requirements.",
+      "Safety support for multinational companies operating or expanding in India, linking global standards with Indian law.",
     url: "https://www.insafetyservices.com/mnc-desk",
     siteName: "InSafety Services",
     locale: "en_IN",
@@ -49,7 +48,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Global MNC Desk | HSE Compliance for Foreign Companies in India",
     description:
-      "Strategic HSE Integration for Multinational Corporations Operating or Expanding in India. Bridging international standards with Indian statutory requirements.",
+      "Safety support for multinational companies operating or expanding in India, linking global standards with Indian law.",
     images: ["https://www.insafetyservices.com/InSafety_Logo_Full.svg"],
   },
 };
@@ -63,11 +62,11 @@ export default function MNCDeskPage() {
     {
       number: "01",
       label: "Heavy Industry · Chemical · Steel · Energy",
-      title: "EU CBAM & ESG Assurance",
+      title: "CBAM, ESG and Process Safety",
       challenge:
-        "With the EU Carbon Border Adjustment Mechanism fully in force and India's BRSR Core requirements tightening, heavy industry and chemical MNCs face simultaneous global sustainability and local safety obligations. Non-compliance creates regulatory exposure, insurance risk, and reputational damage across both jurisdictions.",
+        "The EU's carbon border mechanism (CBAM) entered its definitive phase on 1 January 2026. SEBI's BRSR Core checks reach India's top 1,000 listed companies in FY 2026-27. If you run heavy industry or chemical plants here, head office may be asking about carbon and ESG while your site still has to meet Indian safety law.",
       solution:
-        "We deliver advanced hazard modelling (QRA and HAZOP), Safety Management System verification, and process safety gap assessments aligned to both your global ESG reporting obligations and Indian statutory requirements. Your Indian operations stay compliant, auditable, and protected.",
+        "Our part is the safety side. We carry out QRA and HAZOP studies, check that your safety management system works as written and find the gaps in process safety. You get findings you can show an auditor, set against Indian requirements and your group standards.",
       services: [
         "Quantitative Risk Assessment (QRA)",
         "HAZOP Study & Facilitation",
@@ -82,16 +81,16 @@ export default function MNCDeskPage() {
       label: "Technology · Finance · Data Centres · Corporate Campuses",
       title: "Data Centre & Tech Campus Safety",
       challenge:
-        "Global technology and finance firms expanding into India are investing heavily in data centres, NOCs, and large corporate campuses. These mission-critical facilities carry unique fire, electrical, and physical security risks that generic safety consultants are not equipped to handle and where a single failure can trigger multi-jurisdictional liability.",
+        "Technology and finance firms are putting serious money into Indian data centres, network operations centres and large campuses. A fire, power or security failure at one of these sites can bring legal trouble in more than one country. A general safety checklist won't catch those risks.",
       solution:
-        "We provide end-to-end life safety design and audit for mission-critical facilities, applying NFPA 75 and NFPA 76 (protection of IT and telecommunications equipment), NFPA 101 Life Safety Code, and the National Building Code of India. We cover clean agent fire suppression systems, emergency power safety, physical access control integration, and pre-occupancy compliance sign-off.",
+        "We design and audit life safety for these facilities using NFPA 75 for IT equipment, NFPA 76 for telecom facilities, the NFPA 101 Life Safety Code and India's National Building Code. The work takes in clean agent fire suppression, emergency power and the way access control fits in. Before people move in, we review compliance.",
       services: [
         "NFPA 75 / 76 Data Centre Fire Safety",
         "NFPA 101 / NBC Life Safety Code Audit",
         "Clean Agent Suppression System Review",
         "Emergency Power Systems Evaluation",
         "Physical Security Integration (OT/IT)",
-        "Pre-Occupancy Compliance Sign-Off",
+        "Pre-Occupancy Compliance Review",
       ],
     },
     {
@@ -99,13 +98,13 @@ export default function MNCDeskPage() {
       label: "Engineering · Automotive · Manufacturing · EPC",
       title: "Machine Safety & Export Compliance",
       challenge:
-        "European engineering and manufacturing firms bringing CE-marked machinery and automated systems into India must satisfy both their home-country directives and the Indian Factories Act. These two frameworks are not the same and the gap between them is where incidents and regulatory violations happen.",
+        "A CE mark doesn't settle your duties in India. European engineering and manufacturing firms that bring machines and automated lines here also have to meet the OSH Code 2020 and state rules. The gap between the two sets of rules is where people get hurt and notices get issued.",
       solution:
-        "We guide global firms through the full machine safety lifecycle in India from design review and risk assessment through to factory inspector sign-off. We bridge CE marking, ISO 12100 (Risk Assessment for Machinery), and ISO 13849-1 (Safety of Control Systems) with India's Factories Act and state-level regulatory requirements, ensuring your machinery is accepted by both your global auditors and local inspectors.",
+        "We start with design review and risk assessment and stay until you're ready for the inspector. CE marking, ISO 12100 for machine risk assessment and ISO 13849-1 for safety related control systems are checked against Indian law and your state's rules. Your global auditors and local inspectors can then see how each risk is controlled.",
       services: [
         "ISO 12100 Machine Risk Assessment",
         "ISO 13849-1 Control System Safety",
-        "CE Marking to Factories Act Bridge",
+        "CE Marking to Indian Law Gap Review",
         "Machinery Safety Audit",
         "HAZOP for Automated Systems",
         "Regulatory Submission Support",
@@ -177,7 +176,7 @@ export default function MNCDeskPage() {
               marginBottom: "28px",
             }}
           >
-            InSafety Services · Exclusive Advisory
+            InSafety Services · Advisory
           </div>
 
           <h1
@@ -211,8 +210,8 @@ export default function MNCDeskPage() {
               fontWeight: "400",
             }}
           >
-            Strategic HSE Integration for Multinational Corporations
-            Operating or Expanding in India
+            Health and safety support for multinational companies
+            operating or expanding in India
           </p>
         </div>
       </section>
@@ -253,10 +252,10 @@ export default function MNCDeskPage() {
               marginBottom: "16px",
             }}
           >
-            Establishing a corporate or industrial footprint in India requires
-            navigating a complex web of regional regulations without
-            compromising your global corporate safety mandates. Two frameworks,
-            two sets of expectations, one operation.
+            Setting up an office or a plant in India means dealing with national
+            law, state rules and local authorities, while head office still
+            expects its own safety standards to be met. You end up answering
+            to both.
           </p>
           <p
             style={{
@@ -266,11 +265,11 @@ export default function MNCDeskPage() {
               marginBottom: "16px",
             }}
           >
-            As Principal Safety Consultant with 35 years of global experience
-            across APAC, EMEA, and Indian operations including assignments for
-            multinational organisations in banking, shipping, technology, and
-            manufacturing I act as the critical technical and regulatory bridge
-            for MNCs entering the Indian market.
+            I&apos;m the Principal Safety Consultant here, with 35 years of experience
+            across APAC, EMEA and India, including work for multinational
+            organisations in banking, shipping, technology and manufacturing.
+            My job is to connect your global requirements with what Indian
+            regulators will ask of you.
           </p>
           <p
             style={{
@@ -281,9 +280,9 @@ export default function MNCDeskPage() {
               marginBottom: "0",
             }}
           >
-            My core value: seamlessly harmonising your international corporate
-            standards with NBC, the Factories Act, and state-specific statutory
-            laws across all 28 Indian states and union territories.
+            In practice, that means fitting your corporate standards to the OSH
+            Code 2020, the National Building Code and the rules of whichever
+            state or union territory you work in.
           </p>
         </div>
       </section>
@@ -303,7 +302,7 @@ export default function MNCDeskPage() {
               marginBottom: "8px",
             }}
           >
-            Three Areas Where MNCs Need Us Most
+            Three Areas Where MNCs Usually Need Help
           </h2>
           <p
             style={{
@@ -314,8 +313,8 @@ export default function MNCDeskPage() {
               lineHeight: "1.6",
             }}
           >
-            Each capability is built around the specific regulatory and
-            operational pressures global firms face when operating in India.
+            Each one starts from the rules and site pressures a global company
+            faces in India.
           </p>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "40px" }}>
@@ -569,10 +568,10 @@ export default function MNCDeskPage() {
               margin: "0 auto",
             }}
           >
-            35+ years of global HSE experience, including enterprise-wide
-            safety programmes delivered across APAC, EMEA, and India for
-            multinational organisations in banking, shipping, technology,
-            chemical, and heavy industry sectors.
+            Over 35 years in health, safety and environment work. That includes
+            company-wide safety programmes across APAC, EMEA and India for
+            multinationals in banking, shipping, technology, chemicals and
+            heavy industry.
           </p>
         </div>
       </section>
@@ -593,27 +592,27 @@ export default function MNCDeskPage() {
           {[
             {
               icon: "⚖",
-              title: "One Principal. Full Accountability.",
+              title: "You Deal With the Principal",
               body:
-                "No junior consultants. No subcontracted thinking. You work directly with the Principal Consultant from boardroom briefing to site execution.",
+                "From the boardroom briefing to the walk round your site, you work directly with the Principal Consultant.",
             },
             {
               icon: "🌐",
-              title: "Both Ends of the Stick.",
+              title: "Boardroom and Shop Floor",
               body:
-                "Strategic advisory at VP and MD level, operational execution at site level. We work across your entire risk hierarchy not just the comfortable middle.",
+                "We advise VPs and managing directors on strategy, then help site teams carry it out. The managers in between aren't skipped.",
             },
             {
               icon: "📋",
-              title: "Indian Regulatory Depth.",
+              title: "Indian Regulatory Depth",
               body:
-                "DISH, CIMAH, PNGRB, PESO, OISD, Factories Act, NBC real working knowledge of Indian statutory frameworks that most international consultants simply do not have.",
+                "Hands-on working knowledge of DISH, CIMAH, PNGRB, PESO, OISD, the OSH Code 2020 and the National Building Code, which an adviser based outside India may not have.",
             },
             {
               icon: "✅",
-              title: "Built-In, Not Bolted On.",
+              title: "Safety From the Start",
               body:
-                "Safety integrated at the earliest decision point strategy, design, procurement so compliance is never a last-minute scramble before your facility opens.",
+                "Bring us in while you're still deciding on strategy, design or procurement. Fixing compliance just before a facility opens is a much harder job.",
             },
           ].map((point, i) => (
             <div
@@ -690,8 +689,9 @@ export default function MNCDeskPage() {
               marginBottom: "36px",
             }}
           >
-            Start with a confidential conversation. No obligations, no templates, just an honest assessment of what your India operations
-            need to be safe, compliant, and protected.
+            Start with a confidential conversation, with no obligation. Tell us
+            what you&apos;re planning in India, and we&apos;ll tell you honestly where
+            the safety and compliance gaps are likely to be.
           </p>
           <a
             href="/#contact-form-anchor"

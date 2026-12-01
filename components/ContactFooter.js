@@ -104,7 +104,7 @@ export default function ContactFooter() {
 
             <div style={{ textAlign: 'center', marginTop: '35px', borderTop: `1px solid ${secondaryColor}`, paddingTop: '18px' }}>
                 <p style={{ fontSize: '0.9em', color: whiteText, lineHeight: '1.5' }}>
-                    &copy; 2025 InSafety Services. All rights reserved.
+                    &copy; 2025-{new Date().getFullYear()} InSafety Services. All rights reserved.
                 </p>
             </div>
         </footer>

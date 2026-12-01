@@ -10,7 +10,7 @@ export const metadata = {
     template: "%s | InSafety Services",
   },
   description:
-    "Safety audits, risk management, process safety, legal compliance and crisis management — strategic to executional, for Indian and global clients.",
+    "Safety audits, risk management, process safety, legal compliance and crisis management. From strategy to site work, for Indian and global clients.",
   keywords: [
     "HSE consultant India",
     "EHS consultant India",
@@ -48,7 +48,7 @@ export const metadata = {
     "operational safety consultant India",
     "statutory compliance safety India",
     "legal compliance audit India",
-    "Factories Act compliance India",
+    "OSH Code 2020 compliance India",
     "DISH safety report India",
     "CIMAH compliance India",
     "PNGRB QRA consultant India",
@@ -89,7 +89,7 @@ export const metadata = {
   openGraph: {
     title: "HSE & Process Safety Consultant India | InSafety Services",
     description:
-      "Safety audits, risk management, process safety, legal compliance and crisis management — strategic to executional, for Indian and global clients.",
+      "Safety audits, risk management, process safety, legal compliance and crisis management. From strategy to site work, for Indian and global clients.",
     url: "https://www.insafetyservices.com/",
     siteName: "InSafety Services",
     locale: "en_IN",
@@ -107,7 +107,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "HSE & Process Safety Consultant India | InSafety Services",
     description:
-      "Safety audits, risk management, process safety, legal compliance and crisis management — strategic to executional, for Indian and global clients.",
+      "Safety audits, risk management, process safety, legal compliance and crisis management. From strategy to site work, for Indian and global clients.",
     images: ["https://www.insafetyservices.com/og-image.png"],
   },
   robots: {

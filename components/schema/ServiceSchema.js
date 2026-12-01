@@ -6,7 +6,7 @@ export default function ServiceSchema() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": "HSE Services by InSafety Services India",
-    "description": "Comprehensive HSE consulting services for Indian industries",
+    "description": "Health and safety consulting services for industries in India",
     "itemListElement": [
       {
         "@type": "ListItem",
@@ -14,7 +14,7 @@ export default function ServiceSchema() {
         "item": {
           "@type": "Service",
           "name": "Quantitative Risk Assessment (QRA) India",
-          "description": "DISH, CIMAH, PNGRB, and OISD-compliant QRA studies for refineries, chemical plants, LPG/CNG facilities, and MAH units across India. Includes ALOHA/PHAST consequence modelling, risk matrices, and regulatory safety reports.",
+          "description": "QRA studies for refineries, chemical plants, LPG and CNG facilities and MAH units across India, prepared around DISH, CIMAH, PNGRB and OISD requirements. Covers ALOHA and PHAST consequence modelling, risk matrices and safety reports.",
           "provider": { "@id": "https://www.insafetyservices.com/#organization" },
           "areaServed": { "@type": "Country", "name": "India" },
           "serviceType": "Process Safety Consulting"
@@ -38,7 +38,7 @@ export default function ServiceSchema() {
         "item": {
           "@type": "Service",
           "name": "Industrial Hygiene Consultant India",
-          "description": "Noise dosimetry, illumination audits (lux surveys), air quality monitoring, heat stress evaluation, and occupational health risk profiling for Indian factories per Factories Act and OSHE Code 2020.",
+          "description": "Noise dosimetry, lighting surveys, air quality monitoring, heat stress evaluation and occupational health risk profiling for Indian factories under the OSH Code 2020 and state rules.",
           "provider": { "@id": "https://www.insafetyservices.com/#organization" },
           "areaServed": { "@type": "Country", "name": "India" },
           "serviceType": "Industrial Hygiene"
@@ -50,7 +50,7 @@ export default function ServiceSchema() {
         "item": {
           "@type": "Service",
           "name": "Emergency Response Planning India",
-          "description": "Onsite Emergency Plans (OEP), Offsite Emergency Plans, mock drill coordination, Emergency Operations Centre (EOC) support, and crisis communication planning for Indian factories, refineries, and MAH units.",
+          "description": "On-site emergency plans, inputs for off-site plans, mock drills, Emergency Operations Centre support and crisis communication planning for Indian factories, refineries and MAH units.",
           "provider": { "@id": "https://www.insafetyservices.com/#organization" },
           "areaServed": { "@type": "Country", "name": "India" },
           "serviceType": "Emergency Management"
