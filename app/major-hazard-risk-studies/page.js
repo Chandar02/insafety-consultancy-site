@@ -189,12 +189,8 @@ export default function MajorHazardRiskStudiesPage() {
             study.
           </p>
           <p>Deliverables are the worksheets, an action register and the report, followed by action closure follow-up.</p>
-          <h3>Experience behind it</h3>
-          <p>
-            Experience includes chairing studies across 155 P&amp;IDs over six months at an integrated steel complex.
-            It also covers an entire inorganic chemical plant with exothermic batch reactions and a five-product
-            pharmaceutical API study, plus leading studies on cryogenic gas installations.
-          </p>
+          <h3>Industries covered</h3>
+          <p>HAZOP experience spans integrated steel, inorganic chemicals, pharmaceutical APIs and cryogenic gases.</p>
         </section>
 
         <section className="mhs-block" id="lopa">
