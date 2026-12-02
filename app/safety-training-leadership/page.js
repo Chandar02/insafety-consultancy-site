@@ -214,6 +214,10 @@ export default function SafetyTrainingLeadershipPage() {
           <p>
             <strong>Emergencies:</strong> emergency response, fire safety and dangerous goods awareness.
           </p>
+          <p>
+            Training sticks best when it&apos;s paired with a ground-level check of how work is actually done. See our{" "}
+            <a href="/safety-audits-management-systems">safety audits and management systems</a>.
+          </p>
         </section>
 
         <section className="stl-block" id="operators">
@@ -230,6 +234,10 @@ export default function SafetyTrainingLeadershipPage() {
           <p>
             Our certificate records training and assessment against OEM, Indian and international standards. It
             isn&apos;t a statutory competent person certificate.
+          </p>
+          <p>
+            For vehicle and pedestrian separation across a whole site, see our{" "}
+            <a href="/workplace-transport-fleet-safety">workplace transport and fleet safety</a> work.
           </p>
         </section>
 

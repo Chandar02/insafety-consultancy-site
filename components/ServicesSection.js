@@ -10,6 +10,15 @@ export default function ServicesSection() {
     const accentColor = '#007bff';
     const lightBackground = '#f4f7fa';
 
+    const servicePages = [
+        ['HAZOP, QRA and process safety studies', 'Identifying and controlling major hazard scenarios in chemical, gas and fuel operations.', '/major-hazard-risk-studies'],
+        ['Safety training and leadership', 'In-house programmes for leaders, teams and drivers.', '/safety-training-leadership'],
+        ['Safety audits and management systems', 'Site audits, ISO 45001 readiness, contractor safety and permit-to-work systems.', '/safety-audits-management-systems'],
+        ['Forklift, vehicle and pedestrian safety', 'How vehicles, forklifts and people move on your site, and how to separate them.', '/workplace-transport-fleet-safety'],
+        ['Electrical safety audit and thermography', 'Electrical audits, thermography, earth resistance tests, lightning protection and arc flash studies.', '/electrical-safety-audit'],
+        ['Physical security and ISPS audit', 'Risk-based security audits for ports, terminals, CFS, ICD and warehouses, with ISPS, AEO and TAPA readiness.', '/physical-security-audit'],
+    ];
+
     // Helper component to format the detailed bullet points
     const DetailedServiceList = ({ title, items, description }) => (
         <div style={{ marginBottom: '25px', padding: '15px', borderLeft: `3px solid ${accentColor}`, backgroundColor: '#fafafa', borderRadius: '4px' }}>
@@ -178,9 +187,9 @@ export default function ServicesSection() {
                     ]
                 },
                 {
-                    title: 'E-Surveillance and Intrusion Systems',
+                    title: 'E-Surveillance and Intrusion System Review',
                     items: [
-                        'System Design and Consultation (Intrusion System)', 'Installation and Configuration (Intrusion System)', 'Video Surveillance and Analytics', 'Access Control and Perimeter Protection', 'Alarm Monitoring and Remote Surveillance', 'Data Storage and Retrieval', 'Incident Response (Security)', 'System Auditing and Compliance', 'Virtual Guarding and Remote Monitoring', 'Maintenance and Upgrades'
+                        'Security Technology Needs Assessment', 'Intrusion & Access Control System Review', 'CCTV & Surveillance Coverage Assessment', 'Access Control and Perimeter Audit', 'Alarm Response and Monitoring Review', 'Footage Retention and Retrieval Review', 'Security Incident Review', 'System Auditing and Compliance', 'Remote Monitoring & Control Room Review', 'Maintenance Records and Upgrade Needs Review'
                     ]
                 },
                 {
@@ -196,15 +205,15 @@ export default function ServicesSection() {
                     ]
                 },
                 {
-                    title: 'Biometric and Credential Management Systems',
+                    title: 'Biometric and Credential System Review',
                     items: [
-                        'Compliance Regulation and Audit Support', 'Credential Management', 'Customization and Tailoring', 'Data Management and Security', 'Emergency Response Planning (Biometrics focus)', 'Installation and Configuration', 'Integration with Other Systems', 'Maintenance and Support', 'Performance Optimization'
+                        'Compliance Regulation and Audit Support', 'Credential Management Review', 'Data Management and Security', 'Emergency Response Planning (Biometrics focus)', 'Configuration Review', 'Integration Review', 'Maintenance Process Review', 'Performance Review'
                     ]
                 },
                 {
                     title: 'ISPS Code Compliance',
                     items: [
-                        'Security Plan Development (International Ship and Port Facility Security)', 'Security Training and Drills', 'Security Equipment and Systems', 'Facility Security Assessments', 'Compliance Audits', 'Certification Assistance'
+                        'Security Plan Development (International Ship and Port Facility Security)', 'Security Training and Drills', 'Security System Adequacy Review', 'Facility Security Assessments', 'Compliance Audits', 'ISPS, AEO & TAPA Audit Readiness'
                     ]
                 },
                 {
@@ -234,13 +243,23 @@ export default function ServicesSection() {
             <p style={{ fontSize: '1.08em', color: '#555', maxWidth: '900px', margin: '0 auto 50px', lineHeight: '1.7' }}>
     Transforming Your Safety & Risk Lifecycle: we&apos;ve grouped our HSE services below by stage, from strategy and design through to operations and response. The grouping follows Plan-Do-Check-Act, and we adjust it to the way your business works.
 </p>
-            {/* Link to the study page */}
-            <div style={{ maxWidth: '1000px', margin: '0 auto 40px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '20px', textAlign: 'left', padding: '26px 30px', backgroundColor: primaryColor, borderLeft: `6px solid ${accentColor}`, borderRadius: '8px' }}>
-                <div style={{ flex: '1 1 320px', minWidth: 0 }}>
-                    <h3 style={{ color: '#ffffff', fontSize: '1.35em', marginBottom: '8px' }}>HAZOP, QRA and Process Safety Studies</h3>
-                    <p style={{ color: '#e3ebf6', lineHeight: '1.6', margin: 0 }}>HAZOP, QRA, LOPA or something else? Start with the question your plant needs answered.</p>
+            {/* Service pages by need */}
+            <div style={{ maxWidth: '1000px', margin: '0 auto 40px', textAlign: 'left' }}>
+                <div style={{ padding: '22px 30px', backgroundColor: primaryColor, borderLeft: `6px solid ${accentColor}`, borderRadius: '8px 8px 0 0' }}>
+                    <h3 style={{ color: '#ffffff', fontSize: '1.35em', margin: '0 0 6px' }}>Services by need</h3>
+                    <p style={{ color: '#e3ebf6', lineHeight: '1.6', margin: 0 }}>Choose the area you need to look at.</p>
                 </div>
-                <a href="/major-hazard-risk-studies" className="cta-btn">Find the study you need</a>
+                <div style={{ backgroundColor: '#ffffff', border: '1px solid #e0e6ee', borderTop: 'none', borderRadius: '0 0 8px 8px' }}>
+                    {servicePages.map(([title, line, href], i) => (
+                        <a key={href} href={href} style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '8px 20px', padding: '16px 30px', textDecoration: 'none', borderTop: i === 0 ? 'none' : '1px solid #e0e6ee' }}>
+                            <span style={{ flex: '1 1 320px', minWidth: 0 }}>
+                                <strong style={{ display: 'block', color: primaryColor, fontSize: '1.05em', marginBottom: '3px' }}>{title}</strong>
+                                <span style={{ color: '#555', lineHeight: '1.6' }}>{line}</span>
+                            </span>
+                            <span style={{ color: accentColor, fontWeight: '600' }}>View &rarr;</span>
+                        </a>
+                    ))}
+                </div>
             </div>
 
             {/* NEW: How We Work Section */}
