@@ -68,7 +68,7 @@ export default function ServicesSection() {
                     title: 'Warehouse Design for Dangerous Goods',
                     description: "A hazardous material warehouse has to be safe, compliant and efficient, and much of that is settled at design stage.",
                     items: [
-                        'Hazardous Material Storage Consultation', 'Compliance Assessment', 'Safety Systems Design', 'Material Handling Equipment Selection', 'Emergency Response Planning', 'Environmental Impact Assessment', 'Permitting and Regulatory Compliance', 'Training and Education', 'Security Systems Design', 'Sustainability and Energy Efficiency'
+                        'Hazardous Material Storage Consultation', 'Compliance Assessment', 'Safety Systems Design', 'Material Handling Equipment Selection', 'Emergency Response Planning', 'Environmental Impact Assessment', 'Permitting and Regulatory Compliance', 'Training and Education', 'Security Systems Needs Assessment', 'Sustainability and Energy Efficiency'
                     ]
                 }
             ]
@@ -213,7 +213,7 @@ export default function ServicesSection() {
                 {
                     title: 'ISPS Code Compliance',
                     items: [
-                        'Security Plan Development (International Ship and Port Facility Security)', 'Security Training and Drills', 'Security System Adequacy Review', 'Facility Security Assessments', 'Compliance Audits', 'ISPS, AEO & TAPA Audit Readiness'
+                        'Security Plan Review (International Ship and Port Facility Security)', 'Security Training and Drills', 'Security System Adequacy Review', 'Facility Security Assessments', 'Compliance Audits', 'ISPS, AEO & TAPA Audit Readiness'
                     ]
                 },
                 {
