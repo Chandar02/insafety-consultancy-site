@@ -2,9 +2,9 @@
 export const dynamic = "force-static";
 
 const pageUrl = "https://www.insafetyservices.com/physical-security-audit";
-const pageTitle = "Physical Security Audit in India";
+const pageTitle = "Physical Security and ISPS Audit";
 const pageDescription =
-  "Physical security audits for CFS, ICD, ports and warehouses in India: risk assessment, perimeter, access control, CCTV, guards and cargo seals.";
+  "Physical security and ISPS audits for ports, terminals, CFS, ICD and warehouses in India: risk assessment, access control, CCTV, guards, AEO and TAPA.";
 const shareImage = "https://www.insafetyservices.com/og-image.png";
 
 /* ============================
@@ -44,7 +44,8 @@ const guide = [
   ["Are our cameras enough", "CCTV coverage and control room", "cctv"],
   ["Guards and the agency", "Guards and post orders", "guards"],
   ["Cargo theft and seals", "Cargo, seals and customs duties", "cargo"],
-  ["A management system standard", "ISO 28000 readiness", "iso28000"],
+  ["A port or terminal", "ISPS Code audit", "isps"],
+  ["Standards and status", "ISO 28000, AEO and TAPA", "schemes"],
 ];
 
 /* ============================
@@ -135,14 +136,14 @@ export default function PhysicalSecurityAuditPage() {
       <style>{css}</style>
 
       <section className="pse-hero">
-        <h1>Physical Security Audit for CFS, ICD, Ports and Warehouses</h1>
+        <h1>Physical Security Audit for Ports, Terminals, CFS, ICD and Warehouses</h1>
         <p>
           We look at how well your site is protected against theft, intrusion and insider misuse, and say what needs
-          to change. We audit container freight stations, ICDs, ports and warehouses anywhere in India.
+          to change. We audit ports, terminals, container freight stations, ICDs and warehouses anywhere in India.
         </p>
         <p>
           Chandarsingh Mehta leads the work, with 35 years in health, safety and environment behind it. Site security
-          work so far has been at container freight stations.
+          work has covered container freight stations, terminals and ports.
         </p>
         <CallToAction />
       </section>
@@ -171,13 +172,13 @@ export default function PhysicalSecurityAuditPage() {
             to our principal supplies CCTV. Our findings never name a product or provider.
           </p>
           <p>
-            ISO, ASIS and similar standards are voluntary unless law, a contract or your own policy makes them binding.
-            A legal breach is reported as non-compliance. A gap against a voluntary standard is reported as a risk
+            ISO, ASIS and TAPA standards are voluntary unless law, a contract or your own policy makes them binding. A
+            legal breach is reported as non-compliance. A gap against a voluntary standard is reported as a risk
             finding.
           </p>
           <p>
-            Security of ships and port facilities under the ISPS Code, now with the Bureau of Port Security, is a
-            separate regime and isn&apos;t covered here.
+            We don&apos;t approve port facility security plans, grant AEO status or issue TAPA certificates. Our audits
+            don&apos;t replace any statutory audit or verification.
           </p>
         </section>
 
@@ -256,12 +257,31 @@ export default function PhysicalSecurityAuditPage() {
           </p>
         </section>
 
-        <section className="pse-block" id="iso28000">
-          <h2>ISO 28000 readiness</h2>
+        <section className="pse-block" id="isps">
+          <h2>ISPS Code audit for ports and terminals</h2>
           <p>
-            ISO 28000:2022 sets requirements for a security management system, including supply chain security. We can
-            review your site against it and list the gaps. We don&apos;t certify. Any certificate comes from a
-            certification body.
+            The ISPS Code covers ships on international voyages and the port facilities that serve them. For a port
+            facility or terminal we review the port facility security assessment and the security plan, then check how
+            the plan runs on the ground: access control to restricted areas, monitoring and patrols, handling of cargo
+            and ship&apos;s stores, drills and exercises, and the records. We don&apos;t approve security plans, and our
+            audit doesn&apos;t replace any audit or verification by the authorities. India&apos;s port security rules
+            are changing, so we work from the current rules at the time of the audit.
+          </p>
+        </section>
+
+        <section className="pse-block" id="schemes">
+          <h2>ISO 28000, AEO and TAPA readiness</h2>
+          <p>
+            ISO 28000:2022 sets requirements for a security management system, including supply chain security. AEO is
+            the Customs programme for trusted operators. Its AEO-LO certificate is for logistics providers, custodians
+            and terminal operators, among others, and its criteria cover the physical security of premises. TAPA&apos;s
+            Facility Security Requirements (FSR) cover warehouse security, and its Guarding Security Requirements (GSR)
+            cover guarding.
+          </p>
+          <p>
+            We can review your site against any of these and list the gaps. We don&apos;t certify or grant status. A
+            certificate comes from a certification body, AEO status from Customs, and TAPA certification from a
+            TAPA-approved audit body.
           </p>
         </section>
 
@@ -284,8 +304,9 @@ export default function PhysicalSecurityAuditPage() {
           <h2>Common questions</h2>
           <h3>Which standard do you audit against?</h3>
           <p>
-            Customs rules set duties for approved CFS and ICD operators. Standards like ISO 28000 are voluntary unless a
-            contract or your policy adopts them. We name the reference behind each finding, so you know which is which.
+            Customs rules set duties for approved CFS and ICD operators, and the ISPS Code applies to port facilities that
+            serve international shipping. ISO 28000 and TAPA are voluntary unless a contract or your policy adopts them.
+            We name the reference behind each finding, so you know which is which.
           </p>
           <h3>Do you audit at night?</h3>
           <p>Yes, if you agree to it. Night cover is usually thinner than day cover, so we want to see it.</p>
@@ -301,8 +322,8 @@ export default function PhysicalSecurityAuditPage() {
           </p>
           <h3>Do you supply guards or a certificate?</h3>
           <p>
-            No to both. We&apos;re not a security agency. For ISO 28000 we do a gap review, and any certificate comes
-            from a certification body.
+            No to both. We&apos;re not a security agency. For ISO 28000, AEO and TAPA we do gap reviews, and any
+            certificate or status comes from the body that grants it.
           </p>
         </section>
       </div>
