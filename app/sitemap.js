@@ -34,6 +34,12 @@ export default function sitemap() {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/workplace-transport-fleet-safety`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.9,
+    },
+    {
       url: `${baseUrl}/#services`,
       lastModified: new Date(),
       changeFrequency: "monthly",
