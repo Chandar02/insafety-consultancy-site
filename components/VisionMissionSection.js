@@ -118,7 +118,7 @@ export default function VisionMissionSection() {
                                 margin: '0',
                             }}
                         >
-                            To give practical, joined-up HSE advice that looks ahead, helps
+                            To give practical, joined-up HSSE advice that looks ahead, helps
                             your business perform and keeps the trust of the people who
                             depend on it.
                         </p>

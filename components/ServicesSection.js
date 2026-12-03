@@ -76,7 +76,7 @@ export default function ServicesSection() {
         { 
             title: '2. Compliance Assurance & Operational Systems',
             subLine: "Where risk controls and management systems become part of daily work.",
-            subtitle: "Core Focus: Setting up and running HSE management systems that keep you compliant and keep improving.",
+            subtitle: "Core Focus: Setting up and running HSSE management systems that keep you compliant and keep improving.",
             summary: "A good design still has to be run well. We help you set up the systems and checks that meet legal duties and support certification to standards such as ISO 45001. This covers the \"D\" (Do) and \"C\" (Check) stages.",
             detailedServices: [
                 {
@@ -241,7 +241,7 @@ export default function ServicesSection() {
                 Services & Solutions
             </h2>
             <p style={{ fontSize: '1.08em', color: '#555', maxWidth: '900px', margin: '0 auto 50px', lineHeight: '1.7' }}>
-    Transforming Your Safety & Risk Lifecycle: we&apos;ve grouped our HSE services below by stage, from strategy and design through to operations and response. The grouping follows Plan-Do-Check-Act, and we adjust it to the way your business works.
+    Transforming Your Safety & Risk Lifecycle: we&apos;ve grouped our HSSE services below by stage, from strategy and design through to operations and response. The grouping follows Plan-Do-Check-Act, and we adjust it to the way your business works.
 </p>
             {/* Service pages by need */}
             <div style={{ maxWidth: '1000px', margin: '0 auto 40px', textAlign: 'left' }}>
@@ -265,7 +265,7 @@ export default function ServicesSection() {
             {/* NEW: How We Work Section */}
             <div style={{ maxWidth: '1000px', margin: '0 auto 60px', textAlign: 'left', padding: '30px', backgroundColor: 'white', borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.08)' }}>
                 <h2 style={{ fontSize: '2em', color: primaryColor, marginBottom: '20px' }}>
-                    How We Work: Risk-Led HSE Solutions Designed Around Your Business
+                    How We Work: Risk-Led HSSE Solutions Designed Around Your Business
                 </h2>
                 
                 <div style={{ fontSize: '1.08em', lineHeight: '1.7', color: '#555', marginBottom: '25px' }}>

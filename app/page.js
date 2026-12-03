@@ -4,7 +4,7 @@
    PAGE-LEVEL SEO METADATA
    ============================ */
 export const metadata = {
-  title: "HSE Consultant India | Risk Management, Process Safety & Compliance – InSafety Services",
+  title: "HSSE (HSE) Consultant India | Risk Management, Process Safety & Compliance – InSafety Services",
   description:
     "Safety audits, risk management, process safety, legal compliance and crisis management. From strategy to site work, for Indian and global clients.",
   alternates: {

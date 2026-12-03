@@ -19,7 +19,7 @@ const cardData = [
     {
         title: "Standard Methods, Fitted to You",
         description:
-            "We use accepted HSE frameworks and decide how deep to take them based on your business and its risks. Some jobs need a standard compliance programme. Others need controls designed from scratch. Either way, the result has to be practical and based on how the work is really done.",
+            "We use accepted HSSE frameworks and decide how deep to take them based on your business and its risks. Some jobs need a standard compliance programme. Others need controls designed from scratch. Either way, the result has to be practical and based on how the work is really done.",
     },
     {
         title: "What It Does for Your Business",

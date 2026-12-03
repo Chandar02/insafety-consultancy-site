@@ -38,7 +38,7 @@ export default function ContactFooter() {
                         marginBottom: '25px',
                         lineHeight: '1.6'
                     }}>
-                        We offer HSE advice to clients around the world, with
+                        We offer HSSE advice to clients around the world, with
                         <span style={{ fontWeight: 'bold', color: yellowAccent }}> safety built in from the start.</span>
                     </p>
 
