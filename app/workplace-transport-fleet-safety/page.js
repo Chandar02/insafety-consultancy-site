@@ -5,7 +5,7 @@ const pageUrl = "https://www.insafetyservices.com/workplace-transport-fleet-safe
 const pageTitle = "Forklift and Pedestrian Safety in India";
 const pageDescription =
   "Forklift traffic, pedestrian, loading bay, racking, MHE and ISO 39001 fleet safety reviews for warehouses, ports and plants across India.";
-const shareImage = "https://www.insafetyservices.com/og-image.png";
+const shareImage = "https://www.insafetyservices.com/insafety-share-hsse.png";
 
 /* ============================
    SEO METADATA

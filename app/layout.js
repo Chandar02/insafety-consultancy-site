@@ -96,9 +96,9 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.insafetyservices.com/og-image.png",
+        url: "https://www.insafetyservices.com/insafety-share-hsse.png",
         width: 1200,
-        height: 630,
+        height: 627,
         alt: "InSafety Services – Safety Consultant India",
       },
     ],
@@ -108,7 +108,7 @@ export const metadata = {
     title: "HSE & Process Safety Consultant India | InSafety Services",
     description:
       "Safety audits, risk management, process safety, legal compliance and crisis management. From strategy to site work, for Indian and global clients.",
-    images: ["https://www.insafetyservices.com/og-image.png"],
+    images: ["https://www.insafetyservices.com/insafety-share-hsse.png"],
   },
   robots: {
     index: true,

@@ -5,7 +5,7 @@ const pageUrl = "https://www.insafetyservices.com/safety-audits-management-syste
 const pageTitle = "Safety Audits and ISO 45001 in India";
 const pageDescription =
   "Independent safety audits (IS 14489), legal compliance reviews, HIRA, ISO 45001 and IMS readiness for plants, warehouses and sites across India.";
-const shareImage = "https://www.insafetyservices.com/og-image.png";
+const shareImage = "https://www.insafetyservices.com/insafety-share-hsse.png";
 
 /* ============================
    SEO METADATA

@@ -5,7 +5,7 @@ const pageUrl = "https://www.insafetyservices.com/physical-security-audit";
 const pageTitle = "Physical Security and ISPS Audit";
 const pageDescription =
   "Physical security and ISPS audits for ports, terminals, CFS, ICD and warehouses in India: risk assessment, access control, CCTV, guards, AEO and TAPA.";
-const shareImage = "https://www.insafetyservices.com/og-image.png";
+const shareImage = "https://www.insafetyservices.com/insafety-share-hsse.png";
 
 /* ============================
    SEO METADATA

@@ -5,7 +5,7 @@ const pageUrl = "https://www.insafetyservices.com/electrical-safety-audit";
 const pageTitle = "Electrical Safety Audit and Thermography";
 const pageDescription =
   "Electrical safety audits, thermography, earth resistance tests, lightning protection checks and arc flash studies for plants and tank farms in India.";
-const shareImage = "https://www.insafetyservices.com/og-image.png";
+const shareImage = "https://www.insafetyservices.com/insafety-share-hsse.png";
 
 /* ============================
    SEO METADATA

@@ -5,7 +5,7 @@ const pageUrl = "https://www.insafetyservices.com/safety-training-leadership";
 const pageTitle = "Safety and Leadership Training in India";
 const pageDescription =
   "In-house safety, defensive driving, operator, POSH and leadership training for Indian companies, on site across India in English, Hindi and Marathi.";
-const shareImage = "https://www.insafetyservices.com/og-image.png";
+const shareImage = "https://www.insafetyservices.com/insafety-share-hsse.png";
 
 /* ============================
    SEO METADATA
