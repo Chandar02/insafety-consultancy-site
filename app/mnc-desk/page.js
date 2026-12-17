@@ -179,6 +179,7 @@ export default function MNCDeskPage() {
             InSafety Services · Advisory
           </div>
 
+          <div style={{ display: "table", margin: "0 auto 28px" }}>
           <h1
             style={{
               fontSize: "clamp(2rem, 5vw, 3.2rem)",
@@ -193,13 +194,14 @@ export default function MNCDeskPage() {
 
           <div
             style={{
-              width: "60px",
+              width: "100%",
               height: "4px",
               backgroundColor: "#ffc107",
-              margin: "0 auto 28px",
+              margin: "0",
               borderRadius: "2px",
             }}
           />
+          </div>
 
           <p
             style={{
