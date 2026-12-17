@@ -5,35 +5,35 @@ export default function sitemap() {
   return [
     {
       url: `${baseUrl}/`,
-      lastModified: new Date(),
+      lastModified: "2026-12-03",
     },
     {
       url: `${baseUrl}/mnc-desk`,
-      lastModified: new Date(),
+      lastModified: "2026-12-01",
     },
     {
       url: `${baseUrl}/major-hazard-risk-studies`,
-      lastModified: new Date(),
+      lastModified: "2026-12-03",
     },
     {
       url: `${baseUrl}/safety-training-leadership`,
-      lastModified: new Date(),
+      lastModified: "2026-12-03",
     },
     {
       url: `${baseUrl}/safety-audits-management-systems`,
-      lastModified: new Date(),
+      lastModified: "2026-12-03",
     },
     {
       url: `${baseUrl}/workplace-transport-fleet-safety`,
-      lastModified: new Date(),
+      lastModified: "2026-12-03",
     },
     {
       url: `${baseUrl}/electrical-safety-audit`,
-      lastModified: new Date(),
+      lastModified: "2026-12-03",
     },
     {
       url: `${baseUrl}/physical-security-audit`,
-      lastModified: new Date(),
+      lastModified: "2026-12-03",
     },
   ];
 }
