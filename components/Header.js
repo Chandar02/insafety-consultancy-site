@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 export default function Header() {
     const [activeSection, setActiveSection] = useState("home");
@@ -57,10 +58,21 @@ return () => {
         <header className="main-header">
             {/* LOGO */}
             <a href="/#home" className="header-logo-link" onClick={closeMenu}>
-                <div className="site-title">InSafety Services</div>
-                <div className="site-tagline">
-                    Solutions for Today's Challenges, <br className="hidden md:block" />Assurance for Tomorrow
-                </div>
+                <span className="header-logo-badge">
+                    <Image
+                        src="/insafety-symbol.png"
+                        alt="InSafety Services logo"
+                        width={384}
+                        height={384}
+                        priority
+                    />
+                </span>
+                <span className="header-logo-text">
+                    <div className="site-title">InSafety Services</div>
+                    <div className="site-tagline">
+                        Solutions for Today's Challenges, <br className="hidden md:block" />Assurance for Tomorrow
+                    </div>
+                </span>
             </a>
 
             {/* MOBILE MENU BUTTON */}

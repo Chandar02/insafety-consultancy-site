@@ -641,3 +641,47 @@ h1, h2, h3, h4, h5, h6 {
     gap: 40px !important;
   }
 }
+/* =========================================================
+   HEADER LOGO BADGE (symbol on white circle, left of the title)
+   Fixed pixel sizes so nothing shifts while the image loads.
+========================================================= */
+.main-header .header-logo-link {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}
+.header-logo-badge {
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header-logo-badge img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+.header-logo-text {
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width: 1366px) {
+  .header-logo-badge { width: 44px; height: 44px; }
+  .header-logo-badge img { width: 35px; height: 35px; }
+}
+@media (max-width: 768px) {
+  .main-header .header-logo-link { gap: 8px; }
+  .header-logo-badge { width: 38px; height: 38px; }
+  .header-logo-badge img { width: 30px; height: 30px; }
+}
+/* Narrow laptops: slimmer badge and tagline so the logo never crowds the menu */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .main-header .header-logo-link { gap: 8px; }
+  .header-logo-badge { width: 34px; height: 34px; }
+  .header-logo-badge img { width: 27px; height: 27px; }
+  .main-header .site-tagline { font-size: 0.56rem; }
+}
