@@ -5,9 +5,9 @@ export const dynamic = "force-static";
    SEO METADATA
    ============================ */
 export const metadata = {
-  title: "Global MNC Desk | HSE Compliance for Foreign Companies in India",
+  title: { absolute: "Global MNC Desk | HSE Compliance in India | InSafety" },
   description:
-    "Safety support for multinational companies in India. Risk management, legal compliance, process safety and crisis management that link your global standards with Indian law.",
+    "Safety support for MNCs in India. Risk management, legal compliance, process safety and crisis management linking global standards with Indian law.",
   keywords: [
     "HSE consultant for MNC India",
     "EHS compliance foreign companies India",
