@@ -18,11 +18,11 @@ export default function OrganizationSchema() {
     "url": "https://www.insafetyservices.com/",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://www.insafetyservices.com/InSafety_Logo_Full.svg",
-      "width": 300,
-      "height": 100
+      "url": "https://www.insafetyservices.com/insafety-logo.png",
+      "width": 1024,
+      "height": 1024
     },
-    "image": "https://www.insafetyservices.com/InSafety_Logo_Full.svg",
+    "image": "https://www.insafetyservices.com/insafety-logo.png",
     "description": "InSafety Services is an HSE/EHS consultancy based in Thane, Maharashtra. It helps Indian and global clients with QRA, HAZOP, process safety, industrial hygiene, emergency planning, safety training and ISO 45001.",
     "slogan": "Solutions for Today's Challenges, Assurance for Tomorrow",
     "foundingDate": "2025",
