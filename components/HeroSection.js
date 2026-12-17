@@ -33,7 +33,7 @@ export default function HeroSection() {
                     <p>
                         <strong>Chandarsingh Mehta (35+ years of global experience)</strong>{" "}
                         leads the work. You get practical{" "}
-                        <strong>HSSE (Health, Safety, Security and Environment)</strong>{" "}
+                        <strong>HSE/EHS (Health, Safety and Environment)</strong>{" "}
                         advice that fits your business.
                     </p>
                     <p style={{ fontWeight: 600 }}>

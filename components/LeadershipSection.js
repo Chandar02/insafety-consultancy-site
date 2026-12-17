@@ -14,7 +14,7 @@ const specializations = [
     'Fire & Life Safety Engineering Governance',
     'Fleet, Transport & Journey Risk Management',
     'Global OHS Strategy & Governance',
-    'HSSE Culture & Behavioral Safety Transformation',
+    'HSE Culture & Behavioral Safety Transformation',
     'Life Safety Code Advisory (NFPA 101 / NBC: Design, Audit & Retrofit)',
     'Regulatory Compliance & Management Systems (ISO 45001, ISO 14001, NFPA, NBC)',
     'Safety by Design / Prevention through Design',

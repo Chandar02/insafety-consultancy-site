@@ -6,7 +6,7 @@ export const dynamic = "force-dynamic";
    ============================ */
 export const metadata = {
   title: {
-    default: "HSSE (HSE) & Process Safety Consultant India | InSafety Services",
+    default: "HSE/EHS Risk & Process Safety Consultant India | InSafety",
     template: "%s | InSafety Services",
   },
   description:
@@ -15,9 +15,7 @@ export const metadata = {
     "HSE consultant India",
     "EHS consultant India",
     "OHS consultant India",
-    "HSSE consultant India",
     "safety consultant India",
-    "HSSEF consultant India",
     "health safety environment consultant India",
     "safety advisor India",
     "principal safety consultant India",
@@ -87,7 +85,7 @@ export const metadata = {
     canonical: "https://www.insafetyservices.com/",
   },
   openGraph: {
-    title: "HSSE (HSE) & Process Safety Consultant India | InSafety Services",
+    title: "HSE/EHS Risk & Process Safety Consultant India | InSafety",
     description:
       "Safety audits, risk management, process safety, legal compliance and crisis management. From strategy to site work, for Indian and global clients.",
     url: "https://www.insafetyservices.com/",
@@ -96,7 +94,7 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.insafetyservices.com/insafety-share-hsse.png",
+        url: "https://www.insafetyservices.com/insafety-share-hse.png",
         width: 1200,
         height: 627,
         alt: "InSafety Services – Safety Consultant India",
@@ -105,10 +103,10 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "HSSE (HSE) & Process Safety Consultant India | InSafety Services",
+    title: "HSE/EHS Risk & Process Safety Consultant India | InSafety",
     description:
       "Safety audits, risk management, process safety, legal compliance and crisis management. From strategy to site work, for Indian and global clients.",
-    images: ["https://www.insafetyservices.com/insafety-share-hsse.png"],
+    images: ["https://www.insafetyservices.com/insafety-share-hse.png"],
   },
   robots: {
     index: true,
