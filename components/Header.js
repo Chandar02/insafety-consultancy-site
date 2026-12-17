@@ -42,6 +42,14 @@ export default function Header() {
         const handleScroll = () => {
     if (window.scrollY < 50) {
         setActiveSection("home");
+        return;
+    }
+    // The contact section is not a menu item, and the page ends before it can reach
+    // the observer band above. Without this, the last menu item above it
+    // (Risk Calculator) stays underlined while the contact form is on screen.
+    const contactEl = document.getElementById("contact-form-anchor");
+    if (contactEl && contactEl.getBoundingClientRect().top < window.innerHeight * 0.5) {
+        setActiveSection("contact-form-anchor");
     }
 };
 window.addEventListener("scroll", handleScroll);
