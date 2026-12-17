@@ -1,5 +1,4 @@
 // app/layout.js
-export const dynamic = "force-dynamic";
 
 /* ============================
    SEO METADATA
