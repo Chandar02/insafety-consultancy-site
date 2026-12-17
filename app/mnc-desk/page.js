@@ -37,9 +37,9 @@ export const metadata = {
     type: "website",
     images: [
       {
-        url: "https://www.insafetyservices.com/InSafety_Logo_Full.svg",
+        url: "https://www.insafetyservices.com/insafety-share-hse.png",
         width: 1200,
-        height: 630,
+        height: 627,
         alt: "InSafety Services – Global MNC Desk",
       },
     ],
@@ -49,7 +49,7 @@ export const metadata = {
     title: "Global MNC Desk | HSE Compliance for Foreign Companies in India",
     description:
       "Safety support for multinational companies operating or expanding in India, linking global standards with Indian law.",
-    images: ["https://www.insafetyservices.com/InSafety_Logo_Full.svg"],
+    images: ["https://www.insafetyservices.com/insafety-share-hse.png"],
   },
 };
 
