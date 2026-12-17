@@ -661,8 +661,8 @@ h1, h2, h3, h4, h5, h6 {
   justify-content: center;
 }
 .header-logo-badge img {
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   object-fit: contain;
 }
 .header-logo-text {
@@ -671,17 +671,17 @@ h1, h2, h3, h4, h5, h6 {
 }
 @media (max-width: 1366px) {
   .header-logo-badge { width: 44px; height: 44px; }
-  .header-logo-badge img { width: 33px; height: 33px; }
+  .header-logo-badge img { width: 35px; height: 35px; }
 }
 @media (max-width: 768px) {
   .main-header .header-logo-link { gap: 8px; }
   .header-logo-badge { width: 38px; height: 38px; }
-  .header-logo-badge img { width: 28px; height: 28px; }
+  .header-logo-badge img { width: 30px; height: 30px; }
 }
 /* Narrow laptops: slimmer badge and tagline so the logo never crowds the menu */
 @media (min-width: 1024px) and (max-width: 1199px) {
   .main-header .header-logo-link { gap: 8px; }
   .header-logo-badge { width: 34px; height: 34px; }
-  .header-logo-badge img { width: 26px; height: 26px; }
+  .header-logo-badge img { width: 27px; height: 27px; }
   .main-header .site-tagline { font-size: 0.56rem; }
 }
