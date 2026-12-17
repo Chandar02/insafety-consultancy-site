@@ -1,8 +1,11 @@
 "use client";
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 
 export default function Header() {
+    const pathname = usePathname();
+    const isHome = pathname === "/";
     const [activeSection, setActiveSection] = useState("home");
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -19,6 +22,9 @@ export default function Header() {
 
     // Intersection Observer perfectly tracks where you are on the screen
     useEffect(() => {
+        // Scroll tracking only applies to the home page sections.
+        if (!isHome) return;
+
         const handleIntersect = (entries) => {
             entries.forEach((entry) => {
                 if (entry.isIntersecting) {
@@ -57,7 +63,7 @@ return () => {
     observer.disconnect();
     window.removeEventListener("scroll", handleScroll);
 };
-    }, []);
+    }, [isHome]);
 
     const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
     const closeMenu = () => setIsMenuOpen(false);
@@ -97,7 +103,11 @@ return () => {
                 <ul className="nav-list">
                     {navItems.map((item) => {
                         const sectionId = item.href.replace("/#", "");
-                        const isActive = activeSection === sectionId;
+                        // On the home page follow the scroll position. On other pages, highlight
+                        // the item that points to that page (MNC Desk), otherwise nothing.
+                        const isActive = isHome
+                            ? activeSection === sectionId
+                            : item.href === pathname;
 
                         return (
                             <li key={item.name} className="nav-item">
