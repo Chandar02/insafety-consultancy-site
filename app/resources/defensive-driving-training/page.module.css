@@ -360,3 +360,25 @@
     padding-top: 99px;
   }
 }
+
+/* iPhone and Firefox phones: globals.css makes the header sticky there, so it
+   already takes up its own space and the page needs only the 24px gap. */
+@supports (-moz-appearance: none) or (-webkit-touch-callout: none) {
+  @media (max-width: 600px) {
+    .article {
+      padding-top: 24px;
+    }
+  }
+}
+
+/* "Contact" button target: land the contact section below the header.
+   Adds to the 30px scroll-padding-top in globals.css. */
+.contactAnchor {
+  scroll-margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+  .contactAnchor {
+    scroll-margin-top: 45px;
+  }
+}

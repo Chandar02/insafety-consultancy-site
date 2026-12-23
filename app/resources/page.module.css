@@ -148,3 +148,13 @@
     padding-top: 99px;
   }
 }
+
+/* iPhone and Firefox phones: globals.css makes the header sticky there, so it
+   already takes up its own space and the page needs only the 24px gap. */
+@supports (-moz-appearance: none) or (-webkit-touch-callout: none) {
+  @media (max-width: 600px) {
+    .hero {
+      padding-top: 24px;
+    }
+  }
+}

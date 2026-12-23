@@ -237,15 +237,12 @@ export default function DefensiveDrivingArticle() {
               <h3>Aim High in Steering</h3>
               <p>
                 Look 15 to 20 seconds ahead of your vehicle, not at the bumper in front of you. On a
-                national highway at 60&nbsp;km/h, that means your eyes should be scanning 250 to 350
-                metres ahead. At 80&nbsp;km/h, it&rsquo;s 350 to 450 metres.
+                national highway at 60&nbsp;km/h, that means your eyes should be scanning 250 to 330 metres ahead. At 80&nbsp;km/h, it&rsquo;s 330 to 440 metres.
               </p>
               <p>
                 On NH roads, hazards don&rsquo;t announce themselves. A stationary truck with no tail
                 lights parked in the left lane. A tractor entering from an uncontrolled crossing.
-                Cattle on the road at dusk. If a driver&rsquo;s eyes are fixed 30 metres ahead, they
-                have roughly 1.5 seconds to react at highway speed. At 350 metres, they have 15
-                seconds. That&rsquo;s the difference between a near-miss and a fatality.
+                Cattle on the road at dusk. At 80&nbsp;km/h, 30 metres is under 1.5 seconds of travel. 330 metres is about 15 seconds. That&rsquo;s the difference between a near-miss and a fatality.
               </p>
             </div>
           </div>
@@ -544,7 +541,7 @@ export default function DefensiveDrivingArticle() {
         </div>
       </article>
 
-      <div id="contact">
+      <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />
       </div>
     </>
