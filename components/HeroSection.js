@@ -24,7 +24,7 @@ export default function HeroSection() {
                 <h1 className="hero-title">
                     HSE/EHS Risk, Audits, Training and Consulting
                 </h1>
-                <p style={{ color: '#ffffff', fontSize: '1.15em', fontStyle: 'italic', marginTop: '0', marginBottom: '10px', textAlign: 'center' }}>
+                <p style={{ color: 'var(--primary-blue)', fontSize: '1.15em', fontStyle: 'italic', marginTop: '0', marginBottom: '10px', textAlign: 'center', opacity: 0.75 }}>
                     Transforming Safety from Policy to Practice
                 </p>
                 <div className="hero-subtitle">

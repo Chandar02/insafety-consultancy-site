@@ -476,12 +476,12 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Main headline - keep size as requested */
 .hero-title {
-  font-size: 2.8em;
+  font-size: 2.5em;
   font-weight: 700;
   color: var(--primary-blue);
-  margin-bottom: 32px;
+  margin-bottom: 8px;
   line-height: 1.25;
-  text-align: center;  
+  text-align: center;
 }
 
 /* Body text container */
@@ -528,8 +528,8 @@ h1, h2, h3, h4, h5, h6 {
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .hero-title {
-    font-size: 2.2em;
-    margin-bottom: 24px;
+    font-size: 2em;
+    margin-bottom: 6px;
     white-space: normal; /* KEEP — critical for mobile wrapping */
   }
 
@@ -557,7 +557,7 @@ h1, h2, h3, h4, h5, h6 {
   }
 
   .hero-title {
-    font-size: 1.8em;
+    font-size: 1.6em;
   }
 
   .hero-subtitle {
