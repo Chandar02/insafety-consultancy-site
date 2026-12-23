@@ -108,7 +108,7 @@ return () => {
                         // the item that points to that page (MNC Desk), otherwise nothing.
                         const isActive = isHome
                             ? activeSection === sectionId
-                            : item.href === pathname;
+                            : pathname === item.href || pathname.startsWith(`${item.href}/`);
 
                         return (
                             <li key={item.name} className="nav-item">
