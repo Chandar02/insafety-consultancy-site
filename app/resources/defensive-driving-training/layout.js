@@ -38,7 +38,7 @@ const jsonLd = {
           name: "Is defensive driving training legally mandatory for industrial fleets in India?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No single Indian law mandates 'defensive driving training' by name, but the OSH Code 2020 (which subsumes the Factories Act and CLRA Act), the Motor Vehicles Act (amended 2019), and sector-specific standards like OISD-GDN-206 and DGMS Mines Vocational Training Rules collectively require documented driver training, competency assessment, and workplace safety for both regular and contract drivers.",
+            text: "No single Indian law mandates 'defensive driving training' by name. The OSH Code 2020, which replaced the Factories Act and CLRA Act, places a general safety duty on employers. The Motor Vehicles Act (amended 2019) governs conduct on the road. Sector requirements such as OISD-GDN-206 (petroleum) and DGMS vocational training (mines) apply where relevant.",
           },
         },
         {
@@ -54,7 +54,7 @@ const jsonLd = {
           name: "How often should industrial fleet drivers take refresher training?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "At least annually, supported by a 30-day post-training behavioural observation and a 90-day telematics and incident data review.",
+            text: "We recommend driver safety training refreshers at least annually, supported by a 30-day post-training behavioural observation and a 90-day telematics and incident data review.",
           },
         },
         {

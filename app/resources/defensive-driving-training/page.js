@@ -44,11 +44,11 @@ const scorecardItems = [
     evidence: "Baseline metrics and review date",
   },
   {
-    label: "Trainer holds verifiable defensive driving instructor qualification",
+    label: "Trainer\u2019s defensive driving training and experience can be verified",
     evidence: "Qualification certificate or training record",
   },
   {
-    label: "Indian statutory requirements addressed (CMVR, MV Act, Factories Act for in-plant)",
+    label: "Indian statutory requirements addressed (CMVR, MV Act, OSH Code 2020 for in-plant)",
     evidence: "Statutory reference list in training material",
   },
   {
@@ -65,7 +65,7 @@ const vehicles = [
     type: "HCV (Multi-axle, Trailer)",
     risk: "Rollover, rear-end collision on highways, blind-spot strikes",
     priority: "Aim High in Steering, Leave Yourself an Out",
-    adaptation: "Extended following distance (6\u20138 seconds), speed management on curves and downgrades, left-turn blind-spot protocol",
+    adaptation: "Extended following distance (suggested company limit: 6\u20138 seconds), seat belts for everyone on board, speed management on curves and downgrades, left-turn blind-spot protocol",
   },
   {
     type: "LCV (Tata Ace, Eicher Pro)",
@@ -77,19 +77,19 @@ const vehicles = [
     type: "Company Cars (Sedan, SUV)",
     risk: "Highway speeding, fatigue on long-distance travel",
     priority: "Aim High in Steering, Keep Your Eyes Moving",
-    adaptation: "Speed governor compliance, journey management (maximum 8 hours or 500 km per day), night driving restrictions",
+    adaptation: "Company speed limit monitored by telematics, seat belts for everyone on board, journey management (suggested company limit: 8 hours or 500 km per day), night driving restrictions. Never drive faster than you can stop within the distance your headlights show",
   },
   {
     type: "Two-wheelers (Plant commute, last-mile delivery)",
     risk: "Intersection collisions, being unseen by larger vehicles",
     priority: "Make Sure They See You, Leave Yourself an Out",
-    adaptation: "High-visibility vest mandate, intersection approach speed reduction, no riding in HCV blind spots",
+    adaptation: "ISI-marked helmets for rider and pillion, high-visibility vest mandate, intersection approach speed reduction, no riding in HCV blind spots",
   },
   {
-    type: "In-plant PIVs (Forklift, Reach Truck, Mobile Crane)",
+    type: "In-plant vehicles and mobile equipment (Forklift, Reach Truck, Mobile Crane)",
     risk: "Pedestrian strikes, tip-over, load drops",
     priority: "Get the Big Picture, Leave Yourself an Out",
-    adaptation: "Pedestrian-free zones, speed zoning (5/10/15 km/h by area), three-point seatbelt and overhead guard compliance",
+    adaptation: "Pedestrian-free zones, speed zoning (suggested company limits: 5/10/15 km/h by area), seat belt or operator restraint and overhead guard compliance",
   },
 ];
 
@@ -112,7 +112,7 @@ function Scorecard() {
   let resultText = "Tick the items that apply to your current programme.";
   if (score >= 8) {
     resultClass = styles.scoreMature;
-    resultText = `${score}/10 \u2014 Mature programme. Your defensive driving training has the structural elements that actually change driver behaviour.`;
+    resultText = `${score}/10 \u2014 Mature programme. The main elements of your defensive driving training are in place.`;
   } else if (score >= 5) {
     resultClass = styles.scoreGaps;
     resultText = `${score}/10 \u2014 Structural gaps. The classroom piece may be strong, but post-training follow-through or risk assessment is likely missing.`;
@@ -164,7 +164,7 @@ export default function DefensiveDrivingArticle() {
           report. That&rsquo;s 506 lives lost every day, up from 485 daily in 2024.
         </p>
         <p>
-          For anyone running an industrial fleet, three numbers from that report should keep you up
+          For anyone running an industrial fleet or planning road safety training for employees, three numbers from that report should keep you up
           at night.
         </p>
 
@@ -173,7 +173,7 @@ export default function DefensiveDrivingArticle() {
           <div className={styles.statCard}>
             <span className={styles.statNumber}>70.4%</span>
             <span className={styles.statLabel}>
-              of road fatalities caused by over-speeding, far ahead of drunk driving or mechanical failure
+              of road fatalities caused by over-speeding
             </span>
           </div>
           <div className={styles.statCard}>
@@ -183,36 +183,32 @@ export default function DefensiveDrivingArticle() {
             </span>
           </div>
           <div className={styles.statCard}>
-            <span className={styles.statNumber}>83.3%</span>
+            <span className={styles.statNumber}>81.6%</span>
             <span className={styles.statLabel}>
-              of fatalities in the 18&ndash;60 working-age group: your employees, your contractors,
-              and your delivery partners
+              of those killed were of working age (18 to 60)
             </span>
           </div>
         </div>
 
         <p>
           Rear-end collisions emerged as the single biggest type of road accident in India in 2025,
-          claiming over 44,000 lives. Every one of those was preventable with a following distance of
-          four seconds instead of one.
+          claiming over 44,000 lives. A longer following distance, at least four seconds, gives drivers time to stop.
         </p>
         <p>
-          And the trend is getting worse. Accident severity has increased from 29 deaths per 100
-          accidents in 2015 to 36.7 in 2025. Crashes are becoming more lethal even as vehicle safety
-          improves. The gap is driver behaviour.
+          Severity rose from 29.0 to 36.7 deaths per 100 accidents between 2015 and 2025. Driver behaviour is one part you can act on.
         </p>
 
         {/* ---- THE PROBLEM ---- */}
         <h2>The Problem With Most Defensive Driving Training in India</h2>
         <p>
-          Most defensive driving training in India follows one of two patterns. The first is a
+          Much of the defensive driving training we see in India follows one of two patterns. The first is a
           half-day classroom session where a trainer reads through slides about traffic rules, shows a
           few crash videos, and hands out certificates. The second is a behind-the-wheel observation
           where someone rides along, ticks boxes on a checklist, and writes &ldquo;needs improvement
           in lane discipline.&rdquo;
         </p>
         <p>
-          Neither works. And the reason is simple: they treat every fleet the same way.
+          Both fall short when every fleet gets the same course.
         </p>
         <p>
           A pharma cold-chain fleet running refrigerated LCVs on the Mumbai&ndash;Pune Expressway at
@@ -230,10 +226,7 @@ export default function DefensiveDrivingArticle() {
         {/* ---- SMITH SYSTEM ---- */}
         <h2>The Smith System: Five Principles That Actually Prevent Crashes</h2>
         <p>
-          The Smith System was developed in the United States in 1952 by Harold Smith. It has been
-          adopted by military forces, emergency services, and logistics companies across the world
-          because it works on a single premise: crashes are caused by what the driver fails to see,
-          not by what appears in front of them.
+          The Smith System was developed in the United States in 1952 by Harold Smith. It is used by commercial fleets, and it teaches drivers to see hazards early and keep space.
         </p>
 
         <div className={styles.principles}>
@@ -271,9 +264,7 @@ export default function DefensiveDrivingArticle() {
                 <strong>Indian context:</strong> Mixed traffic is India&rsquo;s defining road
                 characteristic. A two-lane state highway will carry HCVs, auto-rickshaws,
                 two-wheelers, bullock carts, pedestrians, and cyclists simultaneously. Getting the
-                big picture means the driver knows that the auto-rickshaw two vehicles ahead is going
-                to cut across to the right without signalling, because they always do at that
-                junction.
+                big picture means the driver expects that the auto-rickshaw two vehicles ahead may cut across to the right without signalling.
               </p>
             </div>
           </div>
@@ -308,10 +299,7 @@ export default function DefensiveDrivingArticle() {
               </p>
               <p>
                 <strong>Indian context:</strong> This is the hardest principle to practise on Indian
-                roads, because every gap gets filled. But it&rsquo;s also the most valuable. When the
-                oncoming HCV crosses the centreline during an overtake (and it will), the driver who
-                has left space on the left shoulder survives. The driver boxed between a truck and the
-                median barrier doesn&rsquo;t.
+                roads, because every gap gets filled. But it&rsquo;s also the most valuable. When an oncoming HCV crosses the centreline during an overtake, the driver who has left space on the left has somewhere to go. The driver boxed between a truck and the median barrier has not.
               </p>
             </div>
           </div>
@@ -329,19 +317,20 @@ export default function DefensiveDrivingArticle() {
                 <strong>Indian context:</strong> In Western training programmes, this principle
                 emphasises eye contact and indicator use. In India, it means something different. It
                 means using the horn to warn early rather than out of frustration. Two short taps
-                before overtaking an HCV. Headlight flash when approaching a blind curve. High beam
-                dipped to low beam when meeting oncoming traffic, not because the law says so, but
-                because a blinded oncoming driver is a dead one.
+                before overtaking an HCV. Headlight flash when approaching a blind curve. High beam dipped to low beam for oncoming traffic, so you don&rsquo;t blind the other driver.
               </p>
             </div>
           </div>
         </div>
 
+        <p>
+          We teach from Smith System principles. We aren&rsquo;t a Smith System licensee.
+        </p>
+
         {/* ---- VEHICLE ADAPTATION ---- */}
         <h2>Adapting the Smith System by Vehicle Category</h2>
         <p>
-          A single training deck applied identically to all vehicle types is lazy consulting. Each
-          vehicle category has distinct risk profiles.
+          A single training deck applied identically to all vehicle types is lazy consulting. Each vehicle category has distinct risk profiles, and heavy vehicle driver safety is not car safety on a bigger scale.
         </p>
         <div className={styles.vehicleGrid}>
           {vehicles.map((v, i) => (
@@ -381,15 +370,14 @@ export default function DefensiveDrivingArticle() {
             forklift can cross the painted line, the line doesn&rsquo;t protect anyone. Bollards do.
           </li>
           <li>
-            <strong>Reversing protocol.</strong> More in-plant fatalities happen during reversing
-            than during forward travel. Spotter requirements, reversing cameras, audible alarms, and
+            <strong>Reversing protocol.</strong> Reversing is a high-risk movement. Spotter requirements, reversing cameras, audible alarms, and
             designated reversing areas are not optional extras. They&rsquo;re the minimum.
           </li>
           <li>
             <strong>Competency assessment.</strong> An employee who holds a driving licence from an
             RTO has demonstrated the ability to pass a government test. They have not demonstrated
             the ability to operate a 3-tonne counterbalance forklift in a congested warehouse.
-            Separate competency assessment for each vehicle type, renewed annually, is the standard.
+            Separate competency assessment for each vehicle type, renewed annually, is what we recommend.
           </li>
         </ul>
 
@@ -399,6 +387,9 @@ export default function DefensiveDrivingArticle() {
           End-of-session feedback forms only tell you whether participants liked the trainer, not
           whether they can drive more safely. A defensive driving programme that doesn&rsquo;t track
           behavioural change over 90 days hasn&rsquo;t been evaluated at all.
+        </p>
+        <p>
+          The four levels below follow the Kirkpatrick model of training evaluation.
         </p>
         <p>
           <strong>Level 1: Reaction (Day 0).</strong> Did the participant find the training
@@ -420,8 +411,7 @@ export default function DefensiveDrivingArticle() {
         <p>
           <strong>Level 4: Results (Quarter-on-quarter).</strong> Fleet incident rate, near-miss
           reporting frequency, vehicle damage costs, insurance claims. If defensive driving training
-          works, these numbers move. If they don&rsquo;t move, the training didn&rsquo;t work,
-          regardless of how good the classroom session was.
+          works, these numbers move. If they don&rsquo;t move, check the training, supervision, routes and schedules.
         </p>
 
         {/* ---- SCORECARD ---- */}
@@ -444,34 +434,25 @@ export default function DefensiveDrivingArticle() {
           (Regulation and Abolition) Act 1970, and other workplace safety statutes into a single
           framework. Under the Code, the employer must ensure the safety and health of every worker
           at the establishment, which extends to vehicle operations on premises and to contract
-          drivers operating within or for the establishment. Until the Code&rsquo;s rules are fully
-          notified state by state, the existing acts continue to apply, but the direction is clear:
-          one law, one obligation, no gaps between &ldquo;our employee&rdquo; and &ldquo;their
-          contractor.&rdquo;
+          drivers operating within or for the establishment. The Code has been in force since 21 November 2025. It repealed the Factories Act. Some older rules continue until new Central or State rules replace them.
         </p>
         <p>
           <strong>Motor Vehicles Act, 1988 (amended 2019):</strong> On-road obligations sit outside
-          the OSH Code. Section 134A introduced mandatory electronic monitoring devices in public
-          service and goods vehicles. Section 177A increased penalties for dangerous driving. The
-          2019 amendment doubled or tripled fines for most traffic violations.
+          the OSH Code. The 2019 amendment raised penalties, including for dangerous driving (Section 184). Section 136A requires State Governments to ensure electronic monitoring and enforcement of road safety.
         </p>
         <p>
-          <strong>Sector-specific requirements:</strong> OISD-GDN-206 (oil and gas) mandates
-          documented driver training, competency assessment, and journey management. DGMS Mines
-          Vocational Training Rules require competency certification for all mobile equipment
-          operators. These sit alongside the OSH Code, not under it.
+          <strong>Sector-specific requirements:</strong> OISD-GDN-206 gives safety management system guidelines for the petroleum industry. For mines, DGMS vocational training now falls under the OSH (Central) Rules, 2026, which replaced the Mines Vocational Training Rules, 1966.
         </p>
         <p>
-          The practical effect: if one of your fleet vehicles is involved in a fatal accident and the
-          investigation reveals that the driver received no documented defensive driving training,
-          the employer faces personal criminal liability under the OSH Code (or the still-operative
-          Factories Act) and potential charges under BNS Section 106 (formerly IPC Section 304A,
-          causing death by negligence).
+          After a fatal crash, investigators can ask what the employer did to check driver competence.
+          Missing training records weaken your defence. Causing death by a rash or negligent act is
+          punishable under BNS Section 106 (formerly IPC Section 304A). Whether liability reaches the
+          employer depends on the facts, so take legal advice.
         </p>
 
         {/* ---- WHAT TO LOOK FOR ---- */}
         <h2>What to Look for in a Defensive Driving Training Provider</h2>
-        <p>Not all providers are equal. Here&rsquo;s what separates a credible programme from a tick-box exercise:</p>
+        <p>Not all providers are equal. Here&rsquo;s what separates credible fleet safety training from a tick-box exercise:</p>
         <p>
           <strong>They diagnose before they prescribe.</strong> A provider who sends you a standard
           proposal before reviewing your fleet composition, route profiles, incident history, and
@@ -501,11 +482,7 @@ export default function DefensiveDrivingArticle() {
           <div className={styles.faqItem}>
             <h3>Is defensive driving training legally mandatory for industrial fleets in India?</h3>
             <p>
-              No single Indian law mandates &ldquo;defensive driving training&rdquo; by name, but
-              the OSH Code 2020 (which subsumes the Factories Act and CLRA Act), the Motor Vehicles
-              Act (amended 2019), and sector-specific standards like OISD-GDN-206 and DGMS Mines
-              Vocational Training Rules collectively require documented driver training, competency
-              assessment, and workplace safety for both regular and contract drivers.
+              No single Indian law mandates &ldquo;defensive driving training&rdquo; by name. The OSH Code 2020, which replaced the Factories Act and CLRA Act, places a general safety duty on employers. The Motor Vehicles Act (amended 2019) governs conduct on the road. Sector requirements such as OISD-GDN-206 (petroleum) and DGMS vocational training (mines) apply where relevant.
             </p>
           </div>
 
@@ -522,8 +499,7 @@ export default function DefensiveDrivingArticle() {
           <div className={styles.faqItem}>
             <h3>How often should industrial fleet drivers take refresher training?</h3>
             <p>
-              At least annually, supported by a 30-day post-training behavioural observation and a
-              90-day telematics and incident data review.
+              We recommend driver safety training refreshers at least annually, supported by a 30-day post-training behavioural observation and a 90-day telematics and incident data review.
             </p>
           </div>
 

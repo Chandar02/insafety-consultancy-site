@@ -6,7 +6,7 @@ import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources";
-const pageTitle = "HSSE Resources for Indian Industry";
+const pageTitle = "HSE/EHS Resources for Indian Industry";
 const pageDescription =
   "Practical guides, evaluation tools and reference data for safety, security and environment professionals managing Indian industrial operations.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
@@ -66,7 +66,7 @@ export default function ResourcesPage() {
           <h1>Resources</h1>
           <p>
             Practical guides, evaluation tools and reference data drawn from 35
-            years of cross-sector HSSE work across Indian industry. Each article
+            years of cross-sector HSE/EHS work across Indian industry. Each article
             includes statutory references, decision frameworks and something you
             can use on site the same week.
           </p>
