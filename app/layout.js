@@ -144,13 +144,12 @@ import ServiceSchema from "../components/schema/ServiceSchema";
 export default function RootLayout({ children }) {
   return (
     <html lang="en-IN" style={{ margin: 0, padding: 0 }}>
-      <head>
+      <head />
+      <body style={{ margin: 0, padding: 0 }}>
         {/* Structured Data – Invisible to users, read by Google */}
         <OrganizationSchema />
         <PersonSchema />
         <ServiceSchema />
-      </head>
-      <body style={{ margin: 0, padding: 0 }}>
         <Header />
         <main style={{ margin: 0, padding: 0 }}>
           {children}
