@@ -15,8 +15,9 @@ export default function Header() {
         { name: "Industries", href: "/#industries" },
         { name: "Why Choose Us", href: "/#why-us" },
         { name: "Methodology", href: "/#methodology" },
-        { name: "Leadership", href: "/#leadership" },
+        { name: "About Us", href: "/#about-us" },
         { name: "Risk Calculator", href: "/#risk-calculator" },
+        { name: "Resources", href: "/resources" },
         { name: "MNC Desk", href: "/mnc-desk" }
     ];
 

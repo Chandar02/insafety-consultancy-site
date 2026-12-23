@@ -54,8 +54,8 @@ export default function Home() {
           <Methodology />
         </section>
 
-        {/* SECTION 6 – Leadership */}
-        <section id="leadership" aria-label="Leadership">
+        {/* SECTION 6 – About Us */}
+        <section id="about-us" aria-label="About Us">
           <LeadershipSection />
         </section>
 
