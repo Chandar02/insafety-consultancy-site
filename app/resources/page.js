@@ -44,40 +44,59 @@ const articles = [
       "Smith System principles adapted for HCV, LCV, car and two-wheeler fleets on Indian roads. MoRTH 2025 fatality data, vehicle-specific adaptations, and an interactive fleet evaluation scorecard.",
     category: "Transport Safety",
     date: "2026-12-23",
+    readingTime: "12 min read",
   },
 ];
 
+function formatDate(dateStr) {
+  const d = new Date(dateStr + "T00:00:00");
+  return d.toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+  });
+}
+
 export default function ResourcesPage() {
   return (
-    <main className={styles.shell}>
-      {/* ── Page header ── */}
+    <>
+      {/* ── Hero banner ── */}
       <section className={styles.hero}>
-        <h1>Resources</h1>
-        <p>
-          Practical guides, evaluation tools and reference data drawn from 35
-          years of cross-sector HSSE work across Indian industry. Each article
-          includes statutory references, decision frameworks and something you
-          can use on site the same week.
-        </p>
+        <div className={styles.heroInner}>
+          <h1>Resources</h1>
+          <p>
+            Practical guides, evaluation tools and reference data drawn from 35
+            years of cross-sector HSSE work across Indian industry. Each article
+            includes statutory references, decision frameworks and something you
+            can use on site the same week.
+          </p>
+        </div>
       </section>
 
-      {/* ── Article cards ── */}
-      <section className={styles.grid}>
-        {articles.map((article) => (
-          <Link
-            key={article.slug}
-            href={`/resources/${article.slug}`}
-            className={styles.card}
-          >
-            <span className={styles.category}>{article.category}</span>
-            <h2 className={styles.cardTitle}>{article.title}</h2>
-            <p className={styles.cardDesc}>{article.description}</p>
-            <span className={styles.readLink}>Read article →</span>
-          </Link>
-        ))}
-      </section>
+      <main className={styles.shell}>
+        {/* ── Article cards ── */}
+        <section className={styles.grid}>
+          {articles.map((article) => (
+            <Link
+              key={article.slug}
+              href={`/resources/${article.slug}`}
+              className={styles.card}
+            >
+              <span className={styles.category}>{article.category}</span>
+              <h2 className={styles.cardTitle}>{article.title}</h2>
+              <p className={styles.cardDesc}>{article.description}</p>
+              <div className={styles.cardMeta}>
+                <span className={styles.date}>{formatDate(article.date)}</span>
+                <span className={styles.dot}>·</span>
+                <span className={styles.readTime}>{article.readingTime}</span>
+              </div>
+              <span className={styles.readLink}>Read article →</span>
+            </Link>
+          ))}
+        </section>
 
-      <ContactFooter />
-    </main>
+        <ContactFooter />
+      </main>
+    </>
   );
 }

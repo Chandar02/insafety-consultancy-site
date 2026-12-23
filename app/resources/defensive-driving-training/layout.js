@@ -38,7 +38,7 @@ const jsonLd = {
           name: "Is defensive driving training legally mandatory for industrial fleets in India?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No single Indian law mandates 'defensive driving training' by name, but the Factories Act (Sections 7A and 40B), Motor Vehicles Act (amended 2019), CLRA Act, OISD-GDN-206 (oil and gas), and DGMS Mines Vocational Training Rules require documented driver training, competency assessment, and workplace safety for both regular and contract drivers.",
+            text: "No single Indian law mandates 'defensive driving training' by name, but the OSH Code 2020 (which subsumes the Factories Act and CLRA Act), the Motor Vehicles Act (amended 2019), and sector-specific standards like OISD-GDN-206 and DGMS Mines Vocational Training Rules collectively require documented driver training, competency assessment, and workplace safety for both regular and contract drivers.",
           },
         },
         {

@@ -157,7 +157,7 @@ export default function DefensiveDrivingArticle() {
         </h1>
 
         {/* ---- HOOK ---- */}
-        <h2>506 Deaths a Day. Your Fleet Is Part of That Number.</h2>
+        <h2>506 Deaths a Day in 2025. Your Fleet Is Part of That Number.</h2>
         <p>
           India recorded 5,03,945 road accidents in 2025, resulting in 1,84,769 fatalities and
           injuries to 4,94,321 people, according to MoRTH&rsquo;s <em>Road Accidents in India 2025</em>{" "}
@@ -436,39 +436,37 @@ export default function DefensiveDrivingArticle() {
         <h2>Indian Statutory Framework for Fleet Driver Training</h2>
         <p>
           No single Indian statute mandates &ldquo;defensive driving training&rdquo; by name. But
-          multiple regulations create the obligation:
+          the obligation exists, and it starts with one overarching law.
         </p>
         <p>
-          <strong>Factories Act, 1948 (Section 7A, 40B):</strong> The occupier must ensure the
-          safety and health of all persons at the workplace. This extends to vehicle operations
-          within factory premises.
+          <strong>The Occupational Safety, Health and Working Conditions Code, 2020 (OSH Code):</strong>{" "}
+          This is the umbrella legislation. It subsumes the Factories Act 1948, the Contract Labour
+          (Regulation and Abolition) Act 1970, and other workplace safety statutes into a single
+          framework. Under the Code, the employer must ensure the safety and health of every worker
+          at the establishment, which extends to vehicle operations on premises and to contract
+          drivers operating within or for the establishment. Until the Code&rsquo;s rules are fully
+          notified state by state, the existing acts continue to apply, but the direction is clear:
+          one law, one obligation, no gaps between &ldquo;our employee&rdquo; and &ldquo;their
+          contractor.&rdquo;
         </p>
         <p>
-          <strong>Motor Vehicles Act, 1988 (amended 2019):</strong> Section 134A introduced
-          mandatory electronic monitoring devices in public service and goods vehicles. Section 177A
-          increased penalties for dangerous driving. The 2019 amendment doubled or tripled fines for
-          most traffic violations.
+          <strong>Motor Vehicles Act, 1988 (amended 2019):</strong> On-road obligations sit outside
+          the OSH Code. Section 134A introduced mandatory electronic monitoring devices in public
+          service and goods vehicles. Section 177A increased penalties for dangerous driving. The
+          2019 amendment doubled or tripled fines for most traffic violations.
         </p>
         <p>
-          <strong>OISD Standards (Oil Industry):</strong> OISD-GDN-206 on Road Safety Management
-          requires documented driver training, competency assessment, and journey management for all
-          oil industry operations.
-        </p>
-        <p>
-          <strong>DGMS (Mining):</strong> Mines Vocational Training Rules require competency
-          certification for operation of all mobile equipment in mines.
-        </p>
-        <p>
-          <strong>Contract labour:</strong> Under the CLRA Act, the principal employer bears
-          responsibility for the safety of contract workers, including contract drivers operating
-          vehicles within or for the establishment.
+          <strong>Sector-specific requirements:</strong> OISD-GDN-206 (oil and gas) mandates
+          documented driver training, competency assessment, and journey management. DGMS Mines
+          Vocational Training Rules require competency certification for all mobile equipment
+          operators. These sit alongside the OSH Code, not under it.
         </p>
         <p>
           The practical effect: if one of your fleet vehicles is involved in a fatal accident and the
           investigation reveals that the driver received no documented defensive driving training,
-          the occupier and the safety officer face personal criminal liability under the Factories
-          Act and potential charges under BNS Section 106 (formerly IPC Section 304A, causing death
-          by negligence).
+          the employer faces personal criminal liability under the OSH Code (or the still-operative
+          Factories Act) and potential charges under BNS Section 106 (formerly IPC Section 304A,
+          causing death by negligence).
         </p>
 
         {/* ---- WHAT TO LOOK FOR ---- */}
@@ -504,10 +502,10 @@ export default function DefensiveDrivingArticle() {
             <h3>Is defensive driving training legally mandatory for industrial fleets in India?</h3>
             <p>
               No single Indian law mandates &ldquo;defensive driving training&rdquo; by name, but
-              the Factories Act (Sections 7A and 40B), Motor Vehicles Act (amended 2019), CLRA Act,
-              OISD-GDN-206 (oil and gas), and DGMS Mines Vocational Training Rules require
-              documented driver training, competency assessment, and workplace safety for both
-              regular and contract drivers.
+              the OSH Code 2020 (which subsumes the Factories Act and CLRA Act), the Motor Vehicles
+              Act (amended 2019), and sector-specific standards like OISD-GDN-206 and DGMS Mines
+              Vocational Training Rules collectively require documented driver training, competency
+              assessment, and workplace safety for both regular and contract drivers.
             </p>
           </div>
 
@@ -549,7 +547,7 @@ export default function DefensiveDrivingArticle() {
             assessment covering route analysis, vehicle inventory, incident history, and telematics
             baseline, so the training addresses what your fleet actually needs.
           </p>
-          <a href="/#contact" className={styles.ctaButton}>
+          <a href="#contact" className={styles.ctaButton}>
             Contact InSafety Services for a fleet safety consultation &rarr;
           </a>
         </div>
@@ -570,7 +568,9 @@ export default function DefensiveDrivingArticle() {
         </div>
       </article>
 
-      <ContactFooter />
+      <div id="contact">
+        <ContactFooter />
+      </div>
     </>
   );
 }
