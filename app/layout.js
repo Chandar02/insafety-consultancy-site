@@ -143,7 +143,7 @@ import ServiceSchema from "../components/schema/ServiceSchema";
    ============================ */
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN" style={{ margin: 0, padding: 0 }}>
+    <html lang="en-IN" data-scroll-behavior="smooth" style={{ margin: 0, padding: 0 }}>
       <head />
       <body style={{ margin: 0, padding: 0 }}>
         {/* Structured Data – Invisible to users, read by Google */}
