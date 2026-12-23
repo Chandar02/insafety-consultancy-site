@@ -35,5 +35,13 @@ export default function sitemap() {
       url: `${baseUrl}/physical-security-audit`,
       lastModified: "2026-12-03",
     },
+    {
+      url: `${baseUrl}/resources`,
+      lastModified: "2026-12-23",
+    },
+    {
+      url: `${baseUrl}/resources/defensive-driving-training`,
+      lastModified: "2026-12-23",
+    },
   ];
 }
