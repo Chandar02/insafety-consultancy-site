@@ -22,8 +22,11 @@ export default function HeroSection() {
             {/* Hero Content */}
             <div className="hero-content" style={{ paddingTop: '80px' }}>
                 <h1 className="hero-title">
-                    Transforming Safety from Policy to Practice
+                    HSE/EHS Risk, Audits, Training and Consulting
                 </h1>
+                <p style={{ color: '#ffffff', fontSize: '1.15em', fontStyle: 'italic', marginTop: '0', marginBottom: '10px', textAlign: 'center' }}>
+                    Transforming Safety from Policy to Practice
+                </p>
                 <div className="hero-subtitle">
                     <p>
                         At <strong>InSafety Services</strong>, we help you turn good safety intentions
