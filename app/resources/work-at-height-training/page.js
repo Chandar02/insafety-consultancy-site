@@ -8,7 +8,7 @@ const pageDescription = "Work at Height training in India: what the law requires
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: { canonical: pageUrl },
   openGraph: {
