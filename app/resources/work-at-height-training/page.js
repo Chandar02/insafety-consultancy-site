@@ -135,6 +135,7 @@ export default function WorkAtHeightArticle() {
 <li>What rescue arrangements the rules ask for</li>
 </ul>
 <h2>At what height is fall protection mandatory?</h2>
+<p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>People want one number. I can&rsquo;t give you an honest one.</p>
 <p>The old Factories Act, in Section 32(c), named no height at all. If you were likely to fall, you had to be protected. Construction rules give different figures for different things. In Maharashtra, for example, Rule 109(b) says a runway or ramp more than 3 m up needs a guardrail at least 1 m high on its open sides.</p>
 <p>Maharashtra factories do have a figure to work to. <a href="https://mahadish.in/media/post_image/Circular-15-2020.pdf">DISH Circular 15 of 2020</a> says that in general, fall protection is required for any height change of 4 feet or more. That&rsquo;s about 1.2 m. The circular calls its measures suggested while directing factories to follow them, so it isn&rsquo;t a rule under the Factories Rules. I still wouldn&rsquo;t start a factory permit any higher.</p>
@@ -160,6 +161,7 @@ export default function WorkAtHeightArticle() {
 <p>In Maharashtra, Rule 73F of the Maharashtra Factories Rules, 1963 deals with this. You need suitable ladders, duck ladders or crawling boards, properly supported, and a permit to work every time. Other States have their own wording, so check yours.</p>
 <p>I&rsquo;d also put a warning board at every roof access, cover or barricade the skylights, and write the crawling boards and lifeline route into the permit itself.</p>
 <h2>Work at height on construction sites</h2>
+<p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>Sites change daily. A new slab means a new edge, and one trade&rsquo;s small change to a scaffold becomes the next trade&rsquo;s problem. These are worth knowing from the Maharashtra BOCW Rules, 2007:</p>
 <ul>
 <li>Rule 68: buildings that will be 15 m or taller need overhead protection around the edge, at least 2 m wide.</li>
@@ -173,6 +175,7 @@ export default function WorkAtHeightArticle() {
 </ul>
 <p>Outside Maharashtra, use your own State&rsquo;s rules. Green and red scaffold tags help a worker decide quickly, but a tag is only as good as the inspection behind it. Check for overhead power lines too, and bring temporary supplies into your <a href="/electrical-safety-audit">electrical safety audit</a>.</p>
 <h2>Rescue plan for work at height</h2>
+<p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>A harness that holds has done half the job. The man is still hanging there, and he can faint. You&rsquo;ll hear this called suspension trauma. UK HSE&rsquo;s review says most people can get close to fainting within an hour, and one in five within 10 minutes.</p>
 <p>Is a rescue plan required by law? I haven&rsquo;t found a clause that asks for a written height rescue plan by name. For factories, <a href="https://mahadish.in/media/post_image/Circular-15-2020.pdf">DISH Circular 15 of 2020</a> does say to make preparations for emergency evacuations and rescues. Rule 69(6) does require equipment or means to save construction workers exposed to falls in Maharashtra, and Section 6 of the OSH Code puts a general duty on every employer. I wouldn&rsquo;t defend a site that had nothing ready.</p>
 <p>DISH&rsquo;s website also carries <a href="https://mahadish.in/media/post_image/Factories_standard.pdf">draft factory standards under Section 18 of the OSH Code</a>. They say means of rescue after a fall shall be made available, and ask for an external or in-house rescue system for anyone using fall arrest. I haven&rsquo;t found a gazette notification for them, so don&rsquo;t quote them as law yet. I&rsquo;d build to them anyway.</p>

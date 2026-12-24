@@ -111,10 +111,12 @@ export default function ConfinedSpaceArticle() {
 <p>A man bends over in a pit and doesn’t get up. His mate sees it and climbs straight down to help. Now there are two casualties, and the second one walked in with his eyes open.</p>
 <p>That’s the moment confined space training has to prepare people for. A slide on gas hazards won’t do it. People need to know what’s in the space, who tests it, who stays outside and how a man comes out without anyone rushing in after him.</p>
 <h2>What counts as a confined space?</h2>
+<p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>Don’t look only for vessels with manholes. DISH Maharashtra’s Circular 16 of 2020 names vessels, boilers, vats, tanks, chambers, silos, crystallisers and ETP or STP tanks, along with similar spaces where gas, fumes, vapour or dust may be present.</p>
 <p>Its circular for chemical factories, 8 of 2020, puts it more widely. It looks at how the space is built and what work goes on inside, and whether hazards exist or can develop there.</p>
 <h2>Which law applies?</h2>
 <p>The OSH Code, 2020 applies across India, but the rules under it, circulars, forms and authorities differ by State. Maharashtra is the worked example here.</p>
+<h3>Worked example: Maharashtra, with central rules</h3>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Where the work is</th><th>What to check</th></tr></thead>
@@ -178,6 +180,7 @@ export default function ConfinedSpaceArticle() {
 <p>For toxic limits, the circular points to the Second Schedule of the Factories Act, 1948, which has since been repealed. Check what your current rules and safety data sheets give, use the stricter figure, and write it on the permit, gas by gas.</p>
 <p>My advice is to test oxygen first, then flammables, then toxics, at the top, middle and bottom. Keep a monitor on the entrant throughout. A clean reading at 9 a.m. doesn’t promise clean air at 11. Never use pure oxygen to freshen a space.</p>
 <h2>Permit and roles</h2>
+<p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>A permit is only as good as the checks behind it. This split of roles is good practice.</p>
 <div className={styles.tableWrap}>
 <table>
@@ -194,6 +197,7 @@ export default function ConfinedSpaceArticle() {
 <p>Hot work inside needs its own controls. Under OISD-STD-105 (clause 5.3), a confined space entry permit must be supplemented by a hot or cold work permit, depending on the work, unless a composite permit is used.</p>
 <p>Tie this into your <a href="/safety-audits-management-systems">safety management system</a>, so isolation and permits don’t live in separate files.</p>
 <h2>Rescue</h2>
+<p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>Circular 16 asks for the rope, the ladder and the attendant. It doesn’t ask for a written rescue plan by name. I still wouldn’t let anyone enter without one.</p>
 <p>I recommend a full body harness with a retrieval line, which goes further than the circular’s safety belt. For vertical entry, rig a tripod or davit with a winch before the man goes in. Plan to pull him out from outside. Entry rescue is the last resort, for trained people wearing breathing apparatus.</p>
 <p>Check one thing on site. A manhole that meets the minimum may still be too tight for a man wearing a breathing apparatus set. Try it in a drill, not during an emergency. Where it won’t fit, stop and redesign the job or the opening.</p>

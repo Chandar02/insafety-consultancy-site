@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/fire-safety-training";
 const pageTitle = "Fire Safety Training in India: Law & Site Checklist";
-const pageDescription = "Fire safety training in India: national law, Maharashtra as a worked example, drills, extinguisher checks and a 6-point checklist for your own site.";
+const pageDescription = "Fire safety training in India: who needs it, what it covers and how often to repeat it, plus Maharashtra law, drills, Form B and a 6-point checklist.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
@@ -34,7 +34,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Fire Safety Training in India: Law & Site Checklist",
-      "description": "Fire safety training in India: national law, Maharashtra as a worked example, drills, extinguisher checks and a 6-point checklist for your own site.",
+      "description": "Fire safety training in India: who needs it, what it covers and how often to repeat it, plus Maharashtra law, drills, Form B and a 6-point checklist.",
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-24",
       "author": {
@@ -70,6 +70,22 @@ const jsonLd = {
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Rule 73-ZD requires a mock drill at least once in six months, based on the factory's own hazards. The Inspector must be told the date and scenario within 15 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should fire safety training be repeated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "I haven't found a general rule that fixes an interval for staff or warden training. I recommend an annual refresher, and earlier training after an incident, a failed drill, a change in layout or occupancy, or a change in someone's emergency role. Drills follow their own rule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What fire training records should we keep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Keep attendance, dates, duration, content, trainer details, assessment and practical results, certificates and refresher due dates. Keep drill records and equipment inspection and maintenance records alongside them."
           }
         },
         {
@@ -136,7 +152,7 @@ export default function FireSafetyArticle() {
 <ul>
 <li>Which factory or OSH rules apply now, and whether your State has notified final rules under the Code</li>
 <li>Your State&rsquo;s fire law, and which buildings need a fire approval or certificate</li>
-<li>How often drills are required, and who must be told</li>
+<li>How often drills are required, and who must be told. The <a href="https://future.indiankanoon.org/doc/43318592/">Punjab Factory Rules, 1952</a>, for one, set fire-fighting drills at least every two months, so check what applies now</li>
 <li>Which forms are filed, who may certify them and when</li>
 <li>Which authority inspects: the factory inspectorate, the fire service or both</li>
 </ul>
@@ -157,6 +173,21 @@ export default function FireSafetyArticle() {
 <h2>Fire extinguishers and fixed systems</h2>
 <p>For portable and mobile extinguishers, the Indian Standard is IS 2190:2024, which replaced the 2010 edition. It deals with selection, placing, inspection and maintenance. For automatic detection and alarm, it&rsquo;s IS 2189:2026, the fifth revision.</p>
 <p>Factories have their own minimums too. Rule 71-B asks for fire buckets, at least two of 9 litres for every 100 square metres of floor area and not fewer than four on each floor, along with other equipment depending on the risk. Where water can&rsquo;t be used, as with flammable liquids, the buckets hold dry sand or another inert material. The Chief Inspector can relax the bucket requirement in writing. Rule 71-B(9) requires a trained officer to be responsible for maintaining all fire-fighting equipment. Name that person, record their training and name a stand-in.</p>
+<h3>Which extinguisher for which fire?</h3>
+<p>Fire classes, ratings and distances below follow IS 2190:2024. The &ldquo;usual choice&rdquo; column is my shorthand. Check the rating marked on the extinguisher before you buy or use it.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Class and fuel</th><th>Usual choice</th><th>Maximum travel distance</th></tr></thead>
+<tbody>
+<tr><td>A: wood, paper, rubber, plastics</td><td>Water, foam or ABC powder with an A rating</td><td>20 m in light or moderate hazard, 15 m in high</td></tr>
+<tr><td>B: flammable liquids</td><td>Foam, CO2, powder or clean agent with a B rating. Water-soluble liquids need alcohol-resistant or special foam</td><td>15 m, for spills and shallow liquid</td></tr>
+<tr><td>C: flammable gases under pressure</td><td>Powder. Stop the gas supply first if you can</td><td>15 m</td></tr>
+<tr><td>D: combustible metals</td><td>A Class D extinguisher made for that metal</td><td>20 m</td></tr>
+<tr><td>F: cooking oils and fats</td><td>An extinguisher with a Class F rating</td><td>10 m</td></tr>
+</tbody>
+</table>
+</div>
+<p>IS 2190:2024 has no separate &ldquo;electrical&rdquo; class. Where live equipment could be involved, the extinguisher must be proved suitable for it and marked so. Don&rsquo;t use a CO2 extinguisher with a metal horn on live equipment.</p>
 <h2>Fire drills and evacuation</h2>
 <p><em>Worked example: Maharashtra. Check the drill rule in your own State.</em></p>
 <p>Every factory in Maharashtra must run a mock drill at least once in six months, based on a probable emergency arising from its own hazards. The date and scenario must go to the Inspector within 15 days. That&rsquo;s Rule 73-ZD, added on 3 October 2025. Factories with exothermic reactions have a further drill requirement under Rule 73-ZC.</p>
@@ -173,8 +204,8 @@ export default function FireSafetyArticle() {
 </ul>
 <p>These need an automated continuous monitoring system on the fire-fighting systems, certified in Form A-1 and then every January and July in Form B-1. They also need a fire and life safety audit by a licensed auditor once in two years.</p>
 <p>InSafety Services isn&rsquo;t a Licensed Agency and doesn&rsquo;t issue these certificates. We help you find the gaps before the agency or auditor arrives.</p>
-<h2>Who needs what fire safety training?</h2>
-<p>This split is practical good practice, not a statutory table.</p>
+<h2>What should fire safety training cover?</h2>
+<p>Start with the job each person has in an emergency. This split is practical good practice, not a statutory table.</p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Who</th><th>What they need to be able to do</th></tr></thead>
@@ -187,12 +218,49 @@ export default function FireSafetyArticle() {
 </tbody>
 </table>
 </div>
+<h3>How long, how often and in what mode</h3>
+<p>I haven&rsquo;t found a general rule or Indian Standard that fixes these hours for staff or wardens. Treat them as InSafety&rsquo;s recommended good practice, not a statutory minimum. Sector rules may ask for more.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Role</th><th>First course and refresher</th><th>Mode</th></tr></thead>
+<tbody>
+<tr><td>General staff and contract workers</td><td>2 to 3 hours, then 1 to 1.5 hours a year</td><td>Theory online, short practical on site</td></tr>
+<tr><td>Fire wardens</td><td>4 to 6 hours, then 2 to 3 hours a year</td><td>Theory online, on-site practical a must</td></tr>
+<tr><td>First responders</td><td>6 to 8 hours, then 3 to 4 hours a year</td><td>Practical on site only, theory can be online</td></tr>
+<tr><td>Managers and supervisors</td><td>3 to 4 hours, then 2 hours a year</td><td>Blended</td></tr>
+<tr><td>Fire equipment officer</td><td>6 to 8 hours, then 3 to 4 hours a year</td><td>Blended, with equipment inspection on site</td></tr>
+</tbody>
+</table>
+</div>
+<p>The fire equipment officer course doesn&rsquo;t qualify anyone to service extinguishers. For that, Annex C of IS 2190:2024 suggests at least 3 months on the job, a course of at least 32 hours with an examination, and a 4-hour refresher at least every 5 years.</p>
+<p>Add drills to the hours. In a Maharashtra factory that means a mock drill at least once in six months. Repeat training sooner after an incident, a failed drill, a change in layout or occupancy, or a change in someone&rsquo;s emergency role.</p>
+<h3>Online or on site?</h3>
+<p>Use both. Online works for legal duties, fire behaviour, alarm response, evacuation principles, roles and record-keeping. On site is for extinguisher and hose reel practice, alarm familiarisation, the escape route walk, the assembly point, warden sweeps, roll call and equipment inspection. Wardens and first responders need that practical on your own equipment and layout.</p>
+<h3>Certificate</h3>
+<p>We issue an InSafety Services Certificate of Training Completion. It shows the participant&rsquo;s name and employer, training title, date, duration, mode, topics, practical completed, trainer, certificate number and recommended refresher date. It carries this line:</p>
+<p><em>This certificate records participation in training. It is not a statutory certificate, Fire Safety Approval, Form A, Form B, or a certificate issued by a Licensed Agency under the Maharashtra Fire Prevention and Life Safety Measures Act.</em></p>
+<h3>Records to keep</h3>
+<ul>
+<li>Attendance with names, departments, shifts and contractor status</li>
+<li>Training date, duration, content and trainer</li>
+<li>Assessment or competency results</li>
+<li>Practical session record and the equipment used</li>
+<li>Certificates issued and refresher due dates</li>
+<li>Drill records: date, scenario, participants, evacuation time, roll call, gaps and corrective actions</li>
+<li>Fire equipment inspection, testing and maintenance records</li>
+<li>The trained officer responsible for fire-fighting equipment, and the stand-in</li>
+<li>Contract workers&rsquo; training records, checked before they start</li>
+</ul>
 <p>Electrical faults are a common ignition source, so pair the training with an <a href="/electrical-safety-audit">electrical safety audit</a>. Permits for hot work, housekeeping and follow-up belong in your <a href="/safety-audits-management-systems">safety management system</a>.</p>
 <h2>Fire safety: common questions</h2>
 <h3>Is fire safety training mandatory in India?</h3>
 <p>Employers have a general duty under the OSH Code, 2020 to provide a safe workplace, and factory rules add specific duties. In Maharashtra, factories must run mock drills and have a trained officer for fire-fighting equipment. Check your state rules and your Fire Safety Approval for anything further.</p>
 <h3>How often should a factory in Maharashtra hold a fire drill?</h3>
 <p>Rule 73-ZD requires a mock drill at least once in six months, based on the factory&rsquo;s own hazards. The Inspector must be told the date and scenario within 15 days.</p>
+<h3>How often should fire safety training be repeated?</h3>
+<p>I haven&rsquo;t found a general rule that fixes an interval for staff or warden training. I recommend an annual refresher, and earlier training after an incident, a failed drill, a change in layout or occupancy, or a change in someone&rsquo;s emergency role. Drills follow their own rule.</p>
+<h3>What fire training records should we keep?</h3>
+<p>Keep attendance, dates, duration, content, trainer details, assessment and practical results, certificates and refresher due dates. Keep drill records and equipment inspection and maintenance records alongside them.</p>
 <h3>What is Form B in Maharashtra fire safety?</h3>
 <p>It&rsquo;s a Licensed Agency&rsquo;s certificate, due every January and July, that fire prevention and life safety measures were kept in good working condition over the preceding six months.</p>
 <h3>Can any safety consultant issue Form B?</h3>
