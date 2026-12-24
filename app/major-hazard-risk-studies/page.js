@@ -283,6 +283,9 @@ export default function MajorHazardRiskStudiesPage() {
             Covered sites must have one, with a mock drill at least every six months. We prepare the plan, test it
             through drills and record the gaps.
           </p>
+          <p>
+            For drills and site readiness, see our <a href="/resources/fire-safety-training">fire safety training guide</a>.
+          </p>
         </section>
 
         <section className="mhs-block">

@@ -265,6 +265,9 @@ export default function SafetyTrainingLeadershipPage() {
             <a href="/major-hazard-risk-studies">major hazard and risk studies</a> page covers on-site emergency
             plans.
           </p>
+          <p>
+            Read our guide to <a href="/resources/fire-safety-training">fire safety training in India</a>.
+          </p>
         </section>
 
         <section className="stl-block" id="height">

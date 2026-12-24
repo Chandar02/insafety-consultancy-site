@@ -1,0 +1,204 @@
+// app/resources/fire-safety-training/page.js
+import ContactFooter from "@/components/ContactFooter";
+import styles from "./page.module.css";
+
+const pageUrl = "https://www.insafetyservices.com/resources/fire-safety-training";
+const pageTitle = "Fire Safety Training in India: Law & Site Checklist";
+const pageDescription = "Fire safety training in India: what factories and buildings in Maharashtra must do, Form B, extinguisher checks, drills and a 6-point site checklist.";
+const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
+
+export const metadata = {
+  title: { absolute: pageTitle },
+  description: pageDescription,
+  alternates: { canonical: pageUrl },
+  openGraph: {
+    title: `${pageTitle} | InSafety Services`,
+    description: pageDescription,
+    url: pageUrl,
+    siteName: "InSafety Services",
+    locale: "en_IN",
+    type: "article",
+    images: [{ url: shareImage, width: 1200, height: 630, alt: "InSafety Services" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${pageTitle} | InSafety Services`,
+    description: pageDescription,
+    images: [shareImage],
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Fire Safety Training in India: Law & Site Checklist",
+      "description": "Fire safety training in India: what factories and buildings in Maharashtra must do, Form B, extinguisher checks, drills and a 6-point site checklist.",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {
+        "@type": "Person",
+        "name": "Chandarsingh Mehta",
+        "url": "https://www.insafetyservices.com"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "InSafety Services",
+        "url": "https://www.insafetyservices.com"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.insafetyservices.com/resources/fire-safety-training"
+      },
+      "url": "https://www.insafetyservices.com/resources/fire-safety-training"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is fire safety training mandatory in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Employers have a general duty under the OSH Code, 2020 to provide a safe workplace, and factory rules add specific duties. In Maharashtra, factories must run mock drills and have a trained officer for fire-fighting equipment. Check your state rules and your Fire Safety Approval for anything further."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should a factory in Maharashtra hold a fire drill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rule 73-ZD requires a mock drill at least once in six months, based on the factory's own hazards. The Inspector must be told the date and scenario within 15 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Form B in Maharashtra fire safety?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's a Licensed Agency's certificate, due every January and July, that fire prevention and life safety measures were kept in good working condition over the preceding six months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can any safety consultant issue Form B?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Only an agency licensed under the Maharashtra Fire Act can issue it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Indian Standard covers fire extinguishers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IS 2190:2024 covers selection, installation and maintenance of portable and mobile first-aid fire extinguishers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the National Building Code 2016 still valid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "BIS withdrew it on 30 April 2026 and published SP 7:2026. Your state law or approval may still refer to the older code, so check what applies to your building."
+          }
+        }
+      ]
+    }
+  ]
+};
+
+export default function FireSafetyArticle() {
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <article className={styles.article}>
+<h1>Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness</h1>
+<p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
+<p>A yearly extinguisher demo on the lawn is where most fire training starts and stops. People enjoy it. They put out a small tray fire in calm weather, with the right extinguisher already in their hand and someone coaching them.</p>
+<p>A real fire doesn&rsquo;t wait for that. It starts behind a panel at 2 a.m., or in a scrap store nobody&rsquo;s walked into for a week, and the first questions aren&rsquo;t about extinguishers. Who noticed? Who raised the alarm? Can the night shift get out?</p>
+<h2>Which fire safety law applies to your premises?</h2>
+<p>It depends on what the premises are and where they are. This article covers Maharashtra. A factory can fall under more than one of these at once.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Law</th><th>What it asks, in short</th></tr></thead>
+<tbody>
+<tr><td>Maharashtra Fire Prevention and Life Safety Measures Act, 2006 and Rules, 2009</td><td>Fire Safety Approval and fire protection measures for buildings listed in Schedule I, kept in working order, with certificates from a Licensed Agency</td></tr>
+<tr><td>Maharashtra Factories Rules, 1963</td><td>Means of protection and escape (Rule 70), fire-fighting equipment and water (Rule 71-B), mock drills (Rule 73-ZD)</td></tr>
+<tr><td>Occupational Safety, Health and Working Conditions Code, 2020</td><td>General employer duty to provide a safe workplace (section 6). In force since 21 November 2025</td></tr>
+</tbody>
+</table>
+</div>
+<p>The OSH Code replaced the Factories Act, 1948. Under section 143(3), earlier rules continue where they don&rsquo;t conflict with the Code. Maharashtra&rsquo;s new OSH rules were still in draft when this was written.</p>
+<h3>The National Building Code has been replaced. Your approval may not have caught up.</h3>
+<p>BIS withdrew the National Building Code 2016 on 30 April 2026 and published the National Building Construction Standards 2026 (SP 7:2026). Fire and life safety moved to Part F, which describes itself as voluntary.</p>
+<p>Maharashtra&rsquo;s Fire Act still refers to Part 4 of the National Building Code as a minimum. So don&rsquo;t swap editions on your own. Read your Fire Safety Approval, see what it names, and ask the fire authority where it&rsquo;s unclear.</p>
+<h2>Diagnose first, then prescribe</h2>
+<p>My rule is to diagnose 80% and prescribe 20%. Walk the site, on more than one shift, before anyone buys an extinguisher or books a course. Six questions will tell you most of what you need.</p>
+<ol>
+<li>What can burn? Include solvents, packaging, dust, oil-soaked lagging, scrap and battery charging areas.</li>
+<li>What can ignite it? Loose electrical joints, hot work, smoking, hot surfaces, static.</li>
+<li>Can people get out? Open the exit doors. Walk the route with the lights off if you safely can.</li>
+<li>Who raises the alarm, and can everyone hear it over the machines?</li>
+<li>Does the equipment work? Check the pump, hydrant pressure, detectors and extinguisher service records, not just whether they&rsquo;re on the wall.</li>
+<li>Who is on each shift? Count contract workers, security guards, visitors and anyone who&rsquo;d need help to leave.</li>
+</ol>
+<p>The answers decide the training. A warehouse with one night guard and a solvent store don&rsquo;t need the same course.</p>
+<h2>Fire extinguishers and fixed systems</h2>
+<p>For portable and mobile extinguishers, the Indian Standard is IS 2190:2024, which replaced the 2010 edition. It deals with selection, placing, inspection and maintenance. For automatic detection and alarm, it&rsquo;s IS 2189:2026, the fifth revision.</p>
+<p>Factories have their own minimums too. Rule 71-B asks for fire buckets, at least two of 9 litres for every 100 square metres of floor area and not fewer than four on each floor, along with other equipment depending on the risk. Where water can&rsquo;t be used, as with flammable liquids, the buckets hold dry sand or another inert material. The Chief Inspector can relax the bucket requirement in writing. Rule 71-B(9) requires a trained officer to be responsible for maintaining all fire-fighting equipment. Name that person, record their training and name a stand-in.</p>
+<h2>Fire drills and evacuation</h2>
+<p>Every factory in Maharashtra must run a mock drill at least once in six months, based on a probable emergency arising from its own hazards. The date and scenario must go to the Inspector within 15 days. That&rsquo;s Rule 73-ZD, added on 3 October 2025. Factories with exothermic reactions have a further drill requirement under Rule 73-ZC.</p>
+<p>The rule sets a floor. A drill announced a week ahead, held at 11 a.m. on a dry day, tests very little. Try a shift change. Block one exit on paper and see where people go. Time it, do the headcount, and write down what failed with a name and date against each fix.</p>
+<p>We <a href="/safety-training-leadership#drills">facilitate emergency drills</a> and help build the <a href="/major-hazard-risk-studies#emergency-plan">on-site emergency plan</a> they should be testing.</p>
+<h2>Form A, Form B and the fire audit</h2>
+<p>Under the 2009 Rules, a Licensed Agency certifies compliance in Form A. It then certifies every January and July, in Form B, that the measures were kept in good repair and efficient condition over the preceding six months.</p>
+<p>Larger risks carry two more duties under section 45 and the 2023 and 2025 amendments. The list includes:</p>
+<ul>
+<li>hotels, hospitals, business, mercantile and mixed occupancy buildings over 30 m high</li>
+<li>residential buildings over 70 m</li>
+<li>large oil and gas installations such as refineries and LPG bottling plants</li>
+<li>industrial buildings of 30,000 square metres or more with moderate hazard activity, or 10,000 square metres or more with high hazard activity</li>
+</ul>
+<p>These need an automated continuous monitoring system on the fire-fighting systems, certified in Form A-1 and then every January and July in Form B-1. They also need a fire and life safety audit by a licensed auditor once in two years.</p>
+<p>InSafety Services isn&rsquo;t a Licensed Agency and doesn&rsquo;t issue these certificates. We help you find the gaps before the agency or auditor arrives.</p>
+<h2>Who needs what fire safety training?</h2>
+<p>This split is practical good practice, not a statutory table.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Who</th><th>What they need to be able to do</th></tr></thead>
+<tbody>
+<tr><td>Everyone, including contract workers</td><td>Raise the alarm, know two ways out, reach the assembly point, know when not to fight a fire</td></tr>
+<tr><td>Fire wardens on each shift</td><td>Sweep their area, help those who need it, report the headcount</td></tr>
+<tr><td>First responders</td><td>Use extinguishers and hose reels on small fires, and back off in time</td></tr>
+<tr><td>Fire equipment officer</td><td>Inspect, maintain and keep records</td></tr>
+<tr><td>Managers and supervisors</td><td>Take charge, call the fire brigade, control hot work and contractors</td></tr>
+</tbody>
+</table>
+</div>
+<p>Electrical faults are a common ignition source, so pair the training with an <a href="/electrical-safety-audit">electrical safety audit</a>. Permits for hot work, housekeeping and follow-up belong in your <a href="/safety-audits-management-systems">safety management system</a>.</p>
+<h2>Fire safety: common questions</h2>
+<h3>Is fire safety training mandatory in India?</h3>
+<p>Employers have a general duty under the OSH Code, 2020 to provide a safe workplace, and factory rules add specific duties. In Maharashtra, factories must run mock drills and have a trained officer for fire-fighting equipment. Check your state rules and your Fire Safety Approval for anything further.</p>
+<h3>How often should a factory in Maharashtra hold a fire drill?</h3>
+<p>Rule 73-ZD requires a mock drill at least once in six months, based on the factory&rsquo;s own hazards. The Inspector must be told the date and scenario within 15 days.</p>
+<h3>What is Form B in Maharashtra fire safety?</h3>
+<p>It&rsquo;s a Licensed Agency&rsquo;s certificate, due every January and July, that fire prevention and life safety measures were kept in good working condition over the preceding six months.</p>
+<h3>Can any safety consultant issue Form B?</h3>
+<p>No. Only an agency licensed under the Maharashtra Fire Act can issue it.</p>
+<h3>Which Indian Standard covers fire extinguishers?</h3>
+<p>IS 2190:2024 covers selection, installation and maintenance of portable and mobile first-aid fire extinguishers.</p>
+<h3>Is the National Building Code 2016 still valid?</h3>
+<p>BIS withdrew it on 30 April 2026 and published SP 7:2026. Your state law or approval may still refer to the older code, so check what applies to your building.</p>
+<h2>Start with a site walk</h2>
+<p>Send us your occupancy type, floor area, shifts and the date of your last drill. We&rsquo;ll tell you what to look at first and which training your people need. <a href="#contact">Ask for a site walk</a>.</p>
+<p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text and your own approval conditions.</em></p>
+      </article>
+
+      <div id="contact" className={styles.contactAnchor}>
+        <ContactFooter />
+      </div>
+    </>
+  );
+}

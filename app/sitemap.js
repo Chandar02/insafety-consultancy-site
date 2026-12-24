@@ -13,7 +13,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/major-hazard-risk-studies`,
-      lastModified: "2026-12-03",
+      lastModified: "2026-12-24",
     },
     {
       url: `${baseUrl}/safety-training-leadership`,
@@ -37,6 +37,10 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources`,
+      lastModified: "2026-12-24",
+    },
+    {
+      url: `${baseUrl}/resources/fire-safety-training`,
       lastModified: "2026-12-24",
     },
     {

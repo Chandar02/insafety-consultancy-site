@@ -37,6 +37,15 @@ export const metadata = {
    ─────────────────────────────────────────────────────────── */
 const articles = [
   {
+    slug: "fire-safety-training",
+    title: "Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness",
+    description:
+      "Which fire laws apply in Maharashtra, mock drills, Form B and section 45 duties, extinguisher standards and a 6-question site checklist.",
+    category: "Fire Safety",
+    date: "2026-12-24",
+    readingTime: "7 min read",
+  },
+  {
     slug: "work-at-height-training",
     title: "Work at Height Training in India: Legal Requirements, Diagnosis and Fall Protection",
     description:
