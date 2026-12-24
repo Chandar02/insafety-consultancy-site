@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/work-at-height-training";
 const pageTitle = "Work at Height Training in India: OSH Law & Checklist";
-const pageDescription = "Work at Height training in India: what the law requires in factories and construction, fragile roof permits, rescue plans and a 6-point site checklist.";
+const pageDescription = "Work at height training in India: national law, Maharashtra as a worked example, fragile roof permits, rescue plans and a 6-point site checklist.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
@@ -34,7 +34,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Work at Height Training in India: OSH Law & Checklist",
-      "description": "Work at Height training in India: what the law requires in factories and construction, fragile roof permits, rescue plans and a 6-point site checklist.",
+      "description": "Work at height training in India: national law, Maharashtra as a worked example, fragile roof permits, rescue plans and a 6-point site checklist.",
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-24",
       "author": {
@@ -122,9 +122,18 @@ export default function WorkAtHeightArticle() {
 <p>Work at height (people also say working at height) is any job where you could fall from one level to another and get hurt. Roofs and scaffolds are the obvious ones. Don&rsquo;t forget tanker tops, racking, ladders, mobile platforms, pits and open floor hatches.</p>
 <p>What usually goes wrong? Fragile roof sheets, unguarded edges, a scaffold somebody altered yesterday, an anchor nobody checked, tools dropping on the man below, or a live line that&rsquo;s closer than it looked.</p>
 <h2>Factory or construction site: which rules apply?</h2>
+<p>The OSH Code, 2020 applies across India, but the rules under it, circulars, forms and authorities differ by State. Maharashtra is the worked example here.</p>
 <p>The Occupational Safety, Health and Working Conditions (OSH) Code, 2020 has been in force since 21 November 2025. It repealed the Factories Act, 1948 and the Building and Other Construction Workers (BOCW) Act, 1996. Under Section 6(2)(c), information, instruction, training and supervision are the employer&rsquo;s job.</p>
 <p>Central sphere establishments now have the OSH (Central) Rules, 2026. State sphere sites need to check whether their State has notified final OSH Rules. Until it does, the earlier State rules carry on under Section 143(3), as long as they don&rsquo;t clash with the Code.</p>
 <p>One trap catches good sites. The Code&rsquo;s definition of construction work leaves out work related to a factory or mine. So a roof replacement inside a running plant may sit under factory duties, not BOCW rules. Settle that before the contractor arrives.</p>
+<h3>What to check in your State</h3>
+<ul>
+<li>Which factory or OSH rules apply now, and whether your State has notified final rules under the Code</li>
+<li>The construction safety rules that apply to your site</li>
+<li>Any height threshold or circular from your State&rsquo;s inspectorate</li>
+<li>Whether fragile roof work needs a permit</li>
+<li>What rescue arrangements the rules ask for</li>
+</ul>
 <h2>At what height is fall protection mandatory?</h2>
 <p>People want one number. I can&rsquo;t give you an honest one.</p>
 <p>The old Factories Act, in Section 32(c), named no height at all. If you were likely to fall, you had to be protected. Construction rules give different figures for different things. In Maharashtra, for example, Rule 109(b) says a runway or ramp more than 3 m up needs a guardrail at least 1 m high on its open sides.</p>
@@ -146,6 +155,7 @@ export default function WorkAtHeightArticle() {
 <p>First try to remove the climb. If you can&rsquo;t, keep the person away from the edge with a guardrail, a proper platform or a travel restraint. Fall arrest, meaning a full-body harness with an energy-absorbing lanyard or a self-retracting lifeline, comes last.</p>
 <p>If your routine maintenance depends on harnesses, I&rsquo;d ask what&rsquo;s missing from the plant.</p>
 <h2>Fragile roof work permit in factories</h2>
+<p><em>Worked example: Maharashtra.</em></p>
 <p>Plant height work is mostly maintenance, utility repairs, racking checks and roof cleaning. The roof is where I&rsquo;d look first. Old cement sheets, plastic skylights and rusted metal can look perfectly solid.</p>
 <p>In Maharashtra, Rule 73F of the Maharashtra Factories Rules, 1963 deals with this. You need suitable ladders, duck ladders or crawling boards, properly supported, and a permit to work every time. Other States have their own wording, so check yours.</p>
 <p>I&rsquo;d also put a warning board at every roof access, cover or barricade the skylights, and write the crawling boards and lifeline route into the permit itself.</p>

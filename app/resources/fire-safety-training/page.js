@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/fire-safety-training";
 const pageTitle = "Fire Safety Training in India: Law & Site Checklist";
-const pageDescription = "Fire safety training in India: what factories and buildings in Maharashtra must do, Form B, extinguisher checks, drills and a 6-point site checklist.";
+const pageDescription = "Fire safety training in India: national law, Maharashtra as a worked example, drills, extinguisher checks and a 6-point checklist for your own site.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
@@ -34,7 +34,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Fire Safety Training in India: Law & Site Checklist",
-      "description": "Fire safety training in India: what factories and buildings in Maharashtra must do, Form B, extinguisher checks, drills and a 6-point site checklist.",
+      "description": "Fire safety training in India: national law, Maharashtra as a worked example, drills, extinguisher checks and a 6-point checklist for your own site.",
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-24",
       "author": {
@@ -119,7 +119,8 @@ export default function FireSafetyArticle() {
 <p>A yearly extinguisher demo on the lawn is where most fire training starts and stops. People enjoy it. They put out a small tray fire in calm weather, with the right extinguisher already in their hand and someone coaching them.</p>
 <p>A real fire doesn&rsquo;t wait for that. It starts behind a panel at 2 a.m., or in a scrap store nobody&rsquo;s walked into for a week, and the first questions aren&rsquo;t about extinguishers. Who noticed? Who raised the alarm? Can the night shift get out?</p>
 <h2>Which fire safety law applies to your premises?</h2>
-<p>It depends on what the premises are and where they are. This article covers Maharashtra. A factory can fall under more than one of these at once.</p>
+<p>It depends on what the premises are and where they are. The OSH Code, 2020 applies across India, but the rules under it, fire law, forms and authorities differ by State. Maharashtra is the worked example here. A factory can fall under more than one of these at once.</p>
+<h3>Worked example: Maharashtra</h3>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Law</th><th>What it asks, in short</th></tr></thead>
@@ -131,6 +132,14 @@ export default function FireSafetyArticle() {
 </table>
 </div>
 <p>The OSH Code replaced the Factories Act, 1948. Under section 143(3), earlier rules continue where they don&rsquo;t conflict with the Code. Maharashtra&rsquo;s new OSH rules were still in draft when this was written.</p>
+<h3>What to check in your State</h3>
+<ul>
+<li>Which factory or OSH rules apply now, and whether your State has notified final rules under the Code</li>
+<li>Your State&rsquo;s fire law, and which buildings need a fire approval or certificate</li>
+<li>How often drills are required, and who must be told</li>
+<li>Which forms are filed, who may certify them and when</li>
+<li>Which authority inspects: the factory inspectorate, the fire service or both</li>
+</ul>
 <h3>The National Building Code has been replaced. Your approval may not have caught up.</h3>
 <p>BIS withdrew the National Building Code 2016 on 30 April 2026 and published the National Building Construction Standards 2026 (SP 7:2026). Fire and life safety moved to Part F, which describes itself as voluntary.</p>
 <p>Maharashtra&rsquo;s Fire Act still refers to Part 4 of the National Building Code as a minimum. So don&rsquo;t swap editions on your own. Read your Fire Safety Approval, see what it names, and ask the fire authority where it&rsquo;s unclear.</p>
@@ -149,10 +158,11 @@ export default function FireSafetyArticle() {
 <p>For portable and mobile extinguishers, the Indian Standard is IS 2190:2024, which replaced the 2010 edition. It deals with selection, placing, inspection and maintenance. For automatic detection and alarm, it&rsquo;s IS 2189:2026, the fifth revision.</p>
 <p>Factories have their own minimums too. Rule 71-B asks for fire buckets, at least two of 9 litres for every 100 square metres of floor area and not fewer than four on each floor, along with other equipment depending on the risk. Where water can&rsquo;t be used, as with flammable liquids, the buckets hold dry sand or another inert material. The Chief Inspector can relax the bucket requirement in writing. Rule 71-B(9) requires a trained officer to be responsible for maintaining all fire-fighting equipment. Name that person, record their training and name a stand-in.</p>
 <h2>Fire drills and evacuation</h2>
+<p><em>Worked example: Maharashtra. Check the drill rule in your own State.</em></p>
 <p>Every factory in Maharashtra must run a mock drill at least once in six months, based on a probable emergency arising from its own hazards. The date and scenario must go to the Inspector within 15 days. That&rsquo;s Rule 73-ZD, added on 3 October 2025. Factories with exothermic reactions have a further drill requirement under Rule 73-ZC.</p>
 <p>The rule sets a floor. A drill announced a week ahead, held at 11 a.m. on a dry day, tests very little. Try a shift change. Block one exit on paper and see where people go. Time it, do the headcount, and write down what failed with a name and date against each fix.</p>
 <p>We <a href="/safety-training-leadership#drills">facilitate emergency drills</a> and help build the <a href="/major-hazard-risk-studies#emergency-plan">on-site emergency plan</a> they should be testing.</p>
-<h2>Form A, Form B and the fire audit</h2>
+<h2>Worked example: Maharashtra&rsquo;s Form A, Form B and fire audit</h2>
 <p>Under the 2009 Rules, a Licensed Agency certifies compliance in Form A. It then certifies every January and July, in Form B, that the measures were kept in good repair and efficient condition over the preceding six months.</p>
 <p>Larger risks carry two more duties under section 45 and the 2023 and 2025 amendments. The list includes:</p>
 <ul>

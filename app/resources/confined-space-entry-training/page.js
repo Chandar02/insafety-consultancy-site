@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/confined-space-entry-training";
 const pageTitle = "Confined Space Entry Training in India: Law & Checklist";
-const pageDescription = "Confined space entry training in India: what Maharashtra factories must do, gas testing, permits, rescue, sewer law and a 6-point site checklist.";
+const pageDescription = "Confined space entry training in India: national law, Maharashtra as a worked example, gas testing, permits, rescue and a 6-point site checklist.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
@@ -34,7 +34,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Confined Space Entry Training in India: Law & Checklist",
-      "description": "Confined space entry training in India: what Maharashtra factories must do, gas testing, permits, rescue, sewer law and a 6-point site checklist.",
+      "description": "Confined space entry training in India: national law, Maharashtra as a worked example, gas testing, permits, rescue and a 6-point site checklist.",
       "datePublished": "2026-12-24",
       "dateModified": "2026-12-24",
       "author": {
@@ -114,6 +114,7 @@ export default function ConfinedSpaceArticle() {
 <p>Don’t look only for vessels with manholes. DISH Maharashtra’s Circular 16 of 2020 names vessels, boilers, vats, tanks, chambers, silos, crystallisers and ETP or STP tanks, along with similar spaces where gas, fumes, vapour or dust may be present.</p>
 <p>Its circular for chemical factories, 8 of 2020, puts it more widely. It looks at how the space is built and what work goes on inside, and whether hazards exist or can develop there.</p>
 <h2>Which law applies?</h2>
+<p>The OSH Code, 2020 applies across India, but the rules under it, circulars, forms and authorities differ by State. Maharashtra is the worked example here.</p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Where the work is</th><th>What to check</th></tr></thead>
@@ -128,6 +129,14 @@ export default function ConfinedSpaceArticle() {
 </table>
 </div>
 <p>The OSH Code, 2020 has been in force since 21 November 2025. It repealed the Factories Act, 1948 and the BOCW Act, 1996. Section 6 puts the general duty for a safe workplace and for training on the employer. Under section 143(3), earlier rules carry on where they don’t clash with the Code. Maharashtra’s new OSH rules were still in draft when this was written.</p>
+<h3>What to check in your State</h3>
+<ul>
+<li>Which factory or OSH rules apply now, and whether your State has notified final rules under the Code</li>
+<li>Any confined space circular from your State&rsquo;s inspectorate</li>
+<li>The gas test limits and toxic exposure limits in force</li>
+<li>Whether a permit and a competent person&rsquo;s certificate are required</li>
+<li>The construction rules for confined spaces on your site</li>
+</ul>
 <h2>Diagnose first, then prescribe</h2>
 <p>My rule is to diagnose 80% and prescribe 20%. Before you book a course or buy a gas monitor, walk the site and answer these.</p>
 <ol>
@@ -138,7 +147,7 @@ export default function ConfinedSpaceArticle() {
 <li>Who stands outside, and how do they raise help without going in?</li>
 <li>How will you get an unconscious man out through that opening?</li>
 </ol>
-<h2>What DISH asks of Maharashtra factories</h2>
+<h2>Worked example: what DISH asks of Maharashtra factories</h2>
 <p>Circular 16 was issued on 8 June 2020, during the Covid lockdown, in addition to the Factories Act and the 1963 Rules. It calls its measures mandatory. In short:</p>
 <ul>
 <li><strong>A way out.</strong> A manhole or other effective means of egress. A rectangular or oval manhole needs a length of at least the person’s shoulder width plus 8 cm, and a width of 30 cm. A circular one needs a diameter of shoulder width plus 8 cm. Rule 68 says the same.</li>
@@ -154,6 +163,7 @@ export default function ConfinedSpaceArticle() {
 </ul>
 <p>Chemical factories also need to keep a log book of every entry, with rescue, resuscitation and first aid arrangements ready.</p>
 <h2>Gas test limits</h2>
+<p><em>Worked example: Maharashtra. Check the limits your own State applies.</em></p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Test</th><th>Limit in Circular 16</th></tr></thead>

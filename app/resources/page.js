@@ -63,7 +63,7 @@ const articles = [
     slug: "fire-safety-training",
     title: "Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness",
     description:
-      "Which fire laws apply in Maharashtra, mock drills, Form B and section 45 duties, extinguisher standards and a 6-question site checklist.",
+      "National law with a Maharashtra worked example, mock drills, Form B and section 45 duties, extinguisher standards and a 6-question site checklist.",
     category: "Fire Safety",
     date: "2026-12-24",
     readingTime: "7 min read",
@@ -73,7 +73,7 @@ const articles = [
     slug: "confined-space-entry-training",
     title: "Confined Space Entry Training in India: Legal Requirements, Diagnosis and Rescue",
     description:
-      "Maharashtra DISH requirements, gas test limits, permits, rescue, sewer law and a 6-question site checklist.",
+      "National law with a Maharashtra worked example, gas test limits, permits, rescue, sewer law and a 6-question site checklist.",
     category: "Confined Space",
     date: "2026-12-24",
     readingTime: "7 min read",
