@@ -34,18 +34,22 @@ export const metadata = {
 
 /* ── Article registry ───────────────────────────────────────
    Add each new article here. The listing page builds itself.
+   Order is by expected demand, not date. "topic" is the button label.
    ─────────────────────────────────────────────────────────── */
 const articles = [
   {
-    slug: "fire-safety-training",
-    title: "Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness",
+    topic: "Defensive Driving",
+    slug: "defensive-driving-training",
+    title:
+      "Defensive Driving Training for Industrial Fleets: Smith System, Indian Roads, Crash Reduction",
     description:
-      "Which fire laws apply in Maharashtra, mock drills, Form B and section 45 duties, extinguisher standards and a 6-question site checklist.",
-    category: "Fire Safety",
-    date: "2026-12-24",
-    readingTime: "7 min read",
+      "Smith System principles adapted for HCV, LCV, car and two-wheeler fleets on Indian roads. MoRTH 2025 fatality data, vehicle-specific adaptations, and an interactive fleet evaluation scorecard.",
+    category: "Transport Safety",
+    date: "2026-12-23",
+    readingTime: "12 min read",
   },
   {
+    topic: "Work at Height",
     slug: "work-at-height-training",
     title: "Work at Height Training in India: Legal Requirements, Diagnosis and Fall Protection",
     description:
@@ -55,14 +59,14 @@ const articles = [
     readingTime: "9 min read",
   },
   {
-    slug: "defensive-driving-training",
-    title:
-      "Defensive Driving Training for Industrial Fleets: Smith System, Indian Roads, Crash Reduction",
+    topic: "Fire Safety",
+    slug: "fire-safety-training",
+    title: "Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness",
     description:
-      "Smith System principles adapted for HCV, LCV, car and two-wheeler fleets on Indian roads. MoRTH 2025 fatality data, vehicle-specific adaptations, and an interactive fleet evaluation scorecard.",
-    category: "Transport Safety",
-    date: "2026-12-23",
-    readingTime: "12 min read",
+      "Which fire laws apply in Maharashtra, mock drills, Form B and section 45 duties, extinguisher standards and a 6-question site checklist.",
+    category: "Fire Safety",
+    date: "2026-12-24",
+    readingTime: "7 min read",
   },
 ];
 
@@ -83,15 +87,22 @@ export default function ResourcesPage() {
         <div className={styles.heroInner}>
           <h1>Resources</h1>
           <p>
-            Practical guides, evaluation tools and reference data drawn from 35
-            years of cross-sector HSE/EHS work across Indian industry. Each article
-            includes statutory references, decision frameworks and something you
-            can use on site the same week.
+            Practical HSE/EHS guides for Indian industry, with statutory references
+            and something you can use on site the same week.
           </p>
         </div>
       </section>
 
       <main className={styles.shell}>
+        {/* ── Topic buttons ── */}
+        <nav className={styles.topics} aria-label="Article topics">
+          {articles.map((article) => (
+            <Link key={article.slug} href={`/resources/${article.slug}`} className={styles.topic}>
+              {article.topic}
+            </Link>
+          ))}
+        </nav>
+
         {/* ── Article cards ── */}
         <section className={styles.grid}>
           {articles.map((article) => (
