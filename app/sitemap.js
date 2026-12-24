@@ -53,7 +53,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/defensive-driving-training`,
-      lastModified: "2026-12-23",
+      lastModified: "2026-12-24",
     },
   ];
 }

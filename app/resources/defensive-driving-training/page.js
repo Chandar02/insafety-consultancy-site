@@ -155,6 +155,7 @@ export default function DefensiveDrivingArticle() {
           Defensive Driving Training for Industrial Fleets: Smith System Principles, Indian Road
           Realities, and Measurable Crash Reduction
         </h1>
+        <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 
         {/* ---- HOOK ---- */}
         <h2>506 Deaths a Day in 2025. Your Fleet Is Part of That Number.</h2>
