@@ -196,6 +196,23 @@ export default function ConfinedSpaceArticle() {
 </div>
 <p>Hot work inside needs its own controls. Under OISD-STD-105 (clause 5.3), a confined space entry permit must be supplemented by a hot or cold work permit, depending on the work, unless a composite permit is used.</p>
 <p>Tie this into your <a href="/safety-audits-management-systems">safety management system</a>, so isolation and permits don’t live in separate files.</p>
+<h3>How long, how often and in what mode</h3>
+<p>These hours are InSafety&rsquo;s recommended good practice, not a statutory minimum. I haven&rsquo;t found a general rule that fixes them. Oil and gas sites should check the training requirements in OISD-STD-105 first. Repeat training sooner after an incident, a change in the job or equipment, or when someone isn&rsquo;t following the procedure.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Course</th><th>First course and refresher</th><th>Mode</th></tr></thead>
+<tbody>
+<tr><td>Entrants and attendants, together</td><td>1 day, half of it practical, then half a day a year</td><td>On site</td></tr>
+<tr><td>Supervisors and permit issuers</td><td>Half a day after the entrant course, then 3 hours a year</td><td>Theory can be online, gas test and permit exercise on site</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Up to 20 people for theory, and 10 per instructor for practical work</li>
+<li>You provide the practice space, gas detectors with valid calibration, ventilation, breathing apparatus, harnesses, tripod or winch, rescue kit and any other machine, equipment or asset used. InSafety doesn&rsquo;t supply or hire them</li>
+<li>Your authorised people carry out the gas tests, issue the permit and control any entry during the practical, using your instruments. We coach and observe</li>
+<li>Rescue team training is scoped after a site visit and run with a practical partner</li>
+</ul>
 <h2>Rescue</h2>
 <p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>Circular 16 asks for the rope, the ladder and the attendant. It doesn’t ask for a written rescue plan by name. I still wouldn’t let anyone enter without one.</p>

@@ -205,6 +205,24 @@ export default function WorkAtHeightArticle() {
 </tbody>
 </table>
 </div>
+<h3>How long, how often and in what mode</h3>
+<p>These hours are InSafety&rsquo;s recommended good practice, not a statutory minimum. I haven&rsquo;t found a general rule that fixes them. Repeat training sooner after an incident, a change in the job or equipment, or when someone isn&rsquo;t following the procedure.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Course</th><th>First course and refresher</th><th>Mode</th></tr></thead>
+<tbody>
+<tr><td>Workers</td><td>1 day, half of it practical, then half a day a year</td><td>On site</td></tr>
+<tr><td>Supervisors and permit issuers</td><td>Half a day after the worker course, then 3 hours a year</td><td>Theory can be online, permit exercise on site</td></tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>Up to 20 people for theory, and 10 per instructor for practical work</li>
+<li>You provide the access structure, harnesses, lanyards, anchors, ladders, scaffolds, MEWPs, rescue kit and any other machine, equipment or asset used. InSafety doesn&rsquo;t supply or hire them</li>
+<li>Your competent people confirm that the equipment and practice area are inspected and safe to use. If they aren&rsquo;t, the practical waits</li>
+<li>Rescue team training is scoped after a site visit and run with a practical partner</li>
+<li>IRATA rope access certification is separate and isn&rsquo;t covered by these courses</li>
+</ul>
 <h2>Work at height: common questions</h2>
 <h3>At what height is fall protection mandatory in India?</h3>
 <p>There isn&rsquo;t one national figure you can lean on. The old Factories Act gave none and applied wherever a person was likely to fall. Construction rules set different heights for different items, and they vary by State. In Maharashtra factories, DISH Circular 15 of 2020 says fall protection is generally required from 4 feet, about 1.2 m.</p>

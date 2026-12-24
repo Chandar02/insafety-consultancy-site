@@ -152,7 +152,7 @@ export default function FireSafetyArticle() {
 <ul>
 <li>Which factory or OSH rules apply now, and whether your State has notified final rules under the Code</li>
 <li>Your State&rsquo;s fire law, and which buildings need a fire approval or certificate</li>
-<li>How often drills are required, and who must be told. The <a href="https://future.indiankanoon.org/doc/43318592/">Punjab Factory Rules, 1952</a>, for one, set fire-fighting drills at least every two months, so check what applies now</li>
+<li>How often drills are required, and who must be told. Don&rsquo;t assume six months is enough</li>
 <li>Which forms are filed, who may certify them and when</li>
 <li>Which authority inspects: the factory inspectorate, the fire service or both</li>
 </ul>
