@@ -44,6 +44,10 @@ export default function sitemap() {
       lastModified: "2026-12-24",
     },
     {
+      url: `${baseUrl}/resources/confined-space-entry-training`,
+      lastModified: "2026-12-24",
+    },
+    {
       url: `${baseUrl}/resources/work-at-height-training`,
       lastModified: "2026-12-24",
     },

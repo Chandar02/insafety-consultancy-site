@@ -68,6 +68,16 @@ const articles = [
     date: "2026-12-24",
     readingTime: "7 min read",
   },
+  {
+    topic: "Confined Space",
+    slug: "confined-space-entry-training",
+    title: "Confined Space Entry Training in India: Legal Requirements, Diagnosis and Rescue",
+    description:
+      "Maharashtra DISH requirements, gas test limits, permits, rescue, sewer law and a 6-question site checklist.",
+    category: "Confined Space",
+    date: "2026-12-24",
+    readingTime: "7 min read",
+  },
 ];
 
 function formatDate(dateStr) {
