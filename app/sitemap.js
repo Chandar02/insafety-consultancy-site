@@ -5,7 +5,7 @@ export default function sitemap() {
   return [
     {
       url: `${baseUrl}/`,
-      lastModified: "2026-12-03",
+      lastModified: "2026-12-24",
     },
     {
       url: `${baseUrl}/mnc-desk`,
