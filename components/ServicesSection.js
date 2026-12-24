@@ -29,8 +29,8 @@ export default function ServicesSection() {
                 paddingLeft: '20px', 
                 margin: '0', 
                 display: 'grid',
-                gridTemplateColumns: 'repeat(2, 1fr)',
-                gap: '8px'
+                gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, max(260px, calc(50% - 16px))), 1fr))',
+                gap: '8px 32px'
             }}>
                 {items.map((item, i) => (
                     <li key={i} style={{ fontSize: '0.98em', color: '#666', lineHeight: '1.6' }}>{item}</li>
