@@ -51,18 +51,20 @@ export default function PersonSchema() {
       "Crisis Management",
       "Machine Safety",
       "Electrical Safety Audits",
+      "Physical Security Audit",
+      "ISPS Code Compliance",
       "MSIHC Rules India",
       "OSH Code 2020 Safety Compliance India"
     ],
     "hasCredential": [
-      {
-        "@type": "EducationalOccupationalCredential",
-        "name": "35+ Years Global HSE Experience",
-        "description": "Over 35 years of hands-on experience in health, safety and environment consulting across high-hazard industries globally."
-      }
+      { "@type": "EducationalOccupationalCredential", "name": "B.Sc. Chemistry", "credentialCategory": "degree" },
+      { "@type": "EducationalOccupationalCredential", "name": "PGDEE", "credentialCategory": "diploma" },
+      { "@type": "EducationalOccupationalCredential", "name": "ADIS", "credentialCategory": "diploma" },
+      { "@type": "EducationalOccupationalCredential", "name": "DIS", "credentialCategory": "diploma" },
+      { "@type": "EducationalOccupationalCredential", "name": "TechIOSH", "credentialCategory": "professional membership" }
     ],
-    "alumniOf": [],
-    "nationality": "Indian"
+    "nationality": { "@type": "Country", "name": "India" },
+    "knowsLanguage": ["English", "Hindi", "Marathi"]
   };
 
   return (

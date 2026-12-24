@@ -89,6 +89,9 @@ export default function LeadershipSection() {
                         Chandarsingh Mehta has led company-wide changes in safety, risk and operational resilience in high-risk and tightly regulated industries.
                     </p>
                     <p style={{ lineHeight: '1.7', color: '#555', marginBottom: '18px', fontSize: '1.05em' }}>
+                        <strong>Qualifications:</strong> B.Sc. Chemistry, PGDEE, ADIS, DIS, TechIOSH.
+                    </p>
+                    <p style={{ lineHeight: '1.7', color: '#555', marginBottom: '18px', fontSize: '1.05em' }}>
                         In an international career of <strong>35+ years</strong>, he has held HSE roles at <strong>UBS, Credit Suisse, Maersk, IBM and Nokia</strong>. His work has also taken in manufacturing, logistics, chemical and infrastructure businesses.
                     </p>
                     <p style={{ lineHeight: '1.7', color: '#555', marginBottom: '18px', fontSize: '1.05em' }}>

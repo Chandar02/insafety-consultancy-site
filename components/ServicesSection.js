@@ -153,12 +153,12 @@ export default function ServicesSection() {
             title: '4. Specialized Assets & Technical Services',
             subLine: "Where high-risk equipment and sites are made safe and compliant.",
             subtitle: "Core Focus: Safety, integrity and compliance of complex, high-risk assets, equipment and specialised systems.",
-            summary: "Machinery, infrastructure and tightly regulated sites bring risks that need specialist technical knowledge. We help you keep critical assets compliant, maintained and safe to use.",
+            summary: "Machinery, infrastructure and tightly regulated sites bring risks that need specialist technical knowledge. We help you keep critical assets compliant and safe to use. Where installation or maintenance is needed, we can introduce licensed specialists. You contract with them directly.",
             detailedServices: [
                 {
                     title: 'Fire Prevention and Fire Fighting System Integrity',
                     items: [
-                        'Fire Risk Assessment', 'Fire Suppression System Installation', 'Fire Detection and Alarm Systems', 'Fire Pump Installation and Maintenance', 'Fire Extinguisher Servicing and Inspection', 'Fire Suppression System Upgrades', 'Fire Safety Training', 'Emergency Lighting and Exit Signage', 'Fire Safety Plan Development', 'Fire Alarm Monitoring Services', 'AMC and emergency repairs for fire prevention and firefighting systems', 'Liaisoning with Fire Offices', 'NOCs for legal compliances', 'Fireproofing and Passive Fire Protection', 'Fire Investigation and Analysis', 'Fire Safety Code Compliance', 'Fire Drill and Evacuation Exercises', 'Fire Safety Consultation'
+                        'Fire Risk Assessment', 'Fire Detection, Alarm and Suppression System Audit', 'Fire Pump and Extinguisher Inspection Audit', 'Fire Safety Training', 'Emergency Lighting and Exit Signage Review', 'Fire Safety Plan Development', 'Fire NOC Documentation Support', 'Fireproofing and Passive Fire Protection Review', 'Fire Investigation and Analysis', 'Fire Safety Code Compliance', 'Fire Drill and Evacuation Exercises', 'Fire Safety Consultation'
                     ]
                 },
                 {
@@ -181,9 +181,9 @@ export default function ServicesSection() {
                     ]
                 },
                 {
-                    title: 'Elevator and Lift Safety & Maintenance',
+                    title: 'Elevator and Lift Safety',
                     items: [
-                        'Installation and Safety Inspections', 'Modernization and Upgrades', 'Maintenance and Repair', 'Safety Inspections and Compliance', 'Accessibility Enhancements', 'Modern Design and Aesthetics', 'Cab Renovation and Interior Upgrades', 'Emergency Service and 24/7 Support', 'Energy Efficiency Solutions', 'Destination Control Systems', 'Modern User Interface', 'Remote Monitoring and Diagnostics', 'Elevator Consulting and Design Services', 'Compliance with Accessibility Standards', 'Training and Education'
+                        'Lift Safety Audits', 'Statutory Compliance Review', 'Maintenance Contract and Contractor Evaluation', 'Modernisation Needs Assessment', 'Accessibility Compliance Review', 'Emergency and Rescue Procedure Review', 'Training and Education'
                     ]
                 },
                 {
@@ -195,13 +195,13 @@ export default function ServicesSection() {
                 {
                     title: 'Solar System Safety & Performance',
                     items: [
-                        'Solar System Design', 'Solar Panel Installation and Inverter Installation', 'Battery Storage Solutions', 'Grid Connection and Net Metering', 'Off-Grid Solar Solutions', 'Solar System Monitoring', 'Performance Upgrades and Enhancements', 'Energy Efficiency Assessments', 'Solar System Repairs and Expansion', 'Solar Financing and Incentive Guidance', 'Energy Performance Monitoring and Reporting', 'Education and Training'
+                        'Solar System Design Review', 'Solar Safety and Performance Audit', 'Battery Storage Safety Review', 'Grid Connection and Net Metering Review', 'Energy Efficiency Assessments', 'Energy Performance Review', 'Solar Financing and Incentive Guidance', 'Education and Training'
                     ]
                 },
                 {
                     title: 'Illumination and High Mast Lighting Safety',
                     items: [
-                        'High Mast Design and Planning', 'Lighting Design and Planning', 'Energy-Efficient Solutions', 'Maintenance and Upgrades', 'Lighting Controls and Automation', 'Customized Illumination Solutions', 'Compliance and Safety', 'Emergency Lighting Systems', 'Lighting Design Calculations', 'Lighting Controls Integration', 'Smart City Initiatives', 'Retrofitting and Upgrades', 'Lighting Audits and Assessments'
+                        'High Mast Design and Planning', 'Lighting Design and Planning', 'Energy-Efficient Solutions', 'Maintenance and Upgrade Needs Review', 'Lighting Controls and Automation', 'Customized Illumination Solutions', 'Compliance and Safety', 'Emergency Lighting Systems', 'Lighting Design Calculations', 'Lighting Controls Integration', 'Smart City Initiatives', 'Retrofit Needs Review', 'Lighting Audits and Assessments'
                     ]
                 },
                 {

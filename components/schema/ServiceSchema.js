@@ -103,6 +103,32 @@ export default function ServiceSchema() {
           "areaServed": { "@type": "Country", "name": "India" },
           "serviceType": "Transportation Safety"
         }
+      },
+      {
+        "@type": "ListItem",
+        "position": 9,
+        "item": {
+          "@type": "Service",
+          "name": "Electrical Safety Audit and Thermography India",
+          "description": "Electrical audits, thermography, earth resistance tests, lightning protection and arc flash studies.",
+          "url": "https://www.insafetyservices.com/electrical-safety-audit",
+          "provider": { "@id": "https://www.insafetyservices.com/#organization" },
+          "areaServed": { "@type": "Country", "name": "India" },
+          "serviceType": "Electrical Safety"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 10,
+        "item": {
+          "@type": "Service",
+          "name": "Physical Security and ISPS Audit India",
+          "description": "Risk-based security audits for ports, terminals, CFS, ICD and warehouses, with ISPS, AEO and TAPA readiness.",
+          "url": "https://www.insafetyservices.com/physical-security-audit",
+          "provider": { "@id": "https://www.insafetyservices.com/#organization" },
+          "areaServed": { "@type": "Country", "name": "India" },
+          "serviceType": "Security Audit"
+        }
       }
     ]
   };

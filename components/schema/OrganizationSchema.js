@@ -23,7 +23,7 @@ export default function OrganizationSchema() {
       "height": 1024
     },
     "image": "https://www.insafetyservices.com/insafety-logo.png",
-    "description": "InSafety Services is an HSE/EHS consultancy based in Thane, Maharashtra. It helps Indian and global clients with QRA, HAZOP, process safety, industrial hygiene, emergency planning, safety training and ISO 45001.",
+    "description": "InSafety Services is an HSE/EHS consultancy based in Thane, Maharashtra. It helps Indian and global clients with QRA, HAZOP, process safety, industrial hygiene, emergency planning, safety training, electrical safety audits, physical security and ISPS audits, and ISO 45001.",
     "slogan": "Solutions for Today's Challenges, Assurance for Tomorrow",
     "foundingDate": "2025",
     "address": {
@@ -51,7 +51,7 @@ export default function OrganizationSchema() {
         "telephone": "+91-90827-66847",
         "contactType": "sales",
         "areaServed": "IN",
-        "availableLanguage": ["English", "Hindi"]
+        "availableLanguage": ["English", "Hindi", "Marathi"]
       }
     ],
     "email": "chandarsingh@insafetyservices.com",
@@ -161,6 +161,7 @@ export default function OrganizationSchema() {
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Permit to Work (PTW) System Development" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Machine Safety Assessment" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Electrical Safety Audit" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Physical Security and ISPS Audit" } },
         { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Risk Profile Development" } }
       ]
     }
