@@ -37,6 +37,15 @@ export const metadata = {
    ─────────────────────────────────────────────────────────── */
 const articles = [
   {
+    slug: "work-at-height-training",
+    title: "Work at Height Training in India: Legal Requirements, Diagnosis and Fall Protection",
+    description:
+      "What the law asks of factories and construction sites, fragile roof permits, rescue planning, IRATA rope access and a 6-question site checklist.",
+    category: "Work at Height",
+    date: "2026-12-24",
+    readingTime: "9 min read",
+  },
+  {
     slug: "defensive-driving-training",
     title:
       "Defensive Driving Training for Industrial Fleets: Smith System, Indian Roads, Crash Reduction",

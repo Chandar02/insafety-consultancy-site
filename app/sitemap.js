@@ -17,11 +17,11 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/safety-training-leadership`,
-      lastModified: "2026-12-03",
+      lastModified: "2026-12-24",
     },
     {
       url: `${baseUrl}/safety-audits-management-systems`,
-      lastModified: "2026-12-03",
+      lastModified: "2026-12-24",
     },
     {
       url: `${baseUrl}/workplace-transport-fleet-safety`,
@@ -37,7 +37,11 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources`,
-      lastModified: "2026-12-23",
+      lastModified: "2026-12-24",
+    },
+    {
+      url: `${baseUrl}/resources/work-at-height-training`,
+      lastModified: "2026-12-24",
     },
     {
       url: `${baseUrl}/resources/defensive-driving-training`,

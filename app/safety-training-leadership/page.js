@@ -275,6 +275,9 @@ export default function SafetyTrainingLeadershipPage() {
             doesn&apos;t turn into a second emergency while someone hangs in a harness.
           </p>
           <p>This isn&apos;t IRATA rope access technician training.</p>
+          <p>
+            Read our guide to <a href="/resources/work-at-height-training">work at height training in India</a>.
+          </p>
         </section>
 
         <section className="stl-block" id="culture">

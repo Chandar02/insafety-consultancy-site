@@ -266,6 +266,10 @@ export default function SafetyAuditsManagementSystemsPage() {
             shift change? Hot work and work at height permits are covered too.
           </p>
           <p>
+            Before you audit height work, see our{" "}
+            <a href="/resources/work-at-height-training">work at height diagnosis checklist</a>.
+          </p>
+          <p>
             Teaching your people these topics is on our <a href="/safety-training-leadership">safety training</a>{" "}
             page.
           </p>
