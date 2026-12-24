@@ -192,6 +192,7 @@ export default function FireSafetyArticle() {
 <p><em>Worked example: Maharashtra. Check the drill rule in your own State.</em></p>
 <p>Every factory in Maharashtra must run a mock drill at least once in six months, based on a probable emergency arising from its own hazards. The date and scenario must go to the Inspector within 15 days. That&rsquo;s Rule 73-ZD, added on 3 October 2025. Factories with exothermic reactions have a further drill requirement under Rule 73-ZC.</p>
 <p>The rule sets a floor. A drill announced a week ahead, held at 11 a.m. on a dry day, tests very little. Try a shift change. Block one exit on paper and see where people go. Time it, do the headcount, and write down what failed with a name and date against each fix.</p>
+<p><a href="/downloads/insafety-fire-drill-record-sheet.pdf" download>Download the fire drill record sheet (PDF, 2 pages)</a>. It&rsquo;s our good practice format, not a statutory form.</p>
 <p>We <a href="/safety-training-leadership#drills">facilitate emergency drills</a> and help build the <a href="/major-hazard-risk-studies#emergency-plan">on-site emergency plan</a> they should be testing.</p>
 <h2>Worked example: Maharashtra&rsquo;s Form A, Form B and fire audit</h2>
 <p>Under the 2009 Rules, a Licensed Agency certifies compliance in Form A. It then certifies every January and July, in Form B, that the measures were kept in good repair and efficient condition over the preceding six months.</p>
