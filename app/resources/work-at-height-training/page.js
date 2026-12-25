@@ -151,6 +151,7 @@ export default function WorkAtHeightArticle() {
 <li>If he&rsquo;s left hanging, who gets him down, with what, and how fast? Ringing the fire brigade isn&rsquo;t a plan.</li>
 <li>Is he medically fit, and trained for this job on this equipment? Knowing a fixed scaffold doesn&rsquo;t make anyone safe on a scissor lift.</li>
 </ol>
+<p>These questions sit inside a wider <a href="/resources/safety-risk-assessment">safety risk assessment</a> of the job.</p>
 <h2>Fall protection: eliminate, restrain, then arrest</h2>
 <p>This order is accepted good practice. You won&rsquo;t find it worded this way in an Indian statute.</p>
 <p>First try to remove the climb. If you can&rsquo;t, keep the person away from the edge with a guardrail, a proper platform or a travel restraint. Fall arrest, meaning a full-body harness with an energy-absorbing lanyard or a self-retracting lifeline, comes last.</p>

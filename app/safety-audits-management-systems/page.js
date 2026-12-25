@@ -221,7 +221,7 @@ export default function SafetyAuditsManagementSystemsPage() {
             one with your team, and we check the controls on the floor, not just on paper.
           </p>
           <p>
-            For process hazards like HAZOP and consequence studies, see our{" "}
+            To choose a method, read our guide to <a href="/resources/safety-risk-assessment">safety risk assessment</a>. For process hazards like HAZOP and consequence studies, see our{" "}
             <a href="/major-hazard-risk-studies">major hazard and risk studies</a> page.
           </p>
         </section>

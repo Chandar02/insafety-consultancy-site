@@ -161,7 +161,7 @@ export default function ConfinedSpaceArticle() {
 <li><strong>Low voltage.</strong> No portable light or appliance above 24 volts. Where a flammable substance is likely, only flameproof lamps.</li>
 <li><strong>Chemicals.</strong> A chemical resistant apron, gloves and suitable footwear where chemicals are likely.</li>
 <li><strong>Sludge.</strong> As far as possible, remove it with sludge gear or a suction pump so nobody has to go in.</li>
-<li><strong>Paper and people.</strong> An SOP, a risk assessment for non-routine work, a work permit and a full time trained attendant outside.</li>
+<li><strong>Paper and people.</strong> An SOP, a <a href="/resources/safety-risk-assessment">risk assessment</a> for non-routine work, a work permit and a full time trained attendant outside.</li>
 </ul>
 <p>Chemical factories also need to keep a log book of every entry, with rescue, resuscitation and first aid arrangements ready.</p>
 <h2>Gas test limits</h2>

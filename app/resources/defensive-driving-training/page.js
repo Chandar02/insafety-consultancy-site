@@ -378,6 +378,10 @@ export default function DefensiveDrivingArticle() {
             Separate competency assessment for each vehicle type, renewed annually, is what we recommend.
           </li>
         </ul>
+        <p>
+          Site traffic belongs in your{" "}
+          <a href="/resources/safety-risk-assessment">safety risk assessment</a> too.
+        </p>
 
         {/* ---- MEASURING OUTCOMES ---- */}
         <h2>Measuring Training Outcomes: Beyond the Happy Sheet</h2>

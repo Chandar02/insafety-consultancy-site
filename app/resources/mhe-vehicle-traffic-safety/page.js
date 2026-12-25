@@ -165,6 +165,7 @@ export default function SiteTrafficArticle() {
 <li>Can driver and walker see each other at every corner, day and night?</li>
 <li>Have you asked why the shortcut gets used?</li>
 </ol>
+<p>Crossing points are one part of your site&rsquo;s <a href="/resources/safety-risk-assessment">safety risk assessment</a>.</p>
 <h2>Fix the layout, in this order</h2>
 <p>This order is my recommendation. HSE&rsquo;s <a href="https://www.hse.gov.uk/pubns/books/hsg136.htm">HSG136</a> is useful UK guidance on workplace transport, but it isn&rsquo;t Indian law.</p>
 <ol>

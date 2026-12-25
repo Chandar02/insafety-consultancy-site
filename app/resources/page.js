@@ -38,6 +38,16 @@ export const metadata = {
    ─────────────────────────────────────────────────────────── */
 const articles = [
   {
+    topic: "Risk Assessment",
+    slug: "safety-risk-assessment",
+    title: "Safety Risk Assessment",
+    subtitle: "HIRA, LOPA or QRA: Which Method and When",
+    description:
+      "Match the method to the hazard, with your legal duties and a six-point check.",
+    date: "2026-12-25",
+    readingTime: "5 min read",
+  },
+  {
     topic: "Defensive Driving",
     slug: "defensive-driving-training",
     title: "Defensive Driving Training for Industrial Fleets",
@@ -92,6 +102,13 @@ const articles = [
 /* Card icons: white line with a gold accent, on a navy tile. */
 const gold = "#ffc107";
 const icons = {
+  "safety-risk-assessment": (
+    <>
+      <rect x="6" y="6" width="36" height="36" rx="4" />
+      <path d="M18 6v36M30 6v36M6 18h36M6 30h36" />
+      <rect x="33" y="9" width="6" height="6" stroke={gold} />
+    </>
+  ),
   "defensive-driving-training": (
     <>
       <circle cx="24" cy="24" r="18" />

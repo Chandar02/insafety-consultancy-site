@@ -5,7 +5,7 @@ export default function sitemap() {
   return [
     {
       url: `${baseUrl}/`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/mnc-desk`,
@@ -13,7 +13,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/major-hazard-risk-studies`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/safety-training-leadership`,
@@ -21,7 +21,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/safety-audits-management-systems`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/workplace-transport-fleet-safety`,
@@ -40,24 +40,28 @@ export default function sitemap() {
       lastModified: "2026-12-25",
     },
     {
+      url: `${baseUrl}/resources/safety-risk-assessment`,
+      lastModified: "2026-12-25",
+    },
+    {
       url: `${baseUrl}/resources/mhe-vehicle-traffic-safety`,
       lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/resources/fire-safety-training`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/resources/confined-space-entry-training`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/resources/work-at-height-training`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/resources/defensive-driving-training`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
     },
   ];
 }

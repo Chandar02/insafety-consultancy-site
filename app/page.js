@@ -62,6 +62,9 @@ export default function Home() {
         {/* SAFETY RISK CALCULATOR */}
 <section id="risk-calculator" style={{ padding: '40px 5%', backgroundColor: '#ffffff' }}>
     <RiskCalculator />
+    <p style={{ textAlign: 'center', color: '#1f3e66' }}>
+      Want more than a quick score? Read how to choose a <a href="/resources/safety-risk-assessment" style={{ textDecoration: 'underline' }}>safety risk assessment</a> method.
+    </p>
 </section>
 
         

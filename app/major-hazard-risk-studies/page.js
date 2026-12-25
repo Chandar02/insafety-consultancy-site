@@ -224,6 +224,9 @@ export default function MajorHazardRiskStudiesPage() {
             Environmental Clearance (EC), for use in the accredited consultant&apos;s EIA report.
           </p>
           <p>You get the scenarios, the assumptions behind them, the risk results and a prioritised action list.</p>
+          <p>
+            Not sure you need a QRA? See how to choose a method for <a href="/resources/safety-risk-assessment">safety risk assessment</a>.
+          </p>
         </section>
 
         <section className="mhs-block" id="consequence">

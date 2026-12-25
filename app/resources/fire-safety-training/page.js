@@ -170,6 +170,7 @@ export default function FireSafetyArticle() {
 <li>Who is on each shift? Count contract workers, security guards, visitors and anyone who&rsquo;d need help to leave.</li>
 </ol>
 <p>The answers decide the training. A warehouse with one night guard and a solvent store don&rsquo;t need the same course.</p>
+<p>Stored chemicals that could harm neighbours need more than a fire check. Start with a <a href="/resources/safety-risk-assessment">safety risk assessment</a>.</p>
 <h2>Fire extinguishers and fixed systems</h2>
 <p>For portable and mobile extinguishers, the Indian Standard is IS 2190:2024, which replaced the 2010 edition. It deals with selection, placing, inspection and maintenance. For automatic detection and alarm, it&rsquo;s IS 2189:2026, the fifth revision.</p>
 <p>Factories have their own minimums too. Rule 71-B asks for fire buckets, at least two of 9 litres for every 100 square metres of floor area and not fewer than four on each floor, along with other equipment depending on the risk. Where water can&rsquo;t be used, as with flammable liquids, the buckets hold dry sand or another inert material. The Chief Inspector can relax the bucket requirement in writing. Rule 71-B(9) requires a trained officer to be responsible for maintaining all fire-fighting equipment. Name that person, record their training and name a stand-in.</p>
