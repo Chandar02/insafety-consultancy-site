@@ -33,7 +33,7 @@ export const metadata = {
 const faqs = [
   {
     q: "Is HAZOP mandatory in India?",
-    a: "I haven’t found a law that orders every plant to do one. PNGRB’s natural gas pipeline standards do require it for pipeline facilities. Major accident hazard sites need a safety report with a hazard analysis, and HAZOP is the usual way to do that work.",
+    a: "Not for every plant. It is for some. PNGRB’s natural gas pipeline standards require it for pipeline facilities, PESO’s pressure vessel licensing procedure asks for it for major flammable or toxic gas installations, and Maharashtra requires it for reactors running exothermic reactions. Major accident hazard sites also need a safety report with a hazard analysis, and HAZOP is the usual way to do that work.",
   },
   {
     q: "How long should a HAZOP take?",
@@ -95,7 +95,7 @@ export default function HazopLopaSilArticle() {
 </div>
 <p>Still choosing a method? Start with our guide to <a href="/resources/safety-risk-assessment">safety risk assessment</a>.</p>
 <h2>Is HAZOP mandatory in India?</h2>
-<p>I haven’t found a law that orders every plant to do a HAZOP. What you must do depends on what you handle and which sector you’re in.</p>
+<p>Not for every plant. It is for some. I haven’t found an all-India law that orders every plant to do a HAZOP, so what you must do depends on what you handle, your sector and your State.</p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Where it comes from</th><th>What it asks</th></tr></thead>
@@ -104,6 +104,9 @@ export default function HazopLopaSilArticle() {
 <tr><td>OSH Code, section 84 (hazardous process factories)</td><td>Disclose the dangers and keep an approved on-site emergency plan</td></tr>
 <tr><td><a href="https://hspcb.org.in/uploads/laws/hsm2.pdf">Hazardous Chemicals Rules, 1989</a></td><td>Where they apply, a safety report before starting (rule 10), with hazard analysis and assessment (Schedule 8). An updated report 90 days before a change that affects it (rule 11). HAZOP isn’t named</td></tr>
 <tr><td><a href="https://www.pngrb.gov.in/OurRegulation/PNGRB%20Regulations/B.%20Natural%20Gas%20Pipeline/B.6.%20NGPL%20T4S%20Regulations/NGPL%20T4S-Post%20Amendment-17.07.2020.pdf">PNGRB natural gas pipeline standards</a></td><td>HAZOP for all pipeline facilities</td></tr>
+<tr><td><a href="https://www.pngrb.gov.in/OurRegulation/PNGRB%20Regulations/A.%20CGD%20Network/A.4.%20CGD%20T4S%20Regulations/20260926-CGD-T4S-Post-Amendment.pdf">PNGRB city gas standards</a></td><td>Names HAZOP as an example of a hazard identification process (Schedule 1E)</td></tr>
+<tr><td><a href="https://peso.gov.in/web/sites/default/files/2024-12/SOP%20for%20SMPV%28U%29%20Rules%2C%202016-Final%20-%2002.12.2024.pdf">PESO procedure for pressure vessel licences</a></td><td>A HAZOP study and risk analysis report by a reputed agency, for major installations of flammable or toxic gases including LNG</td></tr>
+<tr><td>Maharashtra Factories Rules, rule 73-ZC</td><td>HAZOP of the reaction system for reactors running exothermic reactions (see below)</td></tr>
 </tbody>
 </table>
 </div>
@@ -111,14 +114,15 @@ export default function HazopLopaSilArticle() {
 <p>My view: on a major accident hazard site, it’s hard to defend a safety report that has no structured study behind it, and HAZOP is the usual one.</p>
 <h2>Worked example: Maharashtra</h2>
 <p><em>Other States have their own rules. Check what applies where your site is.</em></p>
-<p>The Maharashtra Factories (Control of Industrial Major Accident Hazards) Rules, 2003 apply to sites that meet their criteria. Section 143(3) of the OSH Code keeps rules made under the old Factories Act in force where they don’t contradict it.</p>
+<p>Two sets of rules matter here. Rule 73-ZC of the <a href="https://mahadish.in/media/post_image/The%20Maharashtra%20Factories%20Rules,%201963%20-%20As%20on%2001_09_2025.pdf">Maharashtra Factories Rules, 1963</a> covers reactors running exothermic reactions. The Maharashtra Factories (Control of Industrial Major Accident Hazards) Rules, 2003 apply to sites that meet their criteria. Section 143(3) of the OSH Code keeps rules made under the old Factories Act in force where they don’t contradict it.</p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Rule</th><th>What it asks</th></tr></thead>
 <tbody>
-<tr><td>Rule 9 and Schedule 5</td><td>A safety report before starting. Schedule 5 doesn’t name HAZOP</td></tr>
-<tr><td>Rule 9: safety audit</td><td>Internal every year and external every two years. No separate internal audit in the year of an external one</td></tr>
-<tr><td>Rule 10</td><td>A further report before a change, and at least every five years</td></tr>
+<tr><td>Factories Rules, rule 73-ZC</td><td>HAZOP of the reaction system to identify and evaluate hazards, for reactors running exothermic reactions</td></tr>
+<tr><td>Major accident rules: rule 9 and Schedule 5</td><td>A safety report before starting. Schedule 5 doesn’t name HAZOP</td></tr>
+<tr><td>Major accident rules: rule 9, safety audit</td><td>Internal every year and external every two years. No separate internal audit in the year of an external one</td></tr>
+<tr><td>Major accident rules: rule 10</td><td>A further report before a change, and at least every five years</td></tr>
 </tbody>
 </table>
 </div>
@@ -144,6 +148,7 @@ export default function HazopLopaSilArticle() {
 <li>“The operator will notice” closes the discussion</li>
 </ul>
 <p>The last two do the most damage. The chair has to make “we don’t know” an acceptable answer and log it as an action. And a person isn’t a reliable safeguard just because he’s there. Think of the night shift, an alarm flood, fatigue, the minutes he really has and the colleague who joined last month.</p>
+<p>Watch for one more: <strong>a failed safeguard waved off as “double jeopardy”</strong>. Double jeopardy means two unrelated initiating events turning up together. A pressure control failure followed by a relief valve that doesn’t open is something else. It’s one initiating event, and a safeguard that let you down. The fault may have sat hidden in that valve for months. Assume it can’t fail and the burst vanishes from your worksheet.</p>
 <h3>What a leader can do</h3>
 <p>Agree the node count and the days together. Release the right people for the whole session. Then review open actions every month until they’re closed. A quick report feels like progress, but the risk is still on the plant.</p>
 <h2>Which scenarios go to LOPA and SIL</h2>
