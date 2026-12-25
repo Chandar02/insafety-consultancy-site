@@ -48,6 +48,16 @@ const articles = [
     readingTime: "5 min read",
   },
   {
+    topic: "Permit & LOTO",
+    slug: "permit-to-work-loto",
+    title: "Permit to Work and LOTO",
+    subtitle: "Why a Signed Permit Doesn't Isolate Anything",
+    description:
+      "Isolation, group lockout, one permit or many, and a six-point site check.",
+    date: "2026-12-25",
+    readingTime: "7 min read",
+  },
+  {
     topic: "Defensive Driving",
     slug: "defensive-driving-training",
     title: "Defensive Driving Training for Industrial Fleets",
@@ -102,6 +112,13 @@ const articles = [
 /* Card icons: white line with a gold accent, on a navy tile. */
 const gold = "#ffc107";
 const icons = {
+  "permit-to-work-loto": (
+    <>
+      <rect x="10" y="21" width="28" height="21" rx="4" />
+      <path d="M16 21v-7a8 8 0 0 1 16 0v7" />
+      <path d="M24 28v7" stroke={gold} />
+    </>
+  ),
   "safety-risk-assessment": (
     <>
       <rect x="6" y="6" width="36" height="36" rx="4" />

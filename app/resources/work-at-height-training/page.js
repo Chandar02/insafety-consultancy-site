@@ -161,6 +161,7 @@ export default function WorkAtHeightArticle() {
 <p>Plant height work is mostly maintenance, utility repairs, racking checks and roof cleaning. The roof is where I&rsquo;d look first. Old cement sheets, plastic skylights and rusted metal can look perfectly solid.</p>
 <p>In Maharashtra, Rule 73F of the Maharashtra Factories Rules, 1963 deals with this. You need suitable ladders, duck ladders or crawling boards, properly supported, and a permit to work every time. Other States have their own wording, so check yours.</p>
 <p>I&rsquo;d also put a warning board at every roof access, cover or barricade the skylights, and write the crawling boards and lifeline route into the permit itself.</p>
+<p>More on this in our guide to <a href="/resources/permit-to-work-loto">permit to work and LOTO</a>.</p>
 <h2>Work at height on construction sites</h2>
 <p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>Sites change daily. A new slab means a new edge, and one trade&rsquo;s small change to a scaffold becomes the next trade&rsquo;s problem. These are worth knowing from the Maharashtra BOCW Rules, 2007:</p>

@@ -1,0 +1,427 @@
+/* ==========================================================
+   BLOG ARTICLE — Fire Safety Training
+   Scoped via CSS Modules. Uses site-wide vars from globals.css.
+   ========================================================== */
+
+/* ---------- article shell ---------- */
+.article {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 114px 5% 4rem; /* 90px fixed header + 24px */
+  color: var(--text-dark);
+  line-height: 1.72;
+  font-size: 1.05rem;
+}
+
+.article h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin-bottom: 0.5rem;
+  color: var(--primary-blue);
+}
+
+.article h2 {
+  font-size: 1.45rem;
+  margin-top: 2.8rem;
+  margin-bottom: 1rem;
+  color: var(--primary-blue);
+  border-bottom: 3px solid var(--accent-yellow);
+  padding-bottom: 0.35rem;
+  display: inline-block;
+}
+
+.article h3 {
+  font-size: 1.15rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.6rem;
+  color: var(--primary-blue);
+}
+
+.article p {
+  margin-bottom: 1rem;
+}
+
+.article ul,
+.article ol {
+  margin-bottom: 1rem;
+  padding-left: 1.6rem;
+}
+
+.article li {
+  margin-bottom: 0.4rem;
+}
+
+/* ---------- stat strip ---------- */
+.statStrip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.statCard {
+  background: var(--primary-blue);
+  color: var(--text-light);
+  border-radius: 8px;
+  padding: 1.2rem 1rem;
+  text-align: center;
+}
+
+.statNumber {
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--accent-yellow);
+  line-height: 1.1;
+  margin-bottom: 0.3rem;
+}
+
+.statLabel {
+  font-size: 0.85rem;
+  line-height: 1.35;
+  opacity: 0.92;
+}
+
+/* ---------- smith system principles ---------- */
+.principles {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.principleCard {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: #f7f9fc;
+  border-left: 4px solid var(--accent-yellow);
+  border-radius: 0 8px 8px 0;
+  padding: 1.2rem 1.2rem 1.2rem 1rem;
+}
+
+.principleNum {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: var(--primary-blue);
+  color: var(--accent-yellow);
+  font-weight: 800;
+  font-size: 1.15rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.principleBody h3 {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+}
+
+.principleBody p {
+  margin-bottom: 0.6rem;
+}
+
+.principleBody p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- vehicle adaptation cards ---------- */
+.vehicleGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.vehicleCard {
+  background: #f7f9fc;
+  border-radius: 8px;
+  padding: 1.2rem;
+  border-top: 4px solid var(--accent-yellow);
+}
+
+.vehicleCard h4 {
+  font-size: 1rem;
+  color: var(--primary-blue);
+  margin-bottom: 0.6rem;
+}
+
+.vehicleCard dt {
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--primary-blue);
+  margin-top: 0.6rem;
+}
+
+.vehicleCard dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.95rem;
+}
+
+/* ---------- interactive scorecard ---------- */
+.scorecard {
+  background: #f7f9fc;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.scorecardRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.scorecardRow:last-of-type {
+  border-bottom: none;
+}
+
+.scorecardRow input[type="checkbox"] {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  accent-color: var(--primary-blue);
+  cursor: pointer;
+}
+
+.scorecardLabel {
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.scorecardEvidence {
+  display: block;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 0.15rem;
+}
+
+.scoreResult {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.05rem;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.scoreMature {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.scoreGaps {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.scoreWeak {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.scoreNone {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+/* ---------- in-plant list ---------- */
+.inPlantList {
+  list-style: none;
+  padding-left: 0;
+  margin: 1rem 0;
+}
+
+.inPlantList li {
+  padding: 0.5rem 0 0.5rem 1.4rem;
+  position: relative;
+  margin-bottom: 0.3rem;
+}
+
+.inPlantList li::before {
+  content: "▸";
+  position: absolute;
+  left: 0;
+  color: var(--accent-yellow);
+  font-weight: 700;
+}
+
+/* ---------- FAQ ---------- */
+.faqSection {
+  margin-top: 2.5rem;
+}
+
+.faqItem {
+  margin-bottom: 1.5rem;
+}
+
+.faqItem h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+
+.faqItem p {
+  margin-bottom: 0;
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  margin-top: 2.5rem;
+  padding: 2rem;
+  background: var(--primary-blue);
+  color: var(--text-light);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.cta p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+
+.ctaButton {
+  display: inline-block;
+  background: var(--accent-yellow);
+  color: var(--primary-blue);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.75rem 2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: opacity var(--transition);
+}
+
+.ctaButton:hover {
+  opacity: 0.88;
+}
+
+/* ---------- sources ---------- */
+.sources {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e2e8f0;
+  font-size: 0.88rem;
+  color: #64748b;
+}
+
+.sources ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.sources li {
+  margin-bottom: 0.3rem;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 640px) {
+  .article h1 {
+    font-size: 1.5rem;
+  }
+
+  .statStrip {
+    grid-template-columns: 1fr;
+  }
+
+  .statCard {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-align: left;
+    padding: 1rem;
+  }
+
+  .statNumber {
+    font-size: 1.5rem;
+    margin-bottom: 0;
+  }
+
+  .vehicleGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .principleCard {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+}
+
+/* Mobile header is 75px high */
+@media (max-width: 600px) {
+  .article {
+    padding-top: 99px;
+  }
+}
+
+/* iPhone and Firefox phones: globals.css makes the header sticky there, so it
+   already takes up its own space and the page needs only the 24px gap. */
+@supports (-moz-appearance: none) or (-webkit-touch-callout: none) {
+  @media (max-width: 600px) {
+    .article {
+      padding-top: 24px;
+    }
+  }
+}
+
+/* "Contact" button target: land the contact section below the header.
+   Adds to the 30px scroll-padding-top in globals.css. */
+.contactAnchor {
+  scroll-margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+  .contactAnchor {
+    scroll-margin-top: 45px;
+  }
+}
+
+/* ---------- table ---------- */
+.tableWrap {
+  overflow-x: auto;
+  margin: 1rem 0 1.5rem;
+}
+
+.tableWrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.tableWrap th,
+.tableWrap td {
+  border: 1px solid #e2e8f0;
+  padding: 0.6rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tableWrap th {
+  background: var(--primary-blue);
+  color: var(--text-light);
+}
+
+/* ---------- download box ---------- */
+.download {
+  background: #f7f9fc;
+  border-left: 4px solid var(--accent-yellow);
+  border-radius: 0 8px 8px 0;
+  padding: 1.1rem 1.2rem 0.2rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.download p {
+  margin-bottom: 0.8rem;
+}
+
+.download a {
+  font-weight: 700;
+  text-decoration: underline;
+}

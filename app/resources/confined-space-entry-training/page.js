@@ -195,6 +195,7 @@ export default function ConfinedSpaceArticle() {
 </table>
 </div>
 <p>Hot work inside needs its own controls. Under OISD-STD-105 (clause 5.3), a confined space entry permit must be supplemented by a hot or cold work permit, depending on the work, unless a composite permit is used.</p>
+<p>More on this in our guide to <a href="/resources/permit-to-work-loto">permit to work and LOTO</a>.</p>
 <p>Tie this into your <a href="/safety-audits-management-systems">safety management system</a>, so isolation and permits don’t live in separate files.</p>
 <h3>How long, how often and in what mode</h3>
 <p>These hours are InSafety&rsquo;s recommended good practice, not a statutory minimum. I haven&rsquo;t found a general rule that fixes them. Oil and gas sites should check the training requirements in OISD-STD-105 first. Repeat training sooner after an incident, a change in the job or equipment, or when someone isn&rsquo;t following the procedure.</p>
