@@ -118,6 +118,7 @@ export default function PermitLotoArticle() {
 <li>Lock and tag</li>
 <li>Release, drain or restrain stored energy</li>
 <li>Try out and prove dead</li>
+<li>Brief the whole crew and take their signatures</li>
 <li>After the job, clear tools and people, refit guards, remove locks, tell the people affected and restore</li>
 </ol>
 <p>Try every start point, local and remote. If stored energy can build up again, keep checking until the job ends.</p>
@@ -139,6 +140,21 @@ export default function PermitLotoArticle() {
 <li>Very large jobs use a satellite box for each crew under a master box</li>
 </ul>
 <p>It breaks if a supervisor locks on &ldquo;for the gang&rdquo;, or if the list misses a point. US OSHA&rsquo;s standard <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147">29 CFR 1910.147</a> covers group lockout and shift changes. It&rsquo;s a useful reference, not Indian law.</p>
+<h2>Before work starts: toolbox talk and emergency briefing</h2>
+<p>The issuer or authoriser, as your procedure sets out, holds a toolbox talk at the job with every crew member. Cover the task, the hazards, the isolations and the stop-work rule.</p>
+<p>The emergency briefing covers the alarm, escape route, assembly point, who calls for help and the rescue plan. Late joiners and each new shift get the same briefing before they start.</p>
+<h3>Crew and job executor&rsquo;s undertaking</h3>
+<blockquote><p>&ldquo;The job, its hazards and the risks have been explained to us in a language we understand. We&rsquo;ve been told what to do in an emergency or crisis, including the alarm, escape route, assembly point and whom to call. We know the isolations and the controls, and that we can stop the job and report if anything is unsafe or changes.&rdquo;</p></blockquote>
+<p>Each person records name, role, company, signature or thumb impression, date and time.</p>
+<h3>Issuer or authoriser&rsquo;s line</h3>
+<blockquote><p>&ldquo;I explained the above in (language) and checked understanding by asking crew members to say it back.&rdquo;</p></blockquote>
+<p>A signature shows someone signed, not that he understood. Ask him to say it back. The undertaking doesn&rsquo;t accept the risk on his behalf or take away the employer&rsquo;s duty.</p>
+<h3>Declaration for those signing the checks</h3>
+<blockquote><p>&ldquo;I have personally carried out the checks against my name. I will stop the job if conditions change.&rdquo;</p></blockquote>
+<p>Use this in place of an indemnity clause. A permit can&rsquo;t sign away a statutory duty or criminal liability. Put money risk between you and a contractor in the contract&rsquo;s indemnity and insurance clauses.</p>
+<h2>If something goes wrong</h2>
+<p>In my experience, after a lost time injury or a death, DISH and the police ask for the permit. Treat it as evidence. Never backdate it, fill gaps later or sign for a check you didn&rsquo;t make. Keep it with the isolation list and briefing sheet.</p>
+<p>A breach of a safety duty under the OSH Code that causes death can bring the employer up to two years in prison, a fine of at least &#8377;5 lakh, or both (section 103).</p>
 <h2>What each hazard adds to the permit</h2>
 <div className={styles.tableWrap}>
 <table>
@@ -175,7 +191,7 @@ export default function PermitLotoArticle() {
 <p>My rule is 80% diagnosis, 20% prescription. Before you rewrite the permit form, pick a live permit, walk to the job and ask.</p>
 <h3>Six-point check</h3>
 <ol>
-<li>Did the permit issuer visit the job before signing?</li>
+<li>Did the permit issuer visit the job and brief the whole crew before signing?</li>
 <li>Is there a written list of every energy source for this machine?</li>
 <li>Was it tried from every start point, and stored energy proved zero?</li>
 <li>Can you tell, right now, who is locked on?</li>

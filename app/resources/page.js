@@ -55,7 +55,7 @@ const articles = [
     description:
       "Isolation, group lockout, one permit or many, and a six-point site check.",
     date: "2026-12-25",
-    readingTime: "7 min read",
+    readingTime: "9 min read",
   },
   {
     topic: "Defensive Driving",
