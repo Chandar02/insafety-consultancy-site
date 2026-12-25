@@ -198,6 +198,10 @@ export default function WorkplaceTransportFleetSafetyPage() {
             vehicles, we map their routes too.
           </p>
           <p>We check the plan on the floor, because a plan that only works on paper doesn&apos;t survive a busy shift.</p>
+          <p>
+            Read our guide to <a href="/resources/mhe-vehicle-traffic-safety">MHE and vehicle traffic safety</a> in plants
+            and warehouses.
+          </p>
         </section>
 
         <section className="wtf-block" id="loading-bay">

@@ -203,6 +203,9 @@ export default function SafetyTrainingLeadershipPage() {
             electrical safety awareness. Work at height has its own section below.
           </p>
           <p>
+            Read our guide to <a href="/resources/confined-space-entry-training">confined space entry training in India</a>.
+          </p>
+          <p>
             <strong>People and systems:</strong> hazard identification and job safety analysis for supervisors, incident
             investigation and root cause analysis, contractor and contract worker safety, toolbox talks and supervisor
             skills, safety committee orientation, and behaviour based safety (BBS).
@@ -250,6 +253,10 @@ export default function SafetyTrainingLeadershipPage() {
           <p>
             Chandarsingh has taught defensive driving since 2001. We teach from Smith System principles. We aren&apos;t
             a Smith System licensee.
+          </p>
+          <p>
+            Read our guide to{" "}
+            <a href="/resources/defensive-driving-training">defensive driving training for industrial fleets</a>.
           </p>
         </section>
 
