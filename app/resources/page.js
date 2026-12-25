@@ -40,55 +40,94 @@ const articles = [
   {
     topic: "Defensive Driving",
     slug: "defensive-driving-training",
-    title:
-      "Defensive Driving Training for Industrial Fleets: Smith System, Indian Roads, Crash Reduction",
+    title: "Defensive Driving Training for Industrial Fleets",
+    subtitle: "Smith System, Indian Roads, Crash Reduction",
     description:
-      "Smith System principles adapted for HCV, LCV, car and two-wheeler fleets on Indian roads. MoRTH 2025 fatality data, vehicle-specific adaptations, and an interactive fleet evaluation scorecard.",
-    category: "Transport Safety",
+      "Smith System habits adapted for Indian roads and fleets, with a scorecard to rate your own.",
     date: "2026-12-23",
     readingTime: "12 min read",
   },
   {
     topic: "Site Traffic",
     slug: "mhe-vehicle-traffic-safety",
-    title: "MHE and Vehicle Traffic Safety in Plants and Warehouses: Legal Requirements, Diagnosis and Layout Fixes",
+    title: "MHE and Vehicle Traffic Safety",
+    subtitle: "in Plants and Warehouses: Legal Requirements, Diagnosis and Layout Fixes",
     description:
-      "National law with a Maharashtra worked example, ports and yards, route diagnosis, layout fixes and a 6-point site checklist.",
-    category: "Transport Safety",
+      "Where people and vehicles cross, what the law asks and how to fix the layout.",
     date: "2026-12-25",
     readingTime: "6 min read",
   },
   {
     topic: "Work at Height",
     slug: "work-at-height-training",
-    title: "Work at Height Training in India: Legal Requirements, Diagnosis and Fall Protection",
+    title: "Work at Height Training in India",
+    subtitle: "Legal Requirements, Diagnosis and Fall Protection",
     description:
-      "What the law asks of factories and construction sites, fragile roof permits, rescue planning, IRATA rope access and a 6-question site checklist.",
-    category: "Work at Height",
+      "Roof work, rescue planning, rope access and what the law asks before anyone climbs.",
     date: "2026-12-24",
     readingTime: "9 min read",
   },
   {
     topic: "Fire Safety",
     slug: "fire-safety-training",
-    title: "Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness",
+    title: "Fire Safety Training in India",
+    subtitle: "Legal Requirements, Diagnosis and Emergency Readiness",
     description:
-      "National law with a Maharashtra worked example, mock drills, Form B and section 45 duties, extinguisher standards and a 6-question site checklist.",
-    category: "Fire Safety",
+      "Mock drills, extinguisher checks and your legal duties, with a site checklist.",
     date: "2026-12-24",
     readingTime: "7 min read",
   },
   {
     topic: "Confined Space",
     slug: "confined-space-entry-training",
-    title: "Confined Space Entry Training in India: Legal Requirements, Diagnosis and Rescue",
+    title: "Confined Space Entry Training in India",
+    subtitle: "Legal Requirements, Diagnosis and Rescue",
     description:
-      "National law with a Maharashtra worked example, gas test limits, permits, rescue, sewer law and a 6-question site checklist.",
-    category: "Confined Space",
+      "Gas testing, permits and rescue, including what the law says on sewer work.",
     date: "2026-12-24",
     readingTime: "7 min read",
   },
 ];
+
+/* Card icons: white line with a gold accent, on a navy tile. */
+const gold = "#ffc107";
+const icons = {
+  "defensive-driving-training": (
+    <>
+      <circle cx="24" cy="24" r="18" />
+      <circle cx="24" cy="24" r="4" stroke={gold} />
+      <path d="M7 20c10-3 24-3 34 0M24 28v14" />
+    </>
+  ),
+  "mhe-vehicle-traffic-safety": (
+    <>
+      <path d="M5 34V22h8l3-12h12l4 24H5zM36 8v30h8" />
+      <circle cx="11" cy="37" r="4" stroke={gold} />
+      <circle cx="27" cy="37" r="4" stroke={gold} />
+    </>
+  ),
+  "work-at-height-training": (
+    <>
+      <path d="M16 5l3 23M32 5l-3 23M17 15h14M13 28h22v6H13z" />
+      <path d="M15 34c-4 4-3 9 3 9 4 0 6-4 6-9 0 5 2 9 6 9 6 0 7-5 3-9" />
+      <circle cx="24" cy="15" r="3.5" stroke={gold} />
+    </>
+  ),
+  "fire-safety-training": (
+    <>
+      <rect x="16" y="16" width="16" height="27" rx="6" />
+      <path d="M24 16V9M18 9h12M24 9c-9 0-13 5-13 14" />
+      <path d="M16 27h16" stroke={gold} />
+    </>
+  ),
+  "confined-space-entry-training": (
+    <>
+      <ellipse cx="24" cy="38" rx="17" ry="6" stroke={gold} />
+      <path d="M10 38L24 6l14 32M24 6v18" />
+      <circle cx="24" cy="28" r="4" />
+    </>
+  ),
+};
 
 function formatDate(dateStr) {
   const d = new Date(dateStr + "T00:00:00");
@@ -131,8 +170,15 @@ export default function ResourcesPage() {
               href={`/resources/${article.slug}`}
               className={styles.card}
             >
-              <span className={styles.category}>{article.category}</span>
-              <h2 className={styles.cardTitle}>{article.title}</h2>
+              <span className={styles.icon}>
+                <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  {icons[article.slug]}
+                </svg>
+              </span>
+              <h2 className={styles.cardTitle}>
+                {article.title}{" "}
+                <span className={styles.cardSubtitle}>{article.subtitle}</span>
+              </h2>
               <p className={styles.cardDesc}>{article.description}</p>
               <div className={styles.cardMeta}>
                 <span className={styles.date}>{formatDate(article.date)}</span>
