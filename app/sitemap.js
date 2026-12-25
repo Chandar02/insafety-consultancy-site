@@ -40,6 +40,10 @@ export default function sitemap() {
       lastModified: "2026-12-25",
     },
     {
+      url: `${baseUrl}/resources/heat-stress-at-work-india`,
+      lastModified: "2026-12-25",
+    },
+    {
       url: `${baseUrl}/resources/safety-risk-assessment`,
       lastModified: "2026-12-25",
     },

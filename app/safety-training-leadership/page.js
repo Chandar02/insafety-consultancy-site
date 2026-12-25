@@ -212,7 +212,8 @@ export default function SafetyTrainingLeadershipPage() {
           </p>
           <p>
             <strong>Health and handling:</strong> chemical handling, GHS and safety data sheets, manual handling and
-            ergonomics, PPE, heat stress and first aid awareness.
+            ergonomics, PPE, heat stress and first aid awareness. Read our guide to{" "}
+            <a href="/resources/heat-stress-at-work-india">heat stress at work in India</a>.
           </p>
           <p>
             <strong>Emergencies:</strong> emergency response, fire safety and dangerous goods awareness.

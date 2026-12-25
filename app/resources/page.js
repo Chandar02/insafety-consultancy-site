@@ -68,6 +68,16 @@ const articles = [
     readingTime: "10 min read",
   },
   {
+    topic: "Heat Stress",
+    slug: "heat-stress-at-work-india",
+    title: "Heat Stress at Work in India",
+    subtitle: "The Law, WBGT and What to Check",
+    description:
+      "Hot plants, contract and migrant workers, and a six-question site check.",
+    date: "2026-12-25",
+    readingTime: "6 min read",
+  },
+  {
     topic: "Defensive Driving",
     slug: "defensive-driving-training",
     title: "Defensive Driving Training for Industrial Fleets",
@@ -122,6 +132,13 @@ const articles = [
 /* Card icons: white line with a gold accent, on a navy tile. */
 const gold = "#ffc107";
 const icons = {
+  "heat-stress-at-work-india": (
+    <>
+      <path d="M18 29V10a6 6 0 0112 0v19a9 9 0 11-12 0z" />
+      <path d="M24 16v19" stroke={gold} />
+      <circle cx="24" cy="36" r="3" stroke={gold} />
+    </>
+  ),
   "hazop-lopa-sil": (
     <>
       <path d="M24 6l18 8-18 8-18-8z" />
