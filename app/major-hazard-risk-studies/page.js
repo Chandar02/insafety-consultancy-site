@@ -189,6 +189,9 @@ export default function MajorHazardRiskStudiesPage() {
             study.
           </p>
           <p>Deliverables are the worksheets, an action register and the report, followed by action closure follow-up.</p>
+          <p>
+            Read our guide on <a href="/resources/hazop-lopa-sil">what happens after a HAZOP report</a>.
+          </p>
           <h3>Industries covered</h3>
           <p>HAZOP experience spans integrated steel, inorganic chemicals, pharmaceutical APIs and cryogenic gases.</p>
         </section>

@@ -48,6 +48,16 @@ const articles = [
     readingTime: "5 min read",
   },
   {
+    topic: "HAZOP & LOPA",
+    slug: "hazop-lopa-sil",
+    title: "HAZOP, LOPA & SIL",
+    subtitle: "Why a Filed Report Isn't a Safer Plant",
+    description:
+      "What the law asks, how to spot a tick-and-flick study, and a six-point check.",
+    date: "2026-12-25",
+    readingTime: "7 min read",
+  },
+  {
     topic: "Permit & LOTO",
     slug: "permit-to-work-loto",
     title: "Permit to Work and LOTO",
@@ -112,6 +122,13 @@ const articles = [
 /* Card icons: white line with a gold accent, on a navy tile. */
 const gold = "#ffc107";
 const icons = {
+  "hazop-lopa-sil": (
+    <>
+      <path d="M24 6l18 8-18 8-18-8z" />
+      <path d="M6 24l18 8 18-8" stroke={gold} />
+      <path d="M6 34l18 8 18-8" />
+    </>
+  ),
   "permit-to-work-loto": (
     <>
       <rect x="10" y="21" width="28" height="21" rx="4" />

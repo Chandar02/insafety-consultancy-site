@@ -44,6 +44,10 @@ export default function sitemap() {
       lastModified: "2026-12-25",
     },
     {
+      url: `${baseUrl}/resources/hazop-lopa-sil`,
+      lastModified: "2026-12-25",
+    },
+    {
       url: `${baseUrl}/resources/permit-to-work-loto`,
       lastModified: "2026-12-25",
     },
