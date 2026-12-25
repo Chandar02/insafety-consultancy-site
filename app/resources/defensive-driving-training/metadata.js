@@ -2,14 +2,13 @@
 // Separated because page.js uses "use client" for the interactive scorecard.
 
 const pageUrl = "https://www.insafetyservices.com/resources/defensive-driving-training";
-const pageTitle =
-  "Defensive Driving Training for Industrial Fleets: Smith System, Indian Roads, Crash Reduction";
+const pageTitle = "Defensive Driving Training for Industrial Fleets in India";
 const pageDescription =
   "Defensive driving training for Indian industrial fleets. Smith System for HCV, LCV, car & two-wheeler, MoRTH 2025 fatality stats, evaluation scorecard.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
-  title: pageTitle,
+  title: { absolute: pageTitle },
   description: pageDescription,
   alternates: {
     canonical: pageUrl,
