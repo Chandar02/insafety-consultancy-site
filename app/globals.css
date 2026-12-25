@@ -203,7 +203,7 @@ html {
     line-height: 1.1;
     color: var(--accent-yellow);
     white-space: normal;
-    max-width: 130px;
+    max-width: 210px;
   }
 
   /* Hamburger button — always visible */

@@ -37,14 +37,14 @@
 .topics {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
+  gap: 0.5rem;
   margin-bottom: 1.25rem;
 }
 
 .topic {
   border: 1px solid var(--primary-blue);
   border-radius: 999px;
-  padding: 0.45rem 0.9rem;
+  padding: 0.45rem 0.75rem;
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--primary-blue);
@@ -175,6 +175,27 @@
 
   .cardTitle {
     font-size: 1.2rem;
+  }
+}
+
+/* Phones: topic buttons in one row that swipes sideways */
+@media (max-width: 640px) {
+  .topics {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    margin-right: -1rem;
+    padding-right: 1rem;
+  }
+
+  .topics::-webkit-scrollbar {
+    display: none;
+  }
+
+  .topic {
+    flex: 0 0 auto;
+    white-space: nowrap;
   }
 }
 
