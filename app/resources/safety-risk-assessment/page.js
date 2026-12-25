@@ -145,6 +145,11 @@ export default function RiskAssessmentArticle() {
 </ol>
 <p>A score can mislead. Nudge the likelihood down by one and a red box turns amber while nothing changes on site. If death is a credible outcome, send it for further study however rarely you think it&rsquo;ll happen.</p>
 <p>For the controls, remove the hazard first. Then substitute, engineer it out or isolate it. Procedures and PPE come last.</p>
+<div className={styles.download}>
+  <p><strong>Risk assessment template (Excel)</strong></p>
+  <p>HIRA register, JSA sheet and summary counts. It&rsquo;s our working format, not a statutory form.</p>
+  <p><a href="/downloads/insafety-risk-assessment-template.xlsx" download>Download the template</a> (best used on a laptop)</p>
+</div>
 <h2>Risk assessment: common questions</h2>
 {faqs.map((f) => (
   <div key={f.q}>
