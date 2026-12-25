@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/heat-stress-at-work-india";
 const pageTitle = "Heat Stress at Work in India: Law, WBGT and Site Checks";
-const pageDescription = "Heat stress law in India, WBGT, and the workers nobody is watching. Practical fixes for hot plants, and six questions to ask about your own site.";
+const pageDescription = "Heat stress law in India, WBGT, and the workers nobody is watching. Practical fixes for hot sites, and six questions to ask about your own.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
@@ -34,7 +34,7 @@ const jsonLd = {
     {
       "@type": "Article",
       "headline": "Heat Stress at Work in India: Law, WBGT and Site Checks",
-      "description": "Heat stress law in India, WBGT, and the workers nobody is watching. Practical fixes for hot plants, and six questions to ask about your own site.",
+      "description": "Heat stress law in India, WBGT, and the workers nobody is watching. Practical fixes for hot sites, and six questions to ask about your own.",
       "datePublished": "2026-12-25",
       "dateModified": "2026-12-25",
       "author": {
@@ -101,7 +101,8 @@ export default function HeatStressArticle() {
 <h1>Heat Stress at Work in India: The Law, WBGT and What to Check</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>An EOT crane operator sits above a ladle of molten steel. The heat rises to him, and he can&rsquo;t walk away with that load on the hook. If he blacks out, what happens to the ladle?</p>
-<p>Now think of the man checking a fault beside a red-hot slab, or strapping a hot coil while dispatch waits.</p>
+<p>A bar bender is tying rebar on an open deck at 2 pm in May. A cook stands between the range and the fryer with a weak exhaust. An electrician racks a breaker in an arc-flash suit inside a closed substation.</p>
+<p>No two of these sites look alike. The body has the same problem in all of them.</p>
 <h2>What does the law say about heat at work?</h2>
 <p>The <a href="https://labour.maharashtra.gov.in/sites/default/files/2026-04/the-occupational-safety-health-and-working-conditions-code-2020.pdf">OSH Code, 2020</a> gives you two duties to start from. Under section 6, the employer must keep the workplace free from hazards likely to cause injury or occupational disease. Under section 23, the employer is responsible for health and working conditions as prescribed by the Central Government, and ventilation, temperature and humidity are on that list.</p>
 <p>I haven&rsquo;t found a national WBGT limit. The Central OSH Rules, 2026 apply where the Centre is the appropriate government, and for most private factories that&rsquo;s the State. Under section 143(3), earlier rules continue where they don&rsquo;t conflict with the Code. So the answer depends on your State.</p>
@@ -130,20 +131,21 @@ export default function HeatStressArticle() {
 <p><strong>Migrant workers.</strong> Section 60 asks for suitable working conditions for an inter-State migrant worker, and for a death or serious bodily injury to be reported to both States and the next of kin. The Code&rsquo;s definition of serious bodily injury is about permanent loss or lasting harm. The definition of inter-State migrant worker also has a wage ceiling, eighteen thousand rupees a month unless a higher figure is notified.</p>
 <p>Separately, section 10 requires notice of an accident that keeps someone off work for 48 hours or more. Whether a heat collapse counts is something to settle with your adviser before summer, not after.</p>
 <p>Now the practical question. A worker collapses, goes to hospital, and a week later he&rsquo;s back in his village. Does anyone at your site know how he is?</p>
-<h2>Where the plant reading misses the person</h2>
+<h2>Where a single reading misses the person</h2>
 <p>One thermometer on a shop-floor column tells you about the column. Measure where the person works.</p>
 <div className={styles.tableWrap}>
 <table>
-<thead><tr><th>Task</th><th>What to check</th></tr></thead>
+<thead><tr><th>Kind of heat</th><th>Where you meet it</th><th>What to check</th></tr></thead>
 <tbody>
-<tr><td>EOT crane operator handling a ladle</td><td>Readings in the cab, not on the floor below. Is the cab cooling working? Who relieves him?</td></tr>
-<tr><td>Fault-finding near a red-hot slab or coil</td><td>How close, how long, and who&rsquo;s watching?</td></tr>
-<tr><td>Strapping hot coil under production pressure</td><td>Heat plus hard physical work. Does the rest break survive when dispatch is behind?</td></tr>
+<tr><td>Process</td><td>Furnaces, kilns, boilers, curing presses: metals, cement, glass, ceramics, chemicals, paper, tyres</td><td>How close, how long, and who relieves him?</td></tr>
+<tr><td>Outdoor</td><td>Construction, roads, quarries, ports and CFS yards</td><td>Is there shade near the work? Do the hours change in summer?</td></tr>
+<tr><td>Humid</td><td>Kitchens, laundries, dye houses, food processing, textile units</td><td>The air temperature can look fine. Can his sweat dry?</td></tr>
+<tr><td>Protective clothing</td><td>Chemical suits, welding leathers, arc-flash gear, fire kit</td><td>How long is he in it, and where does he cool down with it off?</td></tr>
 </tbody>
 </table>
 </div>
 <p>Look at radiation, convection and contact heat separately. A globe thermometer picks up radiant heat. It won&rsquo;t tell you what comes through boot soles, gloves or knees on a hot surface.</p>
-<p>An integrated automobile plant has smaller furnaces and a smaller scale, around paint ovens and the weld shop. The body has the same limits. The same goes for an unventilated metal-roof shed, an outdoor yard, or any job done in welding gear, a chemical suit or arc-flash clothing. The heat source and the workload decide the risk, not the industry label.</p>
+<p>An integrated automobile plant has smaller furnaces and a smaller scale, around paint ovens and the weld shop. The body has the same limits. Warehouses, packing lines and metal-roof sheds count too. The heat source and the workload decide the risk, not the industry label.</p>
 <h2>How should you measure heat stress?</h2>
 <p>Use WBGT, the wet-bulb globe temperature. It combines humidity, air temperature, air movement and radiant heat in one figure. The method is ISO 7243, adopted in India as IS 16559:2019, and uses a 150 mm black globe for radiant heat. A wall thermometer misses most of this.</p>
 <p>Read the figure against how hard the person is working and what they&rsquo;re wearing. The same reading can be tolerable for an inspector and dangerous for a man shovelling.</p>
@@ -151,7 +153,7 @@ export default function HeatStressArticle() {
 <h2>What should you fix first?</h2>
 <ol>
 <li><strong>The source.</strong> Insulate, shield or move the hot surface.</li>
-<li><strong>The air.</strong> Ventilation, local exhaust and spot cooling where people actually stand.</li>
+<li><strong>The air.</strong> Ventilation, local exhaust and spot cooling where people actually stand. Outdoors, put shade close to the work.</li>
 <li><strong>Time.</strong> Heavy work at cooler hours, rest in a cooler place, and relief that really turns up.</li>
 <li><strong>The new arrival.</strong> Build up exposure over several days.</li>
 <li><strong>Water and clothing.</strong> Cool water within reach, and protective clothing chosen with heat in mind.</li>

@@ -73,7 +73,7 @@ const articles = [
     title: "Heat Stress at Work in India",
     subtitle: "The Law, WBGT and What to Check",
     description:
-      "Hot plants, contract and migrant workers, and a six-question site check.",
+      "Hot sites, contract and migrant workers, and a six-question site check.",
     date: "2026-12-25",
     readingTime: "6 min read",
   },
