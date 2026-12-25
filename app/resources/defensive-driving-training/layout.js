@@ -11,7 +11,7 @@ const jsonLd = {
       headline:
         "Defensive Driving Training for Industrial Fleets: Smith System Principles, Indian Road Realities, and Measurable Crash Reduction",
       description:
-        "Defensive driving training for Indian industrial fleets. Smith System for HCV, LCV, car & two-wheeler, MoRTH 2025 fatality stats, evaluation scorecard.",
+        "Defensive driving training for Indian industrial fleets: Smith System for HCV, LCV, car and two-wheeler, MoRTH 2025 data and a scorecard.",
       url: "https://www.insafetyservices.com/resources/defensive-driving-training",
       datePublished: "2026-12-23",
       dateModified: "2026-12-24",

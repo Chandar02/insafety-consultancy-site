@@ -4,7 +4,7 @@
 const pageUrl = "https://www.insafetyservices.com/resources/defensive-driving-training";
 const pageTitle = "Defensive Driving Training for Industrial Fleets in India";
 const pageDescription =
-  "Defensive driving training for Indian industrial fleets. Smith System for HCV, LCV, car & two-wheeler, MoRTH 2025 fatality stats, evaluation scorecard.";
+  "Defensive driving training for Indian industrial fleets: Smith System for HCV, LCV, car and two-wheeler, MoRTH 2025 data and a scorecard.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {

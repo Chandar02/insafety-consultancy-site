@@ -4,7 +4,7 @@ export const dynamic = "force-static";
 const pageUrl = "https://www.insafetyservices.com/major-hazard-risk-studies";
 const pageTitle = "HAZOP, LOPA, SIL & QRA Studies in India";
 const pageDescription =
-  "HAZOP, LOPA, SIL, QRA, hazardous area classification, dust hazard and safety report studies for Indian process industries. InSafety Services, Thane.";
+  "HAZOP, LOPA, SIL, QRA, hazardous area classification, dust hazard and safety report studies for Indian process industries. InSafety Services.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 /* ============================
