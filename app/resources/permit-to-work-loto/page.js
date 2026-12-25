@@ -152,6 +152,18 @@ export default function PermitLotoArticle() {
 <h3>Declaration for those signing the checks</h3>
 <blockquote><p>&ldquo;I have personally carried out the checks against my name. I will stop the job if conditions change.&rdquo;</p></blockquote>
 <p>Use this in place of an indemnity clause. A permit can&rsquo;t sign away a statutory duty or criminal liability. Put money risk between you and a contractor in the contract&rsquo;s indemnity and insurance clauses.</p>
+<h2>How long is a work permit valid?</h2>
+<p>Issue it for one shift. If the job carries over, the incoming issuer and executor check the site and revalidate it before work restarts. Raise a new permit if the job, location or hazards change.</p>
+<p>My rule is that a permit never runs beyond 24 hours. That&rsquo;s good practice, not law. OISD-STD-105 allows longer validity for some oil and gas work, such as plant turnarounds, but I wouldn&rsquo;t let that replace a fresh look at the job.</p>
+<h2>Emergency while the permit is live</h2>
+<ol>
+<li>Stop work. Shut off gas cylinders and ignition sources only if it&rsquo;s safe and takes seconds.</li>
+<li>Go to the assembly point. Count heads against the signed crew list.</li>
+<li>The permit is suspended. Locks and isolations stay on.</li>
+<li>Only the trained rescue team goes in. Nobody follows a fallen workmate into a confined space.</li>
+<li>After the all clear, inspect the job, repeat gas tests, verify isolation and brief the crew again.</li>
+<li>Revalidate, or raise a new permit if anything has changed. If someone was hurt, preserve the scene and the permit, and don&rsquo;t restart until cleared.</li>
+</ol>
 <h2>If something goes wrong</h2>
 <p>In my experience, after a lost time injury or a death, DISH and the police ask for the permit. Treat it as evidence. Never backdate it, fill gaps later or sign for a check you didn&rsquo;t make. Keep it with the isolation list and briefing sheet.</p>
 <p>A breach of a safety duty under the OSH Code that causes death can bring the employer up to two years in prison, a fine of at least &#8377;5 lakh, or both (section 103).</p>
