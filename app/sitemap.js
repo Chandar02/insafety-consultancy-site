@@ -37,7 +37,11 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-25",
+    },
+    {
+      url: `${baseUrl}/resources/mhe-vehicle-traffic-safety`,
+      lastModified: "2026-12-25",
     },
     {
       url: `${baseUrl}/resources/fire-safety-training`,

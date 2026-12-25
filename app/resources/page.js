@@ -49,6 +49,16 @@ const articles = [
     readingTime: "12 min read",
   },
   {
+    topic: "Site Traffic",
+    slug: "mhe-vehicle-traffic-safety",
+    title: "MHE and Vehicle Traffic Safety in Plants and Warehouses: Legal Requirements, Diagnosis and Layout Fixes",
+    description:
+      "National law with a Maharashtra worked example, ports and yards, route diagnosis, layout fixes and a 6-point site checklist.",
+    category: "Transport Safety",
+    date: "2026-12-25",
+    readingTime: "6 min read",
+  },
+  {
     topic: "Work at Height",
     slug: "work-at-height-training",
     title: "Work at Height Training in India: Legal Requirements, Diagnosis and Fall Protection",
