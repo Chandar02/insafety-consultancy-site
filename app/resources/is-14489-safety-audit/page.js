@@ -136,7 +136,7 @@ export default function SafetyAuditArticle() {
 </div>
 <h2>What I need from you</h2>
 <p>Your licences, earlier audit reports, process and storage details, access to all areas and shifts, and people who&rsquo;ll talk freely.</p>
-<h2>Safety audits: common questions</h2>
+<h2>Questions buyers ask</h2>
 {faqs.map(([q, a]) => (
   <div key={q}>
     <h3>{q}</h3>
