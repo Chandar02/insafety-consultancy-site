@@ -53,9 +53,9 @@ const articles = [
     title: "IS 14489 Safety Audit",
     subtitle: "What a Useful Report Contains",
     description:
-      "Where audit law stands, what the report needs and six questions before you book.",
+      "Who needs one in Maharashtra, a weak finding beside a useful one, and a free action tracker.",
     date: "2026-12-26",
-    readingTime: "4 min read",
+    readingTime: "5 min read",
   },
   {
     topic: "HAZOP & LOPA",

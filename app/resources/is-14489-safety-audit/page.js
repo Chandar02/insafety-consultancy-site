@@ -4,7 +4,7 @@ import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/is-14489-safety-audit";
 const pageTitle = "IS 14489 Safety Audit: What a Useful Report Contains";
-const pageDescription = "What an IS 14489:2018 safety audit report should contain, how Indian audit law fits in, and six questions to settle before you book your auditor.";
+const pageDescription = "Who needs a safety audit in Maharashtra, what a useful IS 14489 report contains, six checks for your last report and a free Excel action tracker.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
@@ -30,9 +30,9 @@ export const metadata = {
 
 // One list feeds both the visible FAQs and the FAQ schema, so they can't drift.
 const faqs = [
-  ["Is a safety audit mandatory in India?", "It depends on your State and your hazards. Rule 10 of the major accident rules requires one above set threshold quantities. Check your State’s audit rules too."],
-  ["Is your audit a statutory audit?", "No. I’m not a recognised auditor. Where the law needs one, use one. My audit shows where you stand before or between those."],
-  ["How often should a safety audit be done?", "The law comes first. Where rule 10 applies, it’s every year. IS 14489 clause 5.1.2 mentions an annual internal audit and, typically, an external one every two years."],
+  ["Is a safety audit mandatory in Maharashtra?", "For a factory, yes, if it handles hazardous chemicals, runs a listed hazardous process or employs more than 50 workers. That’s rule 1(2) of the Maharashtra Factories (Safety Audit) Rules, 2014, as amended."],
+  ["How often must a Maharashtra factory be audited?", "Under rule 3 of the Maharashtra Factories (Safety Audit) Rules, 2014, internally every year and externally every two years. No internal audit is needed in an external audit year."],
+  ["Is your audit a statutory audit?", "No. I’m not a recognised auditor. Where the law needs one, use one. My audit helps you prepare for it, or test what the last one missed."],
   ["Which version of IS 14489 should we use?", "IS 14489:2018, the first revision. It replaced the 1998 text."],
 ];
 
@@ -70,39 +70,94 @@ export default function SafetyAuditArticle() {
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 26 December 2026.</em></p>
 <p>A reactor running an exothermic reaction has no pressure gauge. The audit says fit one. Six months later there&rsquo;s still no gauge, because the plant has been safe for decades.</p>
 <p>But decades without an accident only shows it hasn&rsquo;t gone wrong yet. It doesn&rsquo;t show the operator would see it coming. A useful report makes that answer hard to give.</p>
-<h2>Which law applies to your safety audit?</h2>
-<p>It depends on your State and on what you make or store. The OSH Code, 2020 has applied since 21 November 2025. Under section 143(3), earlier rules continue where they don&rsquo;t conflict with it.</p>
-<p>The major accident rules apply across India above set threshold quantities. Rule 10 of the Manufacture, Storage and Import of Hazardous Chemical Rules, 1989 asks for an independent safety audit by an outside expert, updated every year. The report goes to the concerned authority, with your comments, within 30 days.</p>
-<h3>Worked example: Gujarat</h3>
-<p>Gujarat notified safety audit rules on 1 March 2025 as an amendment to its 1963 Factories Rules. Its OSH Rules later superseded the 1963 Rules. Before you book, confirm with DISH which audit duty applies to your factory, and whether your auditor needs recognition.</p>
+<h2>Does the law require this audit from you?</h2>
+<h3>Worked example: Maharashtra</h3>
+<p>The <a href="https://mahadish.in/media/post_image/The%20Maharashtra%20Factories%20(Safety%20Audit%20Rules)%202014%20(Consolidated).pdf">Maharashtra Factories (Safety Audit) Rules, 2014</a>, as amended, cover your factory if any one of these is true:</p>
+<ul>
+<li>It uses, stores, handles or processes toxic, highly inflammable, explosive or hazardous chemicals, or can generate them</li>
+<li>It runs a hazardous process listed in the First Schedule to the Factories Act, 1948</li>
+<li>It employs more than 50 workers</li>
+</ul>
+<p>Other States have their own rules. Gujarat notified audit rules on 1 March 2025, then replaced its parent Factories Rules with its OSH Rules, 2025, so confirm the position with DISH.</p>
 <div className={styles.tableWrap}>
 <table>
-<thead><tr><th>Instrument</th><th>Where it stands</th></tr></thead>
+<thead><tr><th>What you must do</th><th>Maharashtra Safety Audit Rules, 2014</th></tr></thead>
 <tbody>
-<tr><td><a href="https://dish.gujarat.gov.in/Portal/Document/2_2169_1_The_Gujarat_Factories__Occupational_Health_and_Safety_Audit_Rule___2025.pdf">Gujarat Factories (Occupational Health and Safety Audit) Rules, 2025</a></td><td>Provides for internal audits by factory staff and external audits by recognised auditors. Confirm it still applies</td></tr>
-<tr><td>Gujarat OSH Rules, 2025</td><td>Safety committee discusses audit reports (rule 18(4)(e))</td></tr>
-<tr><td>Draft amendment, 13 December 2025</td><td>Proposes an audit by an accredited agency. A draft, not law</td></tr>
+<tr><td>Internal audit once a year by your plant team. Not needed in an external audit year</td><td>Rule 3(1)</td></tr>
+<tr><td>Send the internal audit&rsquo;s executive summary and action taken report to the Directorate within 30 days</td><td>Rule 3(2)</td></tr>
+<tr><td>External audit once in two years</td><td>Rule 3(1)</td></tr>
+<tr><td>External audit within one month before you change the manufacturing process, wholly or partly</td><td>Rule 3(1)</td></tr>
+<tr><td>Tell the Directorate seven days before an audit starts</td><td>Rule 7</td></tr>
+<tr><td>Auditor gives you the report within one month, and tells you and the inspector at once, in writing, of a hazard likely to cause an accident</td><td>Rule 8</td></tr>
+<tr><td>Send the report and your action taken report to the Directorate within 30 days of getting it</td><td>Rule 9(1)</td></tr>
+<tr><td>Auditor returns to verify your action, within one month after three months are over</td><td>Rule 9(2)</td></tr>
+<tr><td>Audit again after a major accident, within 30 days of it or of restart, whichever is earlier</td><td>Rule 10-A</td></tr>
 </tbody>
 </table>
 </div>
-<p>In Maharashtra, check the Maharashtra Factories (Safety Audit) Rules, 2014, which have their own recognition requirement.</p>
-<h2>What to check in your State</h2>
+<p>Maharashtra&rsquo;s new OSH rules were still drafts when I checked. Under section 143(3) of the OSH Code, 2020, earlier rules continue where they don&rsquo;t conflict with the Code.</p>
+<p>Above set quantities of hazardous chemicals there&rsquo;s a second duty. Rule 10 of the Manufacture, Storage and Import of Hazardous Chemical (MSIHC) Rules, 1989 asks for an independent safety audit by an outside expert, updated every year.</p>
+<h2>Check the quote before you sign</h2>
+<p>Rule 7-B of the Maharashtra Factories (Safety Audit) Rules, 2014 lets only a recognised institution audit these:</p>
 <ul>
-<li>Which audit rule is in force, and which factories it covers</li>
-<li>Who may audit, and whether they need recognition</li>
-<li>How often, and after which changes</li>
-<li>The report format, who files it and by when</li>
+<li>Major accident hazard factories</li>
+<li>Hazardous process factories with more than 250 workers</li>
+<li>Any other factory with more than 1,000 workers</li>
 </ul>
-<h2>Six questions before you book</h2>
+<p>Rule 7-A of the same Rules sets minimum man-days. If a quote shows fewer, ask why.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Factory and workers</th><th>Minimum man-days</th></tr></thead>
+<tbody>
+<tr><td>Major accident hazard or hazardous process: up to 50</td><td>1</td></tr>
+<tr><td>Major accident hazard or hazardous process: 51 to 150</td><td>2</td></tr>
+<tr><td>Major accident hazard or hazardous process: 151 to 500</td><td>3</td></tr>
+<tr><td>Major accident hazard or hazardous process: above 500</td><td>4</td></tr>
+<tr><td>Other factory: 51 to 250</td><td>2</td></tr>
+<tr><td>Other factory: 251 to 1,000</td><td>3</td></tr>
+<tr><td>Other factory: above 1,000</td><td>4</td></tr>
+</tbody>
+</table>
+</div>
+<h2>A weak finding and a useful one</h2>
+<p>Take that reactor.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>In the report</th><th>Weak</th><th>Useful</th></tr></thead>
+<tbody>
+<tr><td>Finding</td><td>Pressure gauge not provided</td><td>Reactor running an exothermic reaction has no pressure indication, so the operator can&rsquo;t see pressure rising</td></tr>
+<tr><td>Basis</td><td>As per standard</td><td>The exact rule or clause. In Maharashtra, also check the HAZOP of the reaction system under rule 73-ZC of the Maharashtra Factories Rules, 1963</td></tr>
+<tr><td>Action</td><td>Provide gauge</td><td>Fit pressure indication suited to the process, set the safe limit and write what the operator does when it&rsquo;s crossed</td></tr>
+<tr><td>Until then</td><td>Blank</td><td>The interim control agreed that day, or stop the batch</td></tr>
+<tr><td>Owner and date</td><td>Maintenance, ASAP</td><td>A named person and a date</td></tr>
+<tr><td>Cost</td><td>Blank</td><td>An approximate figure in &#8377;</td></tr>
+</tbody>
+</table>
+</div>
+<p><em>This is an illustration, not a design. Your process safety review decides the instruments and pressure relief.</em></p>
+<h2>Test your last report</h2>
 <ol>
-<li>Do you need this audit for a legal duty, or to find out where you stand?</li>
-<li>What hazardous chemicals do you store, and how much of each?</li>
-<li>Do you cross the threshold quantities for rule 10?</li>
-<li>What happened to the last report&rsquo;s findings?</li>
-<li>Who can approve money or a shutdown to close a finding?</li>
-<li>Which shifts and contractors will the auditor see?</li>
+<li>Could someone who wasn&rsquo;t there find the exact equipment from each finding?</li>
+<li>Does each finding name its rule or clause?</li>
+<li>Are the serious hazards separated from the housekeeping?</li>
+<li>Does each serious finding say what to do today?</li>
+<li>Does each one have a named owner, a date and a rough cost?</li>
+<li>Has anyone gone back to the floor to check what was marked closed?</li>
 </ol>
-<p>If question 4 has no answer, start there. A second report on top of an unread one won&rsquo;t help.</p>
+<p>Each &ldquo;no&rdquo; is something to put right before the next audit.</p>
+<h2>What the report should contain</h2>
+<p>Clause 5.4.2 of IS 14489:2018 asks for a report dated and signed by the lead auditor, covering an executive summary, scope, team, dates and method, reference documents, non-conformities and good practices, the extent of compliance, whether your system can meet its objectives, and recommendations.</p>
+<p>A Maharashtra report also follows Schedule II of the Safety Audit Rules, 2014. Check that yours shows:</p>
+<ul>
+<li>Opening and closing meeting dates, and total man-days</li>
+<li>Raw materials and finished products, with maximum storage</li>
+<li>The process flow chart</li>
+<li>Dangerous operations under rule 114 of the Maharashtra Factories Rules, 1963</li>
+<li>The auditor&rsquo;s certificate number and validity</li>
+</ul>
+<h2>Free audit action tracker (Excel)</h2>
+<p>One line per finding, with owner, date, cost and a floor check before it closes. A summary sheet counts what&rsquo;s open and overdue. It&rsquo;s our working format, not a statutory form.</p>
+<p><a href="/downloads/insafety-audit-action-tracker.xlsx" download>Download the action tracker</a> (best used on a laptop).</p>
 <h2>How I audit</h2>
 <p>I do the audit myself.</p>
 <ol>
@@ -111,29 +166,7 @@ export default function SafetyAuditArticle() {
 <li><strong>Closing meeting.</strong> You hear my recommendations and their approximate costs.</li>
 <li><strong>Follow-up.</strong> If you want it.</li>
 </ol>
-<p>I audit against IS 14489:2018, the Indian code of practice. It prefers a team of two or more auditors (clause 4.3.1.1), and I&rsquo;m one person, so I don&rsquo;t claim full conformity.</p>
-<h2>What the report should contain</h2>
-<p>Clause 5.4.2 of IS 14489:2018 asks for a report dated and signed by the lead auditor, with:</p>
-<ul>
-<li>an executive summary, the scope and the method</li>
-<li>audit dates, the team and your representatives</li>
-<li>the reference documents</li>
-<li>non-conformities and good practices</li>
-<li>the extent of compliance, and whether your system can meet its objectives</li>
-<li>recommendations</li>
-</ul>
-<p>I add photos and approximate costs. That&rsquo;s my practice, not a clause.</p>
-<p>Then it&rsquo;s your turn. Clause 7 puts the action plan on the organisation audited, including a written reason for any recommendation you don&rsquo;t act on. So write &ldquo;safe for decades&rdquo; down, with a name against it. See who&rsquo;s willing to sign.</p>
-<h2>Law, good practice and open points</h2>
-<div className={styles.tableWrap}>
-<table>
-<thead><tr><th>Required</th><th>What I recommend</th><th>Confirm with DISH or factory inspectorate</th></tr></thead>
-<tbody>
-<tr><td>Rule 10 audit where major accident thresholds are crossed</td><td>An owner and a date for every finding</td><td>Whether Gujarat&rsquo;s 2025 Audit Rules still apply after the OSH Rules</td></tr>
-<tr><td>Any audit your State&rsquo;s rules in force require</td><td>Serious hazards raised the same day, in writing</td><td>Whether the December 2025 draft amendment has been notified</td></tr>
-</tbody>
-</table>
-</div>
+<p>I audit against IS 14489:2018, the Indian code of practice, and add photos and approximate costs. I&rsquo;m not a recognised auditor, so my report doesn&rsquo;t count as your external audit under the Maharashtra rules.</p>
 <h2>What I need from you</h2>
 <p>Your licences, earlier audit reports, process and storage details, access to all areas and shifts, and people who&rsquo;ll talk freely.</p>
 <h2>Questions buyers ask</h2>
@@ -146,7 +179,7 @@ export default function SafetyAuditArticle() {
 <h2>Talk to me before you book</h2>
 <p>Tell me your State, what you make or store, and what happened to your last report. <a href="#contact">Get in touch</a>.</p>
 <p>See our <a href="/safety-audits-management-systems#safety-audit">safety audit service</a>, the guide to <a href="/resources/safety-risk-assessment">safety risk assessment</a> and <a href="/electrical-safety-audit">electrical safety audits</a>.</p>
-<p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text before you act.</em></p>
+<p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site before you act.</em></p>
       </article>
 
       <div id="contact" className={styles.contactAnchor}>
