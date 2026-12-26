@@ -182,7 +182,7 @@ export default function PermitLotoArticle() {
 </div>
 <h2>What does the law ask across India?</h2>
 <p>Under the OSH Code, 2020, every employer it covers must keep the workplace free of hazards likely to cause injury or occupational disease, and provide a safe working environment so far as reasonably practicable (section 6(1)(a) and (d)). This includes warehouses it covers. Section 6(2)(a) adds safe plant and systems of work, particularly for factories, mines, docks, construction and plantations.</p>
-<p>For electrical work, the <a href="https://cea.nic.in/wp-content/uploads/page/2025/09/Central_Electricity_Authority_Measures_relating_to_Safety_and_Electric_Supply_Regulations_2023.pdf">CEA Safety and Electric Supply Regulations, 2023</a> apply to supply and use. Regulation 21(3) and Schedule I require designated people, a permit to work, and the line or apparatus isolated from all sources of energy, de-energised and earthed.</p>
+<p>For electrical work, the <a href="https://www.dgms.gov.in/writereaddata/UploadFile/CentralElectricity2023.pdf">CEA Safety and Electric Supply Regulations, 2023</a> apply to supply and use. Regulation 21(3) and Schedule I require designated people, a permit to work, and the line or apparatus isolated from all sources of energy, de-energised and earthed.</p>
 <p>Oil and gas sites also work to OISD-STD-105, Work Permit System (August 2023). Elsewhere it&rsquo;s a good benchmark, not a law.</p>
 <p>Section 143(3) of the Code keeps rules made under the old Factories Act in force where they don&rsquo;t contradict it. That matters for the next section.</p>
 <h2>Worked example: Maharashtra</h2>

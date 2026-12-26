@@ -71,7 +71,7 @@ export default function ElectricalAuditArticle() {
 <p>The label on the main LT panel says 4.8 cal/cm&sup2;, dated 2019. The transformer upstream has since been replaced with a bigger one. A technician is about to rack a breaker in 8 cal/cm&sup2; PPE. Is that enough? Nobody can say, and nobody can find the study.</p>
 <p><em>This is an illustration.</em> A bigger transformer doesn&rsquo;t always mean more arc energy, because it also depends on how fast the protection trips. That&rsquo;s why someone has to calculate it again.</p>
 <h2>What does the law ask?</h2>
-<p>The main text is the <a href="https://cea.nic.in/wp-content/uploads/page/2025/09/Central_Electricity_Authority_Measures_relating_to_Safety_and_Electric_Supply_Regulations_2023.pdf">CEA (Measures relating to Safety and Electric Supply) Regulations, 2023</a>.</p>
+<p>The main text is the <a href="https://www.dgms.gov.in/writereaddata/UploadFile/CentralElectricity2023.pdf">CEA (Measures relating to Safety and Electric Supply) Regulations, 2023</a>.</p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>What you must do</th><th>Regulation</th></tr></thead>
