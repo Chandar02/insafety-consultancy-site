@@ -219,7 +219,7 @@ export default function DefensiveDrivingArticle() {
         </p>
         <p>
           The analogy is medical. A good doctor spends 80% of the consultation diagnosing. The
-          prescription takes 20% of the time but delivers 100% of the impact, because it&rsquo;s
+          prescription takes 20% of the time and works because it&rsquo;s
           aimed at what&rsquo;s actually wrong. Generic defensive driving training is the equivalent
           of prescribing paracetamol for every patient who walks in.
         </p>
@@ -544,6 +544,7 @@ export default function DefensiveDrivingArticle() {
             <li>Smith System Driver Improvement Institute, The Smith5Keys&reg;</li>
           </ul>
         </div>
+        <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
       </article>
 
       <div id="contact" className={styles.contactAnchor}>

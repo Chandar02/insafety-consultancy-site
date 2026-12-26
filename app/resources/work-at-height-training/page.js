@@ -241,6 +241,7 @@ export default function WorkAtHeightArticle() {
 <h2>Want your height work looked at?</h2>
 <p>Start with your own roofs, racks and scaffolds. At InSafety Services we diagnose the site first, then build the training around what we find.</p>
 <p>Have a look at our <a href="/safety-training-leadership">safety training programmes</a> and <a href="/safety-audits-management-systems">safety audits</a>, or <a href="#contact">ask for a site review</a>.</p>
+<p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
       </article>
 
       <div id="contact" className={styles.contactAnchor}>
