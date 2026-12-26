@@ -193,8 +193,8 @@ export default function SafetyAuditsManagementSystemsPage() {
             ISO 45001 and the laws that apply to you.
           </p>
           <p>
-            Every finding goes into a register with a RAG rating, an owner and a closure date, and we track it until
-            it&apos;s closed. If you run several sites, we audit them to the same criteria so the results compare.
+            Every finding goes into a register with a RAG rating, an owner and a closure date. We follow up on
+            closure if you want us to. If you run several sites, we audit them to the same criteria so the results compare.
           </p>
         </section>
 
