@@ -241,6 +241,10 @@ export default function ElectricalSafetyAuditPage() {
             The study needs an accurate single line diagram and equipment data. If your drawings are out of date, we say
             so first, because the study is only as good as the drawing.
           </p>
+          <p>
+            Before you book, read <Link href="/resources/electrical-safety-audit-arc-flash">what to ask for in an audit
+            and arc flash study</Link>.
+          </p>
         </section>
 
         <section className="esa-block" id="work-control">
