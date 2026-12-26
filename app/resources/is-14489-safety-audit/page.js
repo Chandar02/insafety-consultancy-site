@@ -83,14 +83,14 @@ export default function SafetyAuditArticle() {
 <table>
 <thead><tr><th>What you must do</th><th>Maharashtra Safety Audit Rules, 2014</th></tr></thead>
 <tbody>
-<tr><td>Internal audit once a year by your plant team. Not needed in an external audit year</td><td>Rule 3(1)</td></tr>
-<tr><td>Send the internal audit&rsquo;s executive summary and action taken report to the Directorate within 30 days</td><td>Rule 3(2)</td></tr>
+<tr><td>Internal audit once a year by a plant team drawn from different departments, following IS 14489. Not needed in an external audit year</td><td>Rules 3(1) and 4</td></tr>
+<tr><td>Send the internal audit&rsquo;s executive summary and action taken report to the Directorate within 30 days of completing the audit</td><td>Rule 3(2)</td></tr>
 <tr><td>External audit once in two years</td><td>Rule 3(1)</td></tr>
 <tr><td>External audit within one month before you change the manufacturing process, wholly or partly</td><td>Rule 3(1)</td></tr>
-<tr><td>Tell the Directorate seven days before an audit starts</td><td>Rule 7</td></tr>
-<tr><td>Auditor gives you the report within one month, and tells you and the inspector at once, in writing, of a hazard likely to cause an accident</td><td>Rule 8</td></tr>
+<tr><td>Tell the Directorate electronically, seven days before an audit starts</td><td>Rule 7</td></tr>
+<tr><td>Auditor gives you the report within one month, and tells you and the inspector at once, in writing, of a hazard likely to cause an accident. You then act immediately</td><td>Rule 8</td></tr>
 <tr><td>Send the report and your action taken report to the Directorate within 30 days of getting it</td><td>Rule 9(1)</td></tr>
-<tr><td>Auditor returns to verify your action, within one month after three months are over</td><td>Rule 9(2)</td></tr>
+<tr><td>After an external audit, the auditor visits to verify your action, between three and four months after giving you the report</td><td>Rule 9(2)</td></tr>
 <tr><td>Audit again after a major accident, within 30 days of it or of restart, whichever is earlier</td><td>Rule 10-A</td></tr>
 </tbody>
 </table>
@@ -102,7 +102,7 @@ export default function SafetyAuditArticle() {
 <ul>
 <li>Major accident hazard factories</li>
 <li>Hazardous process factories with more than 250 workers</li>
-<li>Any other factory with more than 1,000 workers</li>
+<li>Factories with more than 1,000 workers that have no hazardous chemicals or hazardous process</li>
 </ul>
 <p>Rule 7-A of the same Rules sets minimum man-days. If a quote shows fewer, ask why.</p>
 <div className={styles.tableWrap}>
@@ -119,6 +119,14 @@ export default function SafetyAuditArticle() {
 </tbody>
 </table>
 </div>
+<p>Rule 7-A gives no figure for other factories with 50 or fewer workers.</p>
+<p>Form C of the Maharashtra Factories (Safety Audit) Rules, 2014 also sets conditions on a recognised auditor. Ask before you appoint:</p>
+<ul>
+<li>Have you audited this factory in the last three years?</li>
+<li>Do you supply us any equipment, material or service towards Factories Act compliance?</li>
+<li>Will the recognised auditor, or the institution&rsquo;s authorised person, be on site in person?</li>
+</ul>
+<p>A &ldquo;yes&rdquo; to either of the first two, or a &ldquo;no&rdquo; to the third, rules them out.</p>
 <h2>A weak finding and a useful one</h2>
 <p>Take that reactor.</p>
 <div className={styles.tableWrap}>
@@ -135,6 +143,7 @@ export default function SafetyAuditArticle() {
 </table>
 </div>
 <p><em>This is an illustration, not a design. Your process safety review decides the instruments and pressure relief.</em></p>
+<p>Clause 5.3.6 of IS 14489:2018 says each non-conformity should be identified against the specific requirement of the statute or standard. &ldquo;As per standard&rdquo; doesn&rsquo;t do that.</p>
 <h2>Test your last report</h2>
 <ol>
 <li>Could someone who wasn&rsquo;t there find the exact equipment from each finding?</li>
@@ -155,6 +164,9 @@ export default function SafetyAuditArticle() {
 <li>Dangerous operations under rule 114 of the Maharashtra Factories Rules, 1963</li>
 <li>The auditor&rsquo;s certificate number and validity</li>
 </ul>
+<h2>After the report: your action plan</h2>
+<p>Clause 7 of IS 14489:2018 says the audited organisation should prepare an action plan, with the departments responsible and time limits. Where you won&rsquo;t act on a recommendation, document why.</p>
+<p>That isn&rsquo;t a way out of the law. The note to clause 5.3.7 says recommendations on statutory and legal compliance are to be fully implemented.</p>
 <h2>Free audit action tracker (Excel)</h2>
 <p>One line per finding, with owner, date, cost and a floor check before it closes. A summary sheet counts what&rsquo;s open and overdue. It&rsquo;s our working format, not a statutory form.</p>
 <p><a href="/downloads/insafety-audit-action-tracker.xlsx" download>Download the action tracker</a> (best used on a laptop).</p>

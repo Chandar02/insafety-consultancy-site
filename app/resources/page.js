@@ -55,7 +55,7 @@ const articles = [
     description:
       "Who needs one in Maharashtra, a weak finding beside a useful one, and a free action tracker.",
     date: "2026-12-26",
-    readingTime: "5 min read",
+    readingTime: "6 min read",
   },
   {
     topic: "HAZOP & LOPA",
