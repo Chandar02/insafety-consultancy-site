@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/electrical-safety-audit/page.js
 export const dynamic = "force-static";
 
@@ -119,9 +120,9 @@ const css = `
 function CallToAction() {
   return (
     <>
-      <a href="/#contact-form-anchor" className="cta-btn">
+      <Link href="/#contact-form-anchor" className="cta-btn">
         Discuss your installation
-      </a>
+      </Link>
       <p className="esa-note">
         Send a short note on the type of site, the supply voltage, and what you want checked.
       </p>

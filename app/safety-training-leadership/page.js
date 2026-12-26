@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/safety-training-leadership/page.js
 export const dynamic = "force-static";
 
@@ -121,9 +122,9 @@ const css = `
 function CallToAction() {
   return (
     <>
-      <a href="/#contact-form-anchor" className="cta-btn">
+      <Link href="/#contact-form-anchor" className="cta-btn">
         Discuss your training
-      </a>
+      </Link>
       <p className="stl-note">
         Send a short note on who needs training, how many, where, and in which language.
       </p>

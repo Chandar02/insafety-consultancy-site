@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/major-hazard-risk-studies/page.js
 export const dynamic = "force-static";
 
@@ -120,9 +121,9 @@ const css = `
 function CallToAction() {
   return (
     <>
-      <a href="/#contact-form-anchor" className="cta-btn">
+      <Link href="/#contact-form-anchor" className="cta-btn">
         Discuss your study
-      </a>
+      </Link>
       <p className="mhs-note">
         Share your P&amp;ID count, process overview or regulatory requirement for a scope and fee estimate.
       </p>

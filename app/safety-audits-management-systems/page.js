@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/safety-audits-management-systems/page.js
 export const dynamic = "force-static";
 
@@ -122,9 +123,9 @@ const css = `
 function CallToAction() {
   return (
     <>
-      <a href="/#contact-form-anchor" className="cta-btn">
+      <Link href="/#contact-form-anchor" className="cta-btn">
         Discuss your audit
-      </a>
+      </Link>
       <p className="sam-note">
         Send a short note on the type of site, the State, how many sites, and what you want audited.
       </p>

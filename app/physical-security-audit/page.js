@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/physical-security-audit/page.js
 export const dynamic = "force-static";
 
@@ -119,9 +120,9 @@ const css = `
 function CallToAction() {
   return (
     <>
-      <a href="/#contact-form-anchor" className="cta-btn">
+      <Link href="/#contact-form-anchor" className="cta-btn">
         Discuss your site security
-      </a>
+      </Link>
       <p className="pse-note">Send a short note on the site and what worries you.</p>
     </>
   );
