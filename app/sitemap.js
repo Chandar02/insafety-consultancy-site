@@ -21,7 +21,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/safety-audits-management-systems`,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-26",
     },
     {
       url: `${baseUrl}/workplace-transport-fleet-safety`,
@@ -37,7 +37,11 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources`,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-26",
+    },
+    {
+      url: `${baseUrl}/resources/is-14489-safety-audit`,
+      lastModified: "2026-12-26",
     },
     {
       url: `${baseUrl}/resources/heat-stress-at-work-india`,

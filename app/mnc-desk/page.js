@@ -1,3 +1,4 @@
+import Link from "next/link";
 //app/mnc-desk/page.js
 // app/mnc-desk/page.js
 export const dynamic = "force-static";
@@ -695,13 +696,13 @@ export default function MNCDeskPage() {
             what you&apos;re planning in India, and we&apos;ll tell you honestly where
             the safety and compliance gaps are likely to be.
           </p>
-          <a
+          <Link
             href="/#contact-form-anchor"
             className="cta-btn"
             style={{ display: "inline-block", fontSize: "1.05rem" }}
           >
             Consult the Global Desk
-          </a>
+          </Link>
           <p
             style={{
               marginTop: "20px",

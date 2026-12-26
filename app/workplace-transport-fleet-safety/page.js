@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/workplace-transport-fleet-safety/page.js
 export const dynamic = "force-static";
 
@@ -122,9 +123,9 @@ const css = `
 function CallToAction() {
   return (
     <>
-      <a href="/#contact-form-anchor" className="cta-btn">
+      <Link href="/#contact-form-anchor" className="cta-btn">
         Discuss your site
-      </a>
+      </Link>
       <p className="wtf-note">
         Send a short note on the type of site, the vehicles and equipment involved, and what you want reviewed.
       </p>

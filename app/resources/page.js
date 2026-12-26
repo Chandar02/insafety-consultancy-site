@@ -48,6 +48,16 @@ const articles = [
     readingTime: "5 min read",
   },
   {
+    topic: "Safety Audit",
+    slug: "is-14489-safety-audit",
+    title: "IS 14489 Safety Audit",
+    subtitle: "What a Useful Report Contains",
+    description:
+      "Who needs one in Maharashtra, a weak finding beside a useful one, and a free action tracker.",
+    date: "2026-12-26",
+    readingTime: "6 min read",
+  },
+  {
     topic: "HAZOP & LOPA",
     slug: "hazop-lopa-sil",
     title: "HAZOP, LOPA & SIL",
@@ -151,6 +161,13 @@ const icons = {
       <rect x="10" y="21" width="28" height="21" rx="4" />
       <path d="M16 21v-7a8 8 0 0 1 16 0v7" />
       <path d="M24 28v7" stroke={gold} />
+    </>
+  ),
+  "is-14489-safety-audit": (
+    <>
+      <path d="M17 9h-7v34h28V9h-7" />
+      <rect x="17" y="5" width="14" height="8" rx="2" />
+      <path d="M16 29l6 6 11-13" stroke={gold} />
     </>
   ),
   "safety-risk-assessment": (

@@ -1,3 +1,4 @@
+import Link from "next/link";
 // app/safety-audits-management-systems/page.js
 export const dynamic = "force-static";
 
@@ -122,9 +123,9 @@ const css = `
 function CallToAction() {
   return (
     <>
-      <a href="/#contact-form-anchor" className="cta-btn">
+      <Link href="/#contact-form-anchor" className="cta-btn">
         Discuss your audit
-      </a>
+      </Link>
       <p className="sam-note">
         Send a short note on the type of site, the State, how many sites, and what you want audited.
       </p>
@@ -193,8 +194,8 @@ export default function SafetyAuditsManagementSystemsPage() {
             ISO 45001 and the laws that apply to you.
           </p>
           <p>
-            Every finding goes into a register with a RAG rating, an owner and a closure date, and we track it until
-            it&apos;s closed. If you run several sites, we audit them to the same criteria so the results compare.
+            Every finding goes into a register with a RAG rating, an owner and a closure date. We follow up on
+            closure if you want us to. If you run several sites, we audit them to the same criteria so the results compare.
           </p>
         </section>
 
