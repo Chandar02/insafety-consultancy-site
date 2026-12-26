@@ -58,6 +58,16 @@ const articles = [
     readingTime: "6 min read",
   },
   {
+    topic: "Electrical Safety",
+    slug: "electrical-safety-audit-arc-flash",
+    title: "Electrical Safety Audit",
+    subtitle: "Arc Flash: What to Ask",
+    description:
+      "What the CEA regulations ask, what an arc flash study needs, and six checks for your last report.",
+    date: "2026-12-26",
+    readingTime: "5 min read",
+  },
+  {
     topic: "HAZOP & LOPA",
     slug: "hazop-lopa-sil",
     title: "HAZOP, LOPA & SIL",
@@ -168,6 +178,12 @@ const icons = {
       <path d="M17 9h-7v34h28V9h-7" />
       <rect x="17" y="5" width="14" height="8" rx="2" />
       <path d="M16 29l6 6 11-13" stroke={gold} />
+    </>
+  ),
+  "electrical-safety-audit-arc-flash": (
+    <>
+      <circle cx="24" cy="24" r="19" />
+      <path d="M27 10 15 27h9l-3 11 12-17h-9z" stroke={gold} />
     </>
   ),
   "safety-risk-assessment": (
