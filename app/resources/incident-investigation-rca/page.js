@@ -32,7 +32,7 @@ export const metadata = {
 const faqs = [
   {
     q: "How soon must a factory accident be reported in India?",
-    a: "There’s no single deadline I can give for all of India. Check your State’s rules. In Maharashtra, death, serious accidents and listed dangerous occurrences need notice within 4 hours and a written report within 12 hours. Other injuries with 48 hours or more off work are reported within 24 hours after the 48 hours end. For ESI-insured employees, also send Form 10 to ESIC: immediately for serious injury, otherwise within 48 hours.",
+    a: "There’s no single deadline I can give for all of India. Check your State’s rules. In Maharashtra, death, serious accidents and listed dangerous occurrences need notice within 4 hours and a written report within 12 hours. Other injuries with 48 hours or more off work are reported within 24 hours after the 48 hours end. For ESI-covered employees, regulation 55 of the ESI (General) Regulations, 2026 also requires Form 10: immediately if the injury is serious and likely to cause death, permanent disablement or loss of a body part. In other cases it’s due within 48 hours of the employer being told of the accident or learning of it.",
   },
   {
     q: "Must we investigate near misses?",
@@ -98,7 +98,7 @@ export default function IncidentInvestigationArticle() {
 <tr><td>OSH Code, section 11</td><td>Notice of dangerous occurrences, injury or not</td></tr>
 <tr><td>OSH Code, section 12</td><td>Notice of Third Schedule diseases</td></tr>
 <tr><td>MSIHC Rules, 1989, rule 5</td><td>Major accident: notify within 48 hours, report in Schedule 6, and tell the authority what you’ve done to stop a repeat</td></tr>
-<tr><td>ESI (General) Regulations, 2026, regulation 55</td><td>For insured employees: Form 10 immediately for serious injury, otherwise within 48 hours</td></tr>
+<tr><td>ESI (General) Regulations, 2026, regulation 55</td><td>For ESI-covered employees: Form 10 immediately if the injury is serious and likely to cause death, permanent disablement or loss of a body part. Other cases: within 48 hours of the employer being told or learning of it</td></tr>
 </tbody>
 </table>
 </div>
