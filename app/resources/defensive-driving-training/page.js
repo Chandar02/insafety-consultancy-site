@@ -530,6 +530,8 @@ export default function DefensiveDrivingArticle() {
           </a>
         </div>
 
+        <p>See our <a href="/workplace-transport-fleet-safety">workplace transport and fleet safety</a> service.</p>
+
         {/* ---- SOURCES ---- */}
         <div className={styles.sources}>
           <h3>Sources</h3>

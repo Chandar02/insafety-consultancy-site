@@ -182,6 +182,7 @@ export default function HeatStressArticle() {
 <h2>Walk your own process</h2>
 <p>Walk it from raw material to dispatch. Where would you not want to stand for an hour?</p>
 <p>We measure WBGT where the work happens, map the heat sources, set the criteria your controls have to meet and train your people. Ventilation design and installation stay with your design team and specialists. We fit this into your <a href="/safety-audits-management-systems">safety audits and management system</a> and your <a href="/safety-training-leadership">safety training</a>. <a href="#contact">Talk to us before summer</a>.</p>
+<p>Read also: <a href="/resources/safety-risk-assessment">safety risk assessment</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal or medical advice. Check the notified text for your State.</em></p>
       </article>
 
