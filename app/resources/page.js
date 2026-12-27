@@ -73,7 +73,7 @@ const articles = [
     title: "MSIHC Safety Audit",
     subtitle: "Hazardous Chemical Storage",
     description:
-      "Threshold quantities, who can sign your audit, storage checks and six questions for your site.",
+      "Check which duties apply to your chemical stock, who can sign your audit, and how to store safely.",
     date: "2026-12-27",
     readingTime: "6 min read",
   },
