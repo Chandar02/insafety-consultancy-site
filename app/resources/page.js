@@ -123,9 +123,9 @@ const articles = [
     title: "Incident Investigation and RCA",
     subtitle: "Why \"Operator Error\" Solves Nothing",
     description:
-      "What to report, how fast, and six checks for your last investigation report.",
+      "A worked conveyor case, reporting deadlines and a free RCA worksheet.",
     date: "2026-12-27",
-    readingTime: "5 min read",
+    readingTime: "7 min read",
   },
   {
     topic: "Site Traffic",
