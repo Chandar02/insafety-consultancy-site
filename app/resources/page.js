@@ -68,6 +68,16 @@ const articles = [
     readingTime: "5 min read",
   },
   {
+    topic: "Chemical Storage",
+    slug: "msihc-safety-audit-chemical-storage",
+    title: "MSIHC Safety Audit",
+    subtitle: "Hazardous Chemical Storage",
+    description:
+      "Threshold quantities, who can sign your audit, storage checks and six questions for your site.",
+    date: "2026-12-27",
+    readingTime: "6 min read",
+  },
+  {
     topic: "HAZOP & LOPA",
     slug: "hazop-lopa-sil",
     title: "HAZOP, LOPA & SIL",
@@ -184,6 +194,12 @@ const icons = {
     <>
       <circle cx="24" cy="24" r="19" />
       <path d="M27 10 15 27h9l-3 11 12-17h-9z" stroke={gold} />
+    </>
+  ),
+  "msihc-safety-audit-chemical-storage": (
+    <>
+      <path d="M18 6h12M20 6v13L8 39a3 3 0 0 0 3 4h26a3 3 0 0 0 3-4L28 19V6" />
+      <path d="M14 30h20" stroke={gold} />
     </>
   ),
   "safety-risk-assessment": (

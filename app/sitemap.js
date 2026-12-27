@@ -37,7 +37,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources`,
-      lastModified: "2026-12-26",
+      lastModified: "2026-12-27",
     },
     {
       url: `${baseUrl}/resources/is-14489-safety-audit`,
@@ -46,6 +46,10 @@ export default function sitemap() {
     {
       url: `${baseUrl}/resources/electrical-safety-audit-arc-flash`,
       lastModified: "2026-12-26",
+    },
+    {
+      url: `${baseUrl}/resources/msihc-safety-audit-chemical-storage`,
+      lastModified: "2026-12-27",
     },
     {
       url: `${baseUrl}/resources/heat-stress-at-work-india`,
