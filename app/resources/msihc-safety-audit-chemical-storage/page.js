@@ -1,5 +1,6 @@
 // app/resources/msihc-safety-audit-chemical-storage/page.js
 import ContactFooter from "@/components/ContactFooter";
+import Checker from "./Checker";
 import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/msihc-safety-audit-chemical-storage";
@@ -73,17 +74,17 @@ export default function MsihcArticle() {
 <p><strong>What this guide isn’t.</strong> It isn’t legal advice, and my walkdown isn’t a statutory audit. It doesn’t replace the audit under Rule 10 of the MSIHC Rules or any audit that needs a recognised auditor.</p>
 
 <h2>Which law applies to you?</h2>
-<p>Start with the <a href="https://hspcb.org.in/uploads/laws/hsm2.pdf">Manufacture, Storage and Import of Hazardous Chemical (MSIHC) Rules, 1989</a>. Your duties depend on the chemical, the quantity, and whether it’s a process site or isolated storage, meaning storage not attached to an installation on the same site. A standalone warehouse can be caught.</p>
-<p>Quantities are in tonnes, shown as column 3 / column 4.</p>
+<p>Start with the <a href="https://thc.nic.in/Central%20Governmental%20Rules/Manufacture,%20Storage%20and%20Import%20of%20Hazardous%20Chemical%20Rules,%201989..pdf">Manufacture, Storage and Import of Hazardous Chemical (MSIHC) Rules, 1989</a> (copy consolidated up to the 2000 amendment). Your duties depend on the chemical, the quantity, and whether it’s a process site or isolated storage, meaning storage not attached to an installation on the same site. A standalone warehouse can be caught.</p>
+<p>Quantities are in tonnes, shown as column 3 / column 4. Count every installation of yours within 500 metres together, with connected pipelines, your other sites and vehicles used for storage inside that distance. Vehicles carrying the chemical don’t count.</p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>Chemical or class</th><th>Process site (Schedule 3)</th><th>Isolated storage (Schedule 2)</th></tr></thead>
 <tbody>
 <tr><td>Chlorine</td><td>10 / 25</td><td>10 / 25</td></tr>
 <tr><td>Ammonia</td><td>50 / 500</td><td>60 / 600</td></tr>
-<tr><td>Hydrogen</td><td>2 / 50</td><td>Not listed by name</td></tr>
+<tr><td>Hydrogen</td><td>2 / 50</td><td>Not named. As a flammable gas, 50 / 300 on my reading</td></tr>
 <tr><td>Flammable gases</td><td>15 / 200</td><td>50 / 300</td></tr>
-<tr><td>Extremely flammable liquids (flash point 23°C or below, boils at or below 35°C)</td><td>1,000 / 5,000</td><td>5,000 / 50,000</td></tr>
+<tr><td>Extremely flammable liquids (flash point 23°C or below, boils below 35°C)</td><td>1,000 / 5,000</td><td>5,000 / 50,000</td></tr>
 <tr><td>Very highly flammable liquids (flash point 23°C or below, boils above 35°C)</td><td>1,500 / 10,000</td><td>7,000 / 7,000</td></tr>
 <tr><td>Highly flammable liquids kept liquid under pressure</td><td>25 / 200</td><td>No separate entry found</td></tr>
 <tr><td>Highly flammable liquids (flash point above 23°C, up to 60°C)</td><td>2,500 / 20,000</td><td>10,000 / 10,000</td></tr>
@@ -93,17 +94,21 @@ export default function MsihcArticle() {
 </div>
 <p>Classify by flash point and boiling point before you add up.</p>
 <ul>
-<li><strong>At column 3:</strong> Rules 4, 5, 7 to 9 and 13 to 15 come in.</li>
+<li><strong>At column 3:</strong> Rules 5, 7 to 9 and 13 to 15 come in. On isolated storage, Rule 4 starts here too. On a process site it applies at any quantity.</li>
 <li><strong>At column 4:</strong> you also get Rules 10 to 12, which carry the safety report and safety audit.</li>
 </ul>
 <p>Don’t stop at the thresholds. On a process site, Rule 4’s duty to control major accident hazards follows the Schedule 1 chemical itself. So do safety data sheets and container labels under Rule 17, and the import notice under Rule 18. A small solvent store isn’t off the hook.</p>
+
+<h3>Check your own quantities</h3>
+<Checker />
 
 <h3>The main duties</h3>
 <ul>
 <li><strong>Rule 5:</strong> report a major accident within 48 hours.</li>
 <li><strong>Rule 7:</strong> file your site report at least 3 months before you start. The authority has 60 days from receipt to approve it.</li>
 <li><strong>Rule 10:</strong> an independent audit by an expert with no link to the activity, repeated every year, and sent in with your comments within 30 days.</li>
-<li><strong>Rule 13:</strong> an on-site emergency plan, with a mock drill every six months.</li>
+<li><strong>Rule 11(2):</strong> while the activity continues, a further safety report within three years of the last one.</li>
+  <li><strong>Rule 13:</strong> an on-site emergency plan, with a mock drill every six months.</li>
 </ul>
 
 <h3>Who’s your authority?</h3>
@@ -120,13 +125,18 @@ export default function MsihcArticle() {
 <h2>Worked example: Maharashtra</h2>
 <p>Maharashtra has its own Control of Industrial Major Accident Hazards Rules, 2003, and <a href="https://mahadish.in/media/post_image/The%20Maharashtra%20Factories%20(Safety%20Audit%20Rules)%202014%20(Consolidated).pdf">Safety Audit Rules, 2014</a>, amended on 19 June 2024.</p>
 <ul>
-<li><strong>Accident reporting:</strong> 4 hours, under Rule 5(1) of the 2003 Rules.</li>
+<li><strong>Accident reporting:</strong> 4 hours, under Rule 5(1) of the 2003 Rules. The central rules say 48 hours, so work to 4.</li>
 <li><strong>Safety report:</strong> renewed within five years (Rule 10(2) of the 2003 Rules).</li>
 <li><strong>Audits:</strong> internal every year, external every two years. The external year doesn’t need an internal one.</li>
+  <li><strong>Before a process change, total or partial:</strong> an external audit within the month before it (rule 3 of the 2014 Rules).</li>
+  <li><strong>After a major accident:</strong> a re-audit within 30 days of the accident or the restart, whichever is earlier (rule 10-A).</li>
 <li><strong>Major accident hazard factories:</strong> only a recognised institution may audit them (Rule 7-B of the 2014 Rules).</li>
 <li><strong>After the external audit:</strong> 30 days to send the report and action taken to the Directorate.</li>
 </ul>
 <p>MSIHC Rule 10 asks for a yearly independent audit. The State rules ask for an external one every two years. I wouldn’t assume the lighter one wins. Confirm the filing cycle with DISH (its website now calls itself the Directorate of Occupational Safety and Health).</p>
+
+<p>I haven’t found an official copy of the 2003 Rules online. The points here from those Rules follow the text published by <a href="https://www.legitquest.com/act/maharashtra-factories-control-of-industrial-major-accident-hazards-rules-2003/C87F">LegitQuest</a>, a private legal database. Please confirm them with DISH or the Gazette before you act.</p>
+<p>One figure needs care. I’ve taken the higher threshold for very highly flammable liquids as 10,000 tonnes, the figure in the central MSIHC Rules. The Maharashtra text prints 1,000 tonnes. That’s below its own lower threshold of 1,500, so it looks like a printing error, but I can’t confirm it. If you hold more than 1,000 tonnes, check with DISH before deciding a safety report or audit under these Rules isn’t needed.</p>
 
 <h3>What to check in your State</h3>
 <ul>
@@ -152,7 +162,7 @@ export default function MsihcArticle() {
 <ul>
 <li><strong>Quantity:</strong> maximum possible stock, not today’s stock, against Schedules 2 and 3.</li>
 <li><strong>Segregation:</strong> each chemical’s SDS incompatibilities against its neighbours. The IMDG Code is useful thinking here, but it governs sea transport, not your warehouse.</li>
-<li><strong>Containment:</strong> bunds that hold, drains you can isolate, no crack or open valve. Petroleum has a hard rule: Class C tanks above 5,000 litres need an enclosure wall or pit.</li>
+<li><strong>Containment:</strong> bunds that hold, drains you can isolate, no crack or open valve. Petroleum has a hard rule. For Class C tanks above 5,000 litres that need no licence, rule 138(3) of the Petroleum Rules, 2002 asks for an enclosure wall or pit that holds the largest tank.</li>
 <li><strong>Labels and SDS:</strong> readable, at the point of storage.</li>
 <li><strong>Emergency readiness:</strong> antidotes, the on-site plan, drill records and closed actions.</li>
 </ul>
@@ -174,7 +184,7 @@ export default function MsihcArticle() {
 <ul>
 <li><strong>Class A petroleum:</strong> no licence up to 30 litres, if it isn’t for sale (Petroleum Act, section 8), in securely stoppered containers, glass up to 1 litre or metal up to 25 litres.</li>
 <li><strong>Class B petroleum:</strong> no licence up to 2,500 litres in total, with no receptacle above 1,000 litres (section 7).</li>
-<li><strong>Class C petroleum:</strong> no licence up to 45,000 litres at one place, stored as the rules require (section 7).</li>
+<li><strong>Class C petroleum:</strong> no licence up to 45,000 litres at one place, stored as the rules require (section 7). Above 5,000 litres without a licence, report to the Chief Controller of Explosives before you store it (rule 140 of the Petroleum Rules).</li>
 <li><strong>Flammable, non-toxic cylinders for own use:</strong> 25 cylinders or 200 kg, whichever is less (Gas Cylinders Rules, rule 44).</li>
 <li><strong>Pressure vessels:</strong> storing compressed gas needs a licence under rule 45 of the SMPV(U) Rules.</li>
 </ul>
