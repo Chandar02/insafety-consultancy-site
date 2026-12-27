@@ -36,7 +36,7 @@ const jsonLd = {
       "headline": "Work at Height Training in India: OSH Law & Checklist",
       "description": "Work at height training in India: national law, Maharashtra as a worked example, fragile roof permits, rescue plans and a 6-point site checklist.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-27",
       "author": {
         "@type": "Person",
         "name": "Chandarsingh Mehta",
@@ -192,7 +192,7 @@ export default function WorkAtHeightArticle() {
 <h2>Fall protection equipment and Indian Standards</h2>
 <p>For harnesses, look for IS 3521 (Part 1):2021. Lanyards and energy absorbers fall under Part 2, and self-retracting lifelines under Part 3. EN 361, EN 355 and EN 360 are the usual European equivalents.</p>
 <p>Openings, open edges and guardrails are covered by IS 4912:2024. For scaffolds and ladders, see IS 3696 Parts 1 and 2. Helmets should meet IS 2925 and be worn with a chin strap.</p>
-<p>Check webbing, stitching and metal fittings before use. A MEWP needs firm, level ground and a trained operator, and in a boom lift you want a restraint lanyard so nobody gets thrown from the basket.</p>
+<p>Check webbing, stitching and metal fittings before use. A MEWP needs firm, level ground and a trained operator. On a boom lift, wear a full-body harness with a short lanyard, adjusted so you can&rsquo;t be thrown out or climb over the guardrail, and clip it to the maker&rsquo;s anchor in the platform. Don&rsquo;t assume that anchor will take a fall. Many are for restraint only, so check the marking and the manual. A restraint lanyard won&rsquo;t arrest a fall either. On a scissor lift the guardrails normally do the job, unless the manual or your risk assessment says otherwise. Where outriggers are fitted, set them as the maker&rsquo;s manual says before you go up. Part-deployed is out, unless the machine is designed and rated for it.</p>
 <h2>Who needs what work at height training?</h2>
 <p>Don&rsquo;t put the plant head and the contract painter in the same session. This split is my suggestion, not a statutory table.</p>
 <div className={styles.tableWrap}>
