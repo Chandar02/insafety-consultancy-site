@@ -72,6 +72,8 @@ return () => {
     return (
         <header className="main-header">
             {/* LOGO */}
+            {/* Plain <a> on purpose: next/link does not scroll again when the address already has this #section. */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
             <a href="/#home" className="header-logo-link" onClick={closeMenu}>
                 <span className="header-logo-badge">
                     <Image
@@ -85,7 +87,7 @@ return () => {
                 <span className="header-logo-text">
                     <div className="site-title">InSafety Services</div>
                     <div className="site-tagline">
-                        Solutions for Today's Challenges, <br className="hidden md:block" />Assurance for Tomorrow
+                        Solutions for Today&apos;s Challenges, <br className="hidden md:block" />Assurance for Tomorrow
                     </div>
                 </span>
             </a>
@@ -124,6 +126,8 @@ return () => {
                     })}
                     {/* CONTACT BUTTON */}
                     <li className="nav-item contact-button-wrapper">
+                        {/* Plain <a> on purpose, same reason as the logo. */}
+                        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
                         <a
                             href="/#contact-form-anchor"
                             className="contact-button"
