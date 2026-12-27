@@ -118,6 +118,16 @@ const articles = [
     readingTime: "12 min read",
   },
   {
+    topic: "Incident RCA",
+    slug: "incident-investigation-rca",
+    title: "Incident Investigation and RCA",
+    subtitle: "Why \"Operator Error\" Solves Nothing",
+    description:
+      "What to report, how fast, and six checks for your last investigation report.",
+    date: "2026-12-27",
+    readingTime: "5 min read",
+  },
+  {
     topic: "Site Traffic",
     slug: "mhe-vehicle-traffic-safety",
     title: "MHE and Vehicle Traffic Safety",
@@ -162,6 +172,13 @@ const articles = [
 /* Card icons: white line with a gold accent, on a navy tile. */
 const gold = "#ffc107";
 const icons = {
+  "incident-investigation-rca": (
+    <>
+      <circle cx="21" cy="21" r="14" />
+      <path d="M31 31l11 11" />
+      <path d="M21 14v8M21 27v1" stroke={gold} />
+    </>
+  ),
   "heat-stress-at-work-india": (
     <>
       <path d="M18 29V10a6 6 0 0112 0v19a9 9 0 11-12 0z" />

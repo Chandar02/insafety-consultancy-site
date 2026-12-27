@@ -52,6 +52,10 @@ export default function sitemap() {
       lastModified: "2026-12-27",
     },
     {
+      url: `${baseUrl}/resources/incident-investigation-rca`,
+      lastModified: "2026-12-27",
+    },
+    {
       url: `${baseUrl}/resources/heat-stress-at-work-india`,
       lastModified: "2026-12-27",
     },
