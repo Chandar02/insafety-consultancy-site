@@ -98,6 +98,16 @@ const articles = [
     readingTime: "7 min read",
   },
   {
+    topic: "Process Safety",
+    slug: "process-safety-management",
+    title: "Process Safety Management",
+    subtitle: "PSM in India: Law and Elements",
+    description:
+      "Which parts of PSM are law, what is good practice, and six questions for your plant.",
+    date: "2026-12-28",
+    readingTime: "6 min read",
+  },
+  {
     topic: "Permit & LOTO",
     slug: "permit-to-work-loto",
     title: "Permit to Work and LOTO",
@@ -234,6 +244,14 @@ const icons = {
     <>
       <path d="M18 6h12M20 6v13L8 39a3 3 0 0 0 3 4h26a3 3 0 0 0 3-4L28 19V6" />
       <path d="M14 30h20" stroke={gold} />
+    </>
+  ),
+  "process-safety-management": (
+    <>
+      <circle cx="24" cy="24" r="17" />
+      <path d="M24 7v6M7 24h6M35 24h6" />
+      <path d="M24 24l8-8" stroke={gold} />
+      <path d="M16 34h16" />
     </>
   ),
   "safety-risk-assessment": (
