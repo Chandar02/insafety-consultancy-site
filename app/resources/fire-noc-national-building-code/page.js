@@ -35,19 +35,19 @@ const faqs = [
   },
   {
     q: "How much does a fire NOC cost in Maharashtra?",
-    a: "There’s no flat fee. It’s a percentage of the ASR rate multiplied by built-up area, set by the building’s use and height.",
+    a: "In Maharashtra there’s no flat fee. It’s a percentage of the ASR rate multiplied by built-up area, set by the building’s use and height.",
   },
   {
     q: "How long does a fire NOC take?",
-    a: "It depends on the route. The Directorate quotes 7 working days for provisional approval, and MIDC’s undated page says 30.",
+    a: "In Maharashtra it depends on the route. The Directorate quotes 7 working days for provisional approval, and MIDC’s undated page says 30.",
   },
   {
     q: "Is a fire NOC the same as Form B?",
-    a: "No. The approval clears the building. Form B reports on upkeep.",
+    a: "Not in Maharashtra. The approval clears the building. Form B reports on upkeep.",
   },
   {
     q: "Can any safety consultant issue a fire NOC or Form B?",
-    a: "No. The fire authority gives the approval, and a Licensed Agency signs Form B.",
+    a: "Not in Maharashtra. The fire authority gives the approval, and a Licensed Agency signs Form B. Check the rule in your State.",
   },
   {
     q: "Is SP 7:2026 compulsory?",
@@ -95,25 +95,15 @@ export default function FireNocArticle() {
 <p>Buying more equipment won’t fix that. So before you spend, check what you were approved for.</p>
 
 <h2>Fire NOC, fire safety certificate or Form B?</h2>
-<p>People say “fire NOC”. Fire services are a State subject, so the legal name can differ. In Maharashtra it’s <strong>Fire Safety Approval</strong>.</p>
-<div className={styles.tableWrap}>
-<table>
-<thead><tr><th>Paper</th><th>Who gives it</th><th>When</th></tr></thead>
-<tbody>
-<tr><td>Provisional approval</td><td>Fire authority</td><td>At building plan stage. It’s a recommendation, not your final clearance</td></tr>
-<tr><td>Final approval</td><td>Fire authority</td><td>Before the building completion certificate</td></tr>
-<tr><td>Renewal</td><td>Fire authority</td><td>Where another law or rule requires it</td></tr>
-<tr><td>Form B</td><td>Licensed Agency</td><td>January and July, to certify upkeep of fire systems</td></tr>
-</tbody>
-</table>
-</div>
+<p>People say “fire NOC”. Fire services are a State subject, so the legal name, the papers and who signs them can all differ. Find out what your State calls each one before you apply.</p>
 
 <h2>Which law applies to you?</h2>
 <p>Start with your State’s fire Act, its rules and your local building bylaws.</p>
 <p>The National Building Code 2016 was withdrawn on 30 April 2026. Its successor is SP 7:2026, the National Building Construction Standards, and fire is in Part F. Part F is voluntary. It binds you when a State, an authority, your approval or your contract adopts it. Don’t throw away the old code yet, because your approval may still name it.</p>
 
-<h2>Worked example: Maharashtra</h2>
-<p><em><a href="https://www.indiacode.nic.in/bitstream/123456789/16067/1/the_maharashtra_fire_prevention_and_life_safety_measures_act.pdf">The Maharashtra Fire Prevention and Life Safety Measures Act, 2006</a> and Rules, 2009.</em></p>
+<h2>Worked example: Maharashtra only</h2>
+<p><strong>Everything under this heading is Maharashtra law, shown as one example.</strong> Other States have their own Acts, forms, fees and time limits.</p>
+<p><em><a href="https://mahafireservice.gov.in/directorate/fire-act/2006/Maharashtra%20Fire%20Prevention%20and%20Life%20Safety%20Measures%20Act,%202006..pdf">The Maharashtra Fire Prevention and Life Safety Measures Act, 2006</a> and Rules, 2009.</em></p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>What the law asks</th><th>Where</th></tr></thead>
@@ -127,11 +117,24 @@ export default function FireNocArticle() {
 </table>
 </div>
 
-<h2>How to apply in Maharashtra</h2>
-<h3>Who issues a fire NOC?</h3>
+<h3>Maharashtra’s names for each paper</h3>
+<p>Here the law calls a fire NOC <strong>Fire Safety Approval</strong>.</p>
+<div className={styles.tableWrap}>
+<table>
+<thead><tr><th>Paper</th><th>Who gives it</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Provisional approval</td><td>Fire authority</td><td>At building plan stage. It’s a recommendation, not your final clearance</td></tr>
+<tr><td>Final approval</td><td>Fire authority</td><td>Before the building completion certificate</td></tr>
+<tr><td>Renewal</td><td>Fire authority</td><td>Where another law or rule requires it</td></tr>
+<tr><td>Form B</td><td>Licensed Agency</td><td>January and July, to certify upkeep of fire systems</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Who issues a fire NOC in Maharashtra?</h3>
 <p>The Chief Fire Officer of your local or planning authority. Where there isn’t one, or you’re outside those limits, the Director of Maharashtra Fire and Emergency Services. For the Directorate route, use the <a href="https://mahafireservice.com/Login">online e-approval login</a>. MIDC plots use <a href="https://eodb.midcindia.org/FireNoc.aspx">MIDC’s single window</a>.</p>
 
-<h3>Documents required for a fire NOC</h3>
+<h3>Documents for a fire NOC in Maharashtra</h3>
 <p>This comes from the <a href="https://mahafireservice.gov.in/e-fire.php">Directorate’s checklist</a>. It still names NBC 2005, so confirm the current reference before filing.</p>
 <div className={styles.tableWrap}>
 <table>
@@ -146,10 +149,10 @@ export default function FireNocArticle() {
 </div>
 <p>On an MIDC plot, also expect to show MPCB consent, raw material and finished goods quantities, and explosives or petroleum approvals where they apply.</p>
 
-<h3>How long does a fire NOC take?</h3>
+<h3>How long does it take in Maharashtra?</h3>
 <p>The Directorate says a provisional NOC is issued within 7 working days of its receiving your online payment reference. It gives no time for the final one. MIDC’s page says 30 days for provisional and 15 days for final approval. It’s undated, so confirm with the MIDC Divisional Fire Officer.</p>
 
-<h3>Fire NOC fees</h3>
+<h3>Fire NOC fees in Maharashtra</h3>
 <p>Schedule II of the Act works it out from the Annual Statement of Rates (ASR) construction rate, multiplied by your gross built-up area.</p>
 <div className={styles.tableWrap}>
 <table>
@@ -166,14 +169,14 @@ export default function FireNocArticle() {
 <p><em>Illustration only:</em> at an assumed ASR of Rs 20,000 per m², a 10,000 m² commercial building up to 45 m pays Rs 15,00,000. The annual fee of 1% is Rs 15,000.</p>
 <p>Your authority can charge more than the Schedule rate, but not less. It can raise or lower the annual fee. A-2 and A-4 residential buildings below 15 m are exempt, and so are government and Authority buildings. Buildings completed before the Act took effect aren’t charged this fee. The portal may call it a Fire Protection Fund fee, so check your demand note against Schedule II.</p>
 
-<h3>Fire NOC validity and renewal</h3>
+<h3>Validity and renewal in Maharashtra</h3>
 <p>I haven’t found a fixed validity period in the Act. Read the conditions on your own approval. Form B is still due every January and July.</p>
 
-<h2>If you get it wrong</h2>
+<h3>Penalties and appeals in Maharashtra</h3>
 <p>For breaking s.3(1) and some other sections, s.36(1) provides six months to three years of rigorous imprisonment and a fine of Rs 20,000 to Rs 50,000. A court can go lower only for special reasons it records. If the offence carries on after a first conviction, there’s a further fine of up to Rs 3,000 a day. The Director or Chief Fire Officer can also get a dangerous building vacated and sealed under s.8.</p>
 <p>You can appeal a Fire Safety Approval decision under ss.32 and 33, within 30 days.</p>
 
-<h2>2026 amendment status</h2>
+<h3>Maharashtra’s 2026 amendment</h3>
 <p><strong>As of 28 December 2026:</strong> the Assembly passed Bill 99 on 14 December, and both Houses are reported to have passed it by 18 December. I haven’t found the Governor’s assent in the Gazette. Until the amendment is in force, the existing law applies. The changes below come from the Bill as introduced and may differ in the final text.</p>
 <ul>
 <li>Warehouses over 20,000 m² built-up area, malls and multiplexes would need a fire officer or supervisor. The two-yearly audit under s.45A and the automated monitoring duties would follow, because they apply to buildings covered by s.45.</li>
@@ -181,6 +184,8 @@ export default function FireNocArticle() {
 <li>Sub-sections 3(1A) to (1C) and (2A) would be deleted, including the 24 m figure for storage. Check Schedule I and the new rules before you plan extra height.</li>
 <li>References to the National Building Code would give way to the State’s own rules.</li>
 </ul>
+
+<p><em>The Maharashtra example ends here.</em></p>
 
 <h2>Where SP 7:2026 helps</h2>
 <div className={styles.tableWrap}>
@@ -197,7 +202,7 @@ export default function FireNocArticle() {
 </div>
 
 <h2>What to check in your State</h2>
-<p>Outside Maharashtra, don’t borrow any of the figures above. Find your own Act, rules and latest circulars. Then note the height and area limits, the forms, the due dates and the authority that signs.</p>
+<p>Outside Maharashtra, don’t borrow any figure from the Maharashtra example. Find your own Act, rules and latest circulars. Then note the height and area limits, the forms, the due dates and the authority that signs.</p>
 
 <h2>Six questions before you apply or renew</h2>
 <ol>
