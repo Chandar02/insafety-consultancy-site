@@ -716,3 +716,14 @@ h1, h2, h3, h4, h5, h6 {
   /* keep the tagline clear of the button on narrow phones */
   .main-header.has-back .site-tagline { max-width: calc(100vw - 232px); }
 }
+
+/* Narrow laptop windows (993 to 1023px): the full menu only fits if tightened */
+@media (min-width: 993px) and (max-width: 1023px) {
+  .main-header { padding-left: 1.5%; padding-right: 1.5%; flex-wrap: nowrap; }
+  .header-logo-link { flex: 0 0 auto; }
+  .main-header .site-title { font-size: 1.1rem; }
+  .main-header .site-tagline { font-size: 0.55rem; white-space: normal; max-width: 150px; }
+  .main-nav .nav-list { gap: 9px; }
+  .main-nav .nav-link { font-size: 0.8rem; }
+  .main-nav .contact-button { font-size: 0.8rem; padding: 7px 9px; white-space: nowrap; }
+}
