@@ -1,6 +1,10 @@
 import { NextResponse } from "next/server";
 import { Resend } from "resend";
 
+// Longest text the form accepts in each field
+const MAX_LENGTH = { name: 100, email: 254, mobile: 30, message: 4000 };
+const MAX_BODY_BYTES = 20000;
+
 // Basic in-memory rate limiter
 const rateLimitMap = new Map();
 
@@ -40,7 +44,26 @@ export async function POST(req) {
             );
         }
 
-        const body = await req.json();
+        const raw = await req.text();
+        if (Buffer.byteLength(raw) > MAX_BODY_BYTES) {
+            return NextResponse.json(
+                { success: false, message: "Your message is too long." },
+                { status: 413 }
+            );
+        }
+
+        let body;
+        try {
+            body = JSON.parse(raw);
+        } catch {
+            body = null;
+        }
+        if (!body || typeof body !== "object") {
+            return NextResponse.json(
+                { success: false, message: "Invalid request." },
+                { status: 400 }
+            );
+        }
         const { name, email, mobile, message, company } = body;
 
         // HONEYPOT CHECK: If 'company' is filled out, it is a bot.
@@ -58,13 +81,25 @@ export async function POST(req) {
             );
         }
 
+        // Every field must be plain text within its limit, with a sensible email address
+        const tooLongOrNotText = Object.entries(MAX_LENGTH).some(([field, max]) => {
+            const value = body[field];
+            return value !== undefined && (typeof value !== "string" || value.length > max);
+        });
+        if (tooLongOrNotText || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            return NextResponse.json(
+                { success: false, message: "Please check what you entered." },
+                { status: 400 }
+            );
+        }
+
         const resend = new Resend(process.env.RESEND_API_KEY);
 
         const { error } = await resend.emails.send({
             from: "Contact Form <contact@insafetyservices.com>",
             to: process.env.GMAIL_USER,
             replyTo: email,
-            subject: `New Contact Form Submission from ${name}`,
+            subject: `New Contact Form Submission from ${name.replace(/[\r\n]+/g, " ")}`,
             text: `Name: ${name}\nEmail: ${email}\nMobile: ${mobile || "Not provided"}\n\nMessage:\n${message}`,
         });
 

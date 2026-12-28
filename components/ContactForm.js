@@ -73,6 +73,7 @@ export default function ContactForm() {
             <input
                 type="text"
                 name="name"
+                maxLength={100}
                 placeholder="Your Name"
                 value={formData.name}
                 onChange={handleChange}
@@ -84,6 +85,7 @@ export default function ContactForm() {
             <input
                 type="email"
                 name="email"
+                maxLength={254}
                 placeholder="Work Email"
                 value={formData.email}
                 onChange={handleChange}
@@ -95,6 +97,7 @@ export default function ContactForm() {
             <input
                 type="text"
                 name="mobile"
+                maxLength={30}
                 placeholder="Mobile / WhatsApp"
                 value={formData.mobile}
                 onChange={handleChange}
@@ -104,6 +107,7 @@ export default function ContactForm() {
             {/* Message */}
             <textarea
                 name="message"
+                maxLength={4000}
                 placeholder="Message (required): Tell us about your project or challenge..."
                 aria-label="Message (required)"
                 value={formData.message}

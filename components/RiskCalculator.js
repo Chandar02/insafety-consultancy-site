@@ -77,8 +77,8 @@ export default function RiskCalculator() {
             {showForm && (
                 <form onSubmit={handleSubmit} style={{ maxWidth: '400px', margin: '0 auto', textAlign: 'left' }}>
                     <h3 style={{ fontSize: '1.3em', color: '#002B5B', marginBottom: '20px', textAlign: 'center' }}>You're done! Where should we send your Risk Score?</h3>
-                    <input type="text" placeholder="Your Name" required value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
-                    <input type="email" placeholder="Your Email" required value={formData.email} onChange={(e) => setFormData({...formData, email: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
+                    <input type="text" placeholder="Your Name" required maxLength={100} value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
+                    <input type="email" placeholder="Your Email" required maxLength={254} value={formData.email} onChange={(e) => setFormData({...formData, email: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
                     <input type="text" name="hp_check" value={formData.company} onChange={(e) => setFormData({...formData, company: e.target.value})} style={{ display: 'none' }} tabIndex="-1" autoComplete="off" aria-hidden="true" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" />
                     <button type="submit" style={{ width: '100%', padding: '15px', fontSize: '1.1em', backgroundColor: '#eab308', color: '#002B5B', border: 'none', borderRadius: '6px', cursor: 'pointer', fontWeight: 'bold' }}>Get My Score</button>
                 </form>
