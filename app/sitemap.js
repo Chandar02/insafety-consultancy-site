@@ -17,7 +17,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/safety-training-leadership`,
-      lastModified: "2026-12-24",
+      lastModified: "2026-12-28",
     },
     {
       url: `${baseUrl}/safety-audits-management-systems`,

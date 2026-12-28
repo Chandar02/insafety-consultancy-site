@@ -200,8 +200,12 @@ export default function SafetyTrainingLeadershipPage() {
           </p>
           <p>
             <strong>Site and work hazards:</strong> permit to work (PTW), confined space entry, hot work, lockout and
-            tagout (LOTO) for controlling hazardous energy, safe isolation, machine guarding and interlocks, and
-            electrical safety awareness. Work at height has its own section below.
+            tagout (LOTO) for controlling hazardous energy, safe isolation, and machine guarding and interlocks. Work at height has its own section below.
+          </p>
+          <p>
+            <strong>Electrical safety training:</strong> On-site electrical safety training for plant and maintenance
+            staff working around panels and cables: shock, arc flash, LOTO, isolation, proving dead, and emergency
+            response. It does not make anyone a licensed electrician.
           </p>
           <p>
             Read our guide to <a href="/resources/confined-space-entry-training">confined space entry training in India</a>.
@@ -231,6 +235,11 @@ export default function SafetyTrainingLeadershipPage() {
             For operators of material handling equipment (MHE) and container handling equipment (CHE) in warehouses,
             factories, ports and container freight stations. Classroom first, then a practical assessment at your site
             where we agree it.
+          </p>
+          <p>
+            <strong>Forklift &amp; MHE operator safety training:</strong> On-site initial and refresher training for plant
+            and warehouse operators: pre-shift checks, load and mast stability, pedestrians, ramps, reversing, parking,
+            and battery or LPG handling.
           </p>
           <p>
             We cover forklifts, EOT cranes and mobile cranes. Rigging, slinging and signalling are covered for the
