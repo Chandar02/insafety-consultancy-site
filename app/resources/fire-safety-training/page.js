@@ -36,7 +36,7 @@ const jsonLd = {
       "headline": "Fire Safety Training in India: Law & Site Checklist",
       "description": "Fire safety training in India: who needs it, what it covers and how often to repeat it, plus Maharashtra law, drills, Form B and a 6-point checklist.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-28",
       "author": {
         "@type": "Person",
         "name": "Chandarsingh Mehta",

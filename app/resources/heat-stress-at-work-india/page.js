@@ -36,7 +36,7 @@ const jsonLd = {
       "headline": "Heat Stress at Work in India: Law, WBGT and Site Checks",
       "description": "Heat stress law in India, WBGT, and the workers nobody is watching. Practical fixes for hot sites, and six questions to ask about your own.",
       "datePublished": "2026-12-25",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-28",
       "author": {
         "@type": "Person",
         "name": "Chandarsingh Mehta",

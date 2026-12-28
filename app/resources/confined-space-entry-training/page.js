@@ -36,7 +36,7 @@ const jsonLd = {
       "headline": "Confined Space Entry Training in India: Law & Checklist",
       "description": "Confined space entry training in India: national law, Maharashtra as a worked example, gas testing, permits, rescue and a 6-point site checklist.",
       "datePublished": "2026-12-24",
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-28",
       "author": {
         "@type": "Person",
         "name": "Chandarsingh Mehta",
