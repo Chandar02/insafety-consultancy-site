@@ -156,6 +156,7 @@ export default function PermitLotoArticle() {
 <h2>How long is a work permit valid?</h2>
 <p>Issue it for one shift. If the job carries over, the incoming issuer and executor check the site and revalidate it before work restarts. Raise a new permit if the job, location or hazards change.</p>
 <p>My rule is that a permit never runs beyond 24 hours. That&rsquo;s good practice, not law. OISD-STD-105 allows longer validity for some oil and gas work, such as plant turnarounds, but I wouldn&rsquo;t let that replace a fresh look at the job.</p>
+<p>IS 17893 caps extension at seven calendar days in clause 10.1.1, but its annexes allow up to 15 or 30 days for some shutdown, blanket and construction work. I still wouldn&rsquo;t go past 24 hours.</p>
 <h2>Emergency while the permit is live</h2>
 <ol>
 <li>Stop work. Shut off gas cylinders and ignition sources only if it&rsquo;s safe and takes seconds.</li>
@@ -193,6 +194,7 @@ export default function PermitLotoArticle() {
 <p>Under the OSH Code, 2020, every employer it covers must keep the workplace free of hazards likely to cause injury or occupational disease, and provide a safe working environment so far as reasonably practicable (section 6(1)(a) and (d)). This includes warehouses it covers. Section 6(2)(a) adds safe plant and systems of work, particularly for factories, mines, docks, construction and plantations.</p>
 <p>For electrical work, the <a href="https://www.dgms.gov.in/writereaddata/UploadFile/CentralElectricity2023.pdf">CEA Safety and Electric Supply Regulations, 2023</a> apply to supply and use. Regulation 21(3) and Schedule I require designated people, a permit to work, and the line or apparatus isolated from all sources of energy, de-energised and earthed.</p>
 <p>Oil and gas sites also work to OISD-STD-105, Work Permit System (August 2023). Elsewhere it&rsquo;s a good benchmark, not a law.</p>
+<p>There&rsquo;s also a national code of practice for permits, IS 17893:2023. It covers cold work, hot work, vessel entry, excavation, electrical, work at height and radiography. I haven&rsquo;t found a law that makes it compulsory, so I treat it as a good benchmark.</p>
 <p>Section 143(3) of the Code keeps rules made under the old Factories Act in force where they don&rsquo;t contradict it. That matters for the next section.</p>
 <h2>Worked example: Maharashtra</h2>
 <p><em>Other States have their own rules. Check what applies where your site is.</em></p>
