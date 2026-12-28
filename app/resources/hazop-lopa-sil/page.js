@@ -82,6 +82,10 @@ export default function HazopLopaSilArticle() {
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>“We have 100 P&amp;IDs. Can you finish in three days? We need the report for DISH.”</p>
 <p>Do the sum. Three full eight-hour days with no breaks gives about 14 minutes a drawing. That’s enough to fill a worksheet. It isn’t enough to find out what can go wrong.</p>
+<h2>What is HAZOP?</h2>
+<p>HAZOP stands for Hazard and Operability study. A team goes through your process drawings section by section and asks what happens if something goes wrong, such as no flow or too much pressure.</p>
+<h2>HAZID or HAZOP?</h2>
+<p>HAZID is the early, wide look for what could cause harm. HAZOP is the detailed check of how the process can go wrong, once the drawings are ready. A running plant can need it too.</p>
 <h2>Three studies, three questions</h2>
 <div className={styles.tableWrap}>
 <table>

@@ -122,8 +122,8 @@ export default function HeatStressArticle() {
 </div>
 <p>The rule has provisos for humid days outdoors and for radiant heat, so read it in full. Wet-bulb isn&rsquo;t the same as WBGT. Rule 39 also asks for at least five litres of drinking water a day for each worker. Maharashtra&rsquo;s new OSH rules were still in draft when this was written, so as I read section 143(3), these rules still apply.</p>
 <h3>Worked example: a factory in Gujarat</h3>
-<p>The old Gujarat Factories Rules, 1963 had their own wet-bulb table. The <a href="https://www.lawrbit.com/wp-content/uploads/2025/11/gujarat-occupational-safety-health-and-working-conditions-rules-2025.pdf">Gujarat OSH Rules, 2025</a> replaced those rules, and I haven&rsquo;t found a wet-bulb or temperature limit in the new ones as published in June 2025.</p>
-<p>That doesn&rsquo;t leave the plant head free. The section 6 duty still applies. And in past summers Gujarat has told employers to cut outdoor work in the sun between 1 pm and 4 pm, for example <a href="https://deshgujarat.com/2025/04/11/gujarat-govt-issues-advisory-to-minimize-direct-sun-exposure-for-workers-during-afternoons/">from April to June 2025</a>. These notices are issued season by season, so check this year&rsquo;s.</p>
+<p>The old Gujarat Factories Rules, 1963 had their own wet-bulb table. The Gujarat OSH Rules, 2025 replaced those rules, and I haven&rsquo;t found a wet-bulb or temperature limit in the new ones as published in June 2025. I read a private website’s copy, so check the Gazette.</p>
+<p>That doesn&rsquo;t leave the plant head free. The section 6 duty still applies. And in past summers Gujarat has told employers to cut outdoor work in the sun between 1 pm and 4 pm, for example from April to June 2025. These notices are issued season by season, so check this year&rsquo;s.</p>
 <p>So a Gujarat plant has to set its own trigger, write it down and be able to defend it.</p>
 <h2>The worker nobody is watching</h2>
 <p>Ask who is doing the hottest job on your site. On many sites it&rsquo;s a contract worker who has come from another State.</p>
