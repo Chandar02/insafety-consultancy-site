@@ -181,6 +181,13 @@ export default function PermitLotoArticle() {
 </tbody>
 </table>
 </div>
+<h2>Permit to work format (Excel and PDF)</h2>
+<div className={styles.download}>
+  <p>One job, one permit, on two A4 pages: hazards, isolation and tryout, gas test, crew briefing, handover and closure. It&rsquo;s a good practice format, not a statutory form. Change it to fit your site and your State rules.</p>
+  <p><a href="/downloads/insafety-permit-to-work-format.xlsx" download>Download in Excel</a></p>
+  <p><a href="/downloads/insafety-permit-to-work-format.pdf" download>Download as PDF</a> to print</p>
+</div>
+
 <h2>What does the law ask across India?</h2>
 <p>Under the OSH Code, 2020, every employer it covers must keep the workplace free of hazards likely to cause injury or occupational disease, and provide a safe working environment so far as reasonably practicable (section 6(1)(a) and (d)). This includes warehouses it covers. Section 6(2)(a) adds safe plant and systems of work, particularly for factories, mines, docks, construction and plantations.</p>
 <p>For electrical work, the <a href="https://www.dgms.gov.in/writereaddata/UploadFile/CentralElectricity2023.pdf">CEA Safety and Electric Supply Regulations, 2023</a> apply to supply and use. Regulation 21(3) and Schedule I require designated people, a permit to work, and the line or apparatus isolated from all sources of energy, de-energised and earthed.</p>
