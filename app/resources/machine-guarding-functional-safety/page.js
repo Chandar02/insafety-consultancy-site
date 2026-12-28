@@ -191,7 +191,7 @@ export default function MachineGuardingArticle() {
 </ul>
 
 <h2>How I help (plus a floor checklist)</h2>
-<p>I am not a DISH-recognised competent person for statutory examinations, and I don&rsquo;t sell guarding hardware. What I do is walk your shop floor, find the real guarding and interlock gaps before an accident or audit does, and give you a prioritised fix list with practical options. I bring in my functional safety associate where PL or SIL circuit verification is needed.</p>
+<p>I am not a DISH-recognised competent person for statutory examinations, and I don&rsquo;t sell guarding hardware. If you need it, I can recommend suppliers I know in India. What I do is walk your shop floor, find the real guarding and interlock gaps before an accident or audit does, and give you a prioritised fix list with practical options. I bring in my functional safety associate where PL or SIL circuit verification is needed.</p>
 <p><a href="/downloads/insafety-machine-guarding-checklist.xlsx" download>Download the shop-floor machine guarding checklist (Excel)</a></p>
 
 <h2>Questions buyers ask</h2>
