@@ -37,7 +37,11 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources`,
-      lastModified: "2026-12-27",
+      lastModified: "2026-12-28",
+    },
+    {
+      url: `${baseUrl}/resources/fire-noc-national-building-code`,
+      lastModified: "2026-12-28",
     },
     {
       url: `${baseUrl}/resources/is-14489-safety-audit`,

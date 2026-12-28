@@ -38,6 +38,16 @@ export const metadata = {
    ─────────────────────────────────────────────────────────── */
 const articles = [
   {
+    topic: "Fire NOC",
+    slug: "fire-noc-national-building-code",
+    title: "Fire NOC in India",
+    subtitle: "National Building Code and SP 7 Checks",
+    description:
+      "Who issues it in Maharashtra, documents and fees, and six checks before you apply or renew.",
+    date: "2026-12-28",
+    readingTime: "6 min read",
+  },
+  {
     topic: "Risk Assessment",
     slug: "safety-risk-assessment",
     title: "Safety Risk Assessment",
@@ -172,6 +182,13 @@ const articles = [
 /* Card icons: white line with a gold accent, on a navy tile. */
 const gold = "#ffc107";
 const icons = {
+  "fire-noc-national-building-code": (
+    <>
+      <path d="M10 6h20l8 8v28H10z" />
+      <path d="M30 6v8h8" />
+      <path d="M24 19c6 7 8 10 8 13a8 8 0 0 1-16 0c0-3 2-5 4-7 0 3 1 4 3 4 2-2 1-6 1-10z" stroke={gold} />
+    </>
+  ),
   "incident-investigation-rca": (
     <>
       <circle cx="21" cy="21" r="14" />
