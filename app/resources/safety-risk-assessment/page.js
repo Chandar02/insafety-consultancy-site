@@ -103,7 +103,7 @@ export default function RiskAssessmentArticle() {
 </table>
 </div>
 <p>They build on each other. A serious line in the register should lead to a deeper study, not a bigger number in the same box.</p>
-<p>A word on &ldquo;HIRA&rdquo;. On most sites it means the register. <a href="https://law.resource.org/pub/in/bis/S02/is.15656.2006.pdf">IS 15656:2006</a>, the Indian code on hazard identification and risk analysis, means far more: a study for process plants that works through consequences, accident frequency and risk. Ask which one is wanted before you quote or buy.</p>
+<p>A word on &ldquo;HIRA&rdquo;. On most sites it means the register. IS 15656:2006, the Indian code on hazard identification and risk analysis, means far more: a study for process plants that works through consequences, accident frequency and risk. Ask which one is wanted before you quote or buy.</p>
 <p>How to run a HAZOP or LOPA is a subject of its own. This page is about when to pick them. For what makes the study worth trusting, see <a href="/resources/hazop-lopa-sil">HAZOP, LOPA and SIL</a>.</p>
 <h2>Risk assessment services we provide</h2>
 <ul>

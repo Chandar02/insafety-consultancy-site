@@ -65,7 +65,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/safety-risk-assessment`,
-      lastModified: "2026-12-25",
+      lastModified: '2026-12-28',
     },
     {
       url: `${baseUrl}/resources/hazop-lopa-sil`,

@@ -61,7 +61,7 @@ const jsonLd = {
           "name": "What is a confined space?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A tank, vessel, pit, chamber, silo or similar space where hazards to a person inside exist or can develop. ETP and STP tanks are included in DISH’s examples."
+            "text": "A tank, vessel, pit, chamber, silo or similar space where hazards to a person inside exist or can develop. ETP and STP tanks are included in DISH Maharashtra’s examples."
           }
         },
         {
@@ -69,7 +69,7 @@ const jsonLd = {
           "name": "What oxygen level is acceptable for entry?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "DISH Circular 16 of 2020 gives more than 19.5% and less than 23.5% by volume."
+            "text": "In Maharashtra, DISH Circular 16 of 2020 gives more than 19.5% and less than 23.5% by volume. Check the limit your own State applies."
           }
         },
         {
@@ -226,9 +226,9 @@ export default function ConfinedSpaceArticle() {
 <p>The 2013 Rules allow manual sewer cleaning only in limited exceptions, even with protective gear. In Balram Singh v Union of India (20 October 2023), the Supreme Court raised compensation for a sewer death to Rs 30 lakh. Use machines. Where an exception applies, follow the Rules in full. IS 11972:1987 covers safety precautions for entering a sewerage system.</p>
 <h2>Confined space entry: common questions</h2>
 <h3>What is a confined space?</h3>
-<p>A tank, vessel, pit, chamber, silo or similar space where hazards to a person inside exist or can develop. ETP and STP tanks are included in DISH’s examples.</p>
+<p>A tank, vessel, pit, chamber, silo or similar space where hazards to a person inside exist or can develop. ETP and STP tanks are included in DISH Maharashtra’s examples.</p>
 <h3>What oxygen level is acceptable for entry?</h3>
-<p>DISH Circular 16 of 2020 gives more than 19.5% and less than 23.5% by volume.</p>
+<p>In Maharashtra, DISH Circular 16 of 2020 gives more than 19.5% and less than 23.5% by volume. Check the limit your own State applies.</p>
 <h3>Is breathing apparatus needed if the gas test is clean?</h3>
 <p>In Maharashtra factories, the circular asks for self-contained breathing apparatus and a belt with a rope for the person entering, as well as the test certificate.</p>
 <h3>Is a work permit required?</h3>
