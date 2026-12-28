@@ -79,7 +79,6 @@ export default function HazopLopaSilArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>“We have 100 P&amp;IDs. Can you finish in three days? We need the report for DISH.”</p>

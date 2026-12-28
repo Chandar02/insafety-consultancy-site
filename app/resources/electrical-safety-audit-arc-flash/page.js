@@ -67,7 +67,6 @@ export default function ElectricalAuditArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>Electrical Safety Audit and Arc Flash Study in India: What to Ask For</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 26 December 2026.</em></p>
 <p>The label on the main LT panel says 4.8 cal/cm&sup2;, dated 2019. The transformer upstream has since been replaced with a bigger one. A technician is about to rack a breaker in 8 cal/cm&sup2; PPE. Is that enough? Nobody can say, and nobody can find the study.</p>

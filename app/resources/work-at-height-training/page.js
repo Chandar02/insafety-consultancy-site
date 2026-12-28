@@ -115,7 +115,6 @@ export default function WorkAtHeightArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>Work at Height Training in India: Legal Requirements, Diagnosis and Fall Protection</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 <p>A lot of Work at Height training in India starts in the wrong place. Someone shows you how to wear a full-body harness, plays a fall video and hands out certificates. A fortnight later a contractor walks onto an asbestos sheet with no crawling board. Or he clips his lanyard at knee height, where it hasn&rsquo;t got room to work.</p>

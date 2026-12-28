@@ -79,7 +79,6 @@ export default function PermitLotoArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>A fitter has a signed permit to work (PTW) in his pocket. The pump he&rsquo;s opening can still be started from the control room.</p>

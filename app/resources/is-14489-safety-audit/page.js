@@ -67,7 +67,6 @@ export default function SafetyAuditArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>IS 14489 Safety Audit in India: What a Useful Report Contains</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 26 December 2026.</em></p>
 <p>A reactor running an exothermic reaction has no pressure gauge. The audit says fit one. Six months later there&rsquo;s still no gauge, because the plant has been safe for decades.</p>

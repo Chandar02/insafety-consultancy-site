@@ -68,7 +68,6 @@ export default function MsihcArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>MSIHC Safety Audit and Hazardous Chemical Storage in India: What to Check</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 27 December 2026.</em></p>
 <p>Think of drums of hydrochloric acid kept next to sodium hypochlorite, with one drain for both. Every drum has a label. The papers are in order. Then a forklift hits them. The two liquids mix and can give off chlorine gas.</p>

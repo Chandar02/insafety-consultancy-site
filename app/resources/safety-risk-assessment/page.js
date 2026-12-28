@@ -80,7 +80,6 @@ export default function RiskAssessmentArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>Picture an ammonia cold store with a tidy risk register. &ldquo;Ammonia leak&rdquo; is there, scored and coloured, with PPE and training as the controls. Now ask how far the gas would travel, and who&rsquo;s in the packing hall on night shift.</p>

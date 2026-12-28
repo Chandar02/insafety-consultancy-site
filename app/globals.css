@@ -685,3 +685,34 @@ h1, h2, h3, h4, h5, h6 {
   .header-logo-badge img { width: 27px; height: 27px; }
   .main-header .site-tagline { font-size: 0.56rem; }
 }
+
+/* Back-to-list button in the top bar, article pages only, where the menu is a hamburger */
+.header-back { display: none; }
+@media (max-width: 992px) {
+  .header-back {
+    display: inline-flex;
+    align-items: center;
+    position: absolute;
+    right: 56px;
+    top: 50%;
+    transform: translateY(-50%);
+    min-height: 40px;
+    padding: 0 10px;
+    border: 1px solid var(--accent-yellow);
+    border-radius: 6px;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+}
+@media (min-width: 601px) and (max-width: 992px) {
+  /* wider screens: sit in the row, just left of the hamburger */
+  .header-back { position: static; transform: none; margin-left: auto; margin-right: 12px; }
+}
+@media (max-width: 600px) {
+  /* line up with the hamburger, which sits at the top of the bar on phones */
+  .header-back { top: calc(env(safe-area-inset-top, 0px) + 3px); transform: none; min-height: 34px; }
+  /* keep the tagline clear of the button on narrow phones */
+  .main-header.has-back .site-tagline { max-width: calc(100vw - 232px); }
+}

@@ -90,7 +90,6 @@ export default function FireNocArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 28 December 2026.</em></p>
 <p>A warehouse is ready to open and waiting for its fire NOC. The racks are in and the pumps run. Then the approval stalls, because the drawing that was cleared doesn’t match the building that got built. A mezzanine went in later and nobody told the fire department.</p>

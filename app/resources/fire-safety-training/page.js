@@ -131,7 +131,6 @@ export default function FireSafetyArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 <p>A yearly extinguisher demo on the lawn is where most fire training starts and stops. People enjoy it. They put out a small tray fire in calm weather, with the right extinguisher already in their hand and someone coaching them.</p>

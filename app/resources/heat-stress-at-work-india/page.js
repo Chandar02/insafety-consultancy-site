@@ -99,7 +99,6 @@ export default function HeatStressArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>Heat Stress at Work in India: The Law, WBGT and What to Check</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>An EOT crane operator sits above a ladle of molten steel. The heat rises to him, and he can&rsquo;t walk away with that load on the hook. If he blacks out, what happens to the ladle?</p>

@@ -79,7 +79,6 @@ export default function IncidentInvestigationArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 27 December 2026.</em></p>
 <p>A maintenance fitter loses two fingers clearing a jammed conveyor chute on a night shift. Within 48 hours the report is closed. “Worker bypassed the guard and did not follow LOTO. Operator carelessness.” He gets a warning letter, his team gets a 30-minute toolbox talk, and a sign goes up on the chute.</p>

@@ -107,7 +107,6 @@ export default function ConfinedSpaceArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>Confined Space Entry Training in India: Legal Requirements, Diagnosis and Rescue</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 <p>A man bends over in a pit and doesn’t get up. His mate sees it and climbs straight down to help. Now there are two casualties, and the second one walked in with his eyes open.</p>

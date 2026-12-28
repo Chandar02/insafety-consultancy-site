@@ -151,7 +151,6 @@ export default function DefensiveDrivingArticle() {
   return (
     <>
       <article className={styles.article}>
-<BackToResources />
         {/* ---- TITLE ---- */}
         <h1>
           Defensive Driving Training for Industrial Fleets: Smith System Principles, Indian Road

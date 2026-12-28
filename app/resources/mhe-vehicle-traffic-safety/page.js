@@ -99,7 +99,6 @@ export default function SiteTrafficArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<BackToResources />
 <h1>MHE and Vehicle Traffic Safety in Plants and Warehouses: Legal Requirements, Diagnosis and Layout Fixes</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>It&rsquo;s ten minutes to shift change. A truck is reversing into the dispatch bay, and a man with his tiffin in hand cuts behind it. He knows there&rsquo;s a marked walkway. It goes the long way round.</p>
