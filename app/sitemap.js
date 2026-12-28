@@ -44,6 +44,10 @@ export default function sitemap() {
       lastModified: "2026-12-28",
     },
     {
+      url: `${baseUrl}/resources/process-safety-management`,
+      lastModified: "2026-12-28",
+    },
+    {
       url: `${baseUrl}/resources/is-14489-safety-audit`,
       lastModified: "2026-12-26",
     },
