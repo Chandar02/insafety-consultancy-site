@@ -1,6 +1,7 @@
 // app/resources/defensive-driving-training/page.js
 "use client";
 
+import BackToResources from "../../../components/BackToResources";
 import { useState } from "react";
 import styles from "./page.module.css";
 import ContactFooter from "@/components/ContactFooter";
@@ -540,7 +541,8 @@ export default function DefensiveDrivingArticle() {
           </ul>
         </div>
         <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

@@ -1,4 +1,5 @@
 // app/resources/permit-to-work-loto/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -235,7 +236,8 @@ export default function PermitLotoArticle() {
 <h2>Want your permit system tested on the floor?</h2>
 <p>Send us your permit forms, isolation procedure and the jobs that worry you. We&rsquo;ll tell you where to start. <a href="#contact">Ask us</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

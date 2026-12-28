@@ -1,4 +1,5 @@
 // app/resources/is-14489-safety-audit/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -192,7 +193,8 @@ export default function SafetyAuditArticle() {
 <p>Tell me your State, what you make or store, and what happened to your last report. <a href="#contact">Get in touch</a>.</p>
 <p>See our <a href="/safety-audits-management-systems#safety-audit">safety audit service</a>, the guide to <a href="/resources/safety-risk-assessment">safety risk assessment</a> and <a href="/electrical-safety-audit">electrical safety audits</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site before you act.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

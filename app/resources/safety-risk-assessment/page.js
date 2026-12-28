@@ -1,4 +1,5 @@
 // app/resources/safety-risk-assessment/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -161,7 +162,8 @@ export default function RiskAssessmentArticle() {
 <h2>Not sure which method you need?</h2>
 <p>Send us your process, chemicals and quantities, site layout, existing register and why you need the study. We&rsquo;ll tell you where to start. <a href="#contact">Ask us</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

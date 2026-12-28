@@ -1,4 +1,5 @@
 // app/resources/msihc-safety-audit-chemical-storage/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import Checker from "./Checker";
 import styles from "./page.module.css";
@@ -235,7 +236,8 @@ export default function MsihcArticle() {
 <p>Tell me your State, your chemicals, and the maximum quantity of each. <a href="#contact">Ask for a chemical storage site check</a>.</p>
 <p>See our <a href="/safety-audits-management-systems">safety audits</a> and <a href="/major-hazard-risk-studies">major hazard risk studies</a>, and read the <a href="/resources/is-14489-safety-audit">IS 14489 safety audit guide</a>, <a href="/resources/safety-risk-assessment">safety risk assessment</a> and <a href="/resources/hazop-lopa-sil">HAZOP, LOPA and SIL</a>.</p>
 <p><em>General guidance, correct as of December 2026. It is not legal advice. Check the latest Gazette and your State’s rules before you act.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

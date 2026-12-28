@@ -1,4 +1,5 @@
 // app/resources/mhe-vehicle-traffic-safety/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -191,7 +192,8 @@ export default function SiteTrafficArticle() {
 <h2>Start with a site walk</h2>
 <p>Send us your site layout, shift timings, vehicle types and busiest loading hours. We&rsquo;ll tell you which crossings to look at first. <a href="#contact">Ask for a site walk</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />
