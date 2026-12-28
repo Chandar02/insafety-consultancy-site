@@ -118,7 +118,7 @@ function Scorecard() {
     resultText = `${score}/10 \u2014 Structural gaps. The classroom piece may be strong, but post-training follow-through or risk assessment is likely missing.`;
   } else if (score >= 1) {
     resultClass = styles.scoreWeak;
-    resultText = `${score}/10 \u2014 Compliance exercise. This programme ticks a box but is unlikely to change driving behaviour or reduce incidents.`;
+    resultText = `${score}/10 \u2014 Mostly paperwork. This programme ticks a box but is unlikely to change driving behaviour or reduce incidents.`;
   }
 
   return (
@@ -158,15 +158,14 @@ export default function DefensiveDrivingArticle() {
         <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 
         {/* ---- HOOK ---- */}
-        <h2>506 Deaths a Day in 2025. Your Fleet Is Part of That Number.</h2>
+        <h2>506 People Died on Indian Roads Every Day in 2025</h2>
         <p>
           India recorded 5,03,945 road accidents in 2025, resulting in 1,84,769 fatalities and
           injuries to 4,94,321 people, according to MoRTH&rsquo;s <em>Road Accidents in India 2025</em>{" "}
           report. That&rsquo;s 506 lives lost every day, up from 485 daily in 2024.
         </p>
         <p>
-          For anyone running an industrial fleet or planning road safety training for employees, three numbers from that report should keep you up
-          at night.
+          If you run a fleet or plan road safety training for your people, look at these three numbers from the report.
         </p>
 
         {/* ---- STAT STRIP ---- */}
@@ -214,18 +213,16 @@ export default function DefensiveDrivingArticle() {
         <p>
           A pharma cold-chain fleet running refrigerated LCVs on the Mumbai&ndash;Pune Expressway at
           3&nbsp;AM has nothing in common with an in-plant forklift operation at a steel works. A
-          defensive driving programme that doesn&rsquo;t start with the organisation&rsquo;s actual
-          transportation risk profile is a compliance exercise, not a safety intervention.
+          programme that hasn&rsquo;t looked at your own routes and vehicles first will mostly produce certificates.
         </p>
         <p>
           The analogy is medical. A good doctor spends 80% of the consultation diagnosing. The
           prescription takes 20% of the time and works because it&rsquo;s
-          aimed at what&rsquo;s actually wrong. Generic defensive driving training is the equivalent
-          of prescribing paracetamol for every patient who walks in.
+          aimed at what&rsquo;s actually wrong. Giving every fleet the same slides is like handing every patient paracetamol.
         </p>
 
         {/* ---- SMITH SYSTEM ---- */}
-        <h2>The Smith System: Five Principles That Actually Prevent Crashes</h2>
+        <h2>The Smith System: Five Habits Behind the Wheel</h2>
         <p>
           The Smith System was developed in the United States in 1952 by Harold Smith. It is used by commercial fleets, and it teaches drivers to see hazards early and keep space.
         </p>
@@ -328,7 +325,7 @@ export default function DefensiveDrivingArticle() {
         {/* ---- VEHICLE ADAPTATION ---- */}
         <h2>Adapting the Smith System by Vehicle Category</h2>
         <p>
-          A single training deck applied identically to all vehicle types is lazy consulting. Each vehicle category has distinct risk profiles, and heavy vehicle driver safety is not car safety on a bigger scale.
+          A trailer driver and a sales manager in a sedan don&rsquo;t face the same risks. So don&rsquo;t put them through the same deck.
         </p>
         <div className={styles.vehicleGrid}>
           {vehicles.map((v, i) => (
@@ -347,10 +344,9 @@ export default function DefensiveDrivingArticle() {
         </div>
 
         {/* ---- IN-PLANT ---- */}
-        <h2>In-Plant Vehicle Safety: The Overlooked Risk</h2>
+        <h2>Don&rsquo;t Forget the Vehicles Inside Your Gate</h2>
         <p>
-          Most organisations treat road safety and in-plant vehicle safety as separate problems.
-          They&rsquo;re not. The same driver behaviour principles apply. But the consequences inside
+          Many sites hand road safety to one team and plant traffic to another. I&rsquo;d look at them together, because the same driving habits matter in both. The consequences inside
           a plant are often worse because the pedestrian density is higher, escape routes are
           narrower, and the vehicles carry loads that multiply impact force.
         </p>
@@ -358,18 +354,15 @@ export default function DefensiveDrivingArticle() {
         <ul className={styles.inPlantList}>
           <li>
             <strong>Traffic risk zoning.</strong> Map every PIV movement path. Classify zones by
-            pedestrian density and vehicle speed. Assign speed limits by zone, not by vehicle type. A
-            15&nbsp;km/h blanket limit across an entire plant is an admission that nobody has studied
-            the actual traffic pattern.
+            pedestrian density and vehicle speed. Assign speed limits by zone, not by vehicle type. If you have one 15&nbsp;km/h limit for the whole plant, ask whether anyone has studied how traffic really moves.
           </li>
           <li>
             <strong>Pedestrian separation.</strong> Physical barriers where possible. Painted
-            walkways where barriers aren&rsquo;t feasible. But never rely on paint alone. If a
-            forklift can cross the painted line, the line doesn&rsquo;t protect anyone. Bollards do.
+            walkways where barriers aren&rsquo;t feasible. But never rely on paint alone. A forklift can drive straight over a painted line, so put bollards or barriers where people could get hit.
           </li>
           <li>
             <strong>Reversing protocol.</strong> Reversing is a high-risk movement. Spotter requirements, reversing cameras, audible alarms, and
-            designated reversing areas are not optional extras. They&rsquo;re the minimum.
+            designated reversing areas. Treat these as the minimum.
           </li>
           <li>
             <strong>Competency assessment.</strong> An employee who holds a driving licence from an
@@ -386,11 +379,10 @@ export default function DefensiveDrivingArticle() {
         </p>
 
         {/* ---- MEASURING OUTCOMES ---- */}
-        <h2>Measuring Training Outcomes: Beyond the Happy Sheet</h2>
+        <h2>Did the Training Change How They Drive?</h2>
         <p>
           End-of-session feedback forms only tell you whether participants liked the trainer, not
-          whether they can drive more safely. A defensive driving programme that doesn&rsquo;t track
-          behavioural change over 90 days hasn&rsquo;t been evaluated at all.
+          whether they can drive more safely. If nobody checks how they drive 90 days later, you don&rsquo;t know whether it worked.
         </p>
         <p>
           The four levels below follow the Kirkpatrick model of training evaluation.
@@ -456,11 +448,11 @@ export default function DefensiveDrivingArticle() {
 
         {/* ---- WHAT TO LOOK FOR ---- */}
         <h2>What to Look for in a Defensive Driving Training Provider</h2>
-        <p>Not all providers are equal. Here&rsquo;s what separates credible fleet safety training from a tick-box exercise:</p>
+        <p>Here&rsquo;s what I&rsquo;d ask before hiring anyone, including us.</p>
         <p>
           <strong>They diagnose before they prescribe.</strong> A provider who sends you a standard
           proposal before reviewing your fleet composition, route profiles, incident history, and
-          telematics data is selling an off-the-shelf course rather than addressing your actual risk.
+          telematics data is selling you a ready-made course.
         </p>
         <p>
           <strong>They adapt the methodology to Indian conditions.</strong> The Smith System was
@@ -469,14 +461,13 @@ export default function DefensiveDrivingArticle() {
           the specific vehicle types in your fleet.
         </p>
         <p>
-          <strong>They measure outcomes, not outputs.</strong> Ask whether they measure success by
+          <strong>They check what changed.</strong> Ask whether they measure success by
           training hours delivered or by a measurable drop in harsh braking and incidents at 90 days.
         </p>
         <p>
-          <strong>They address in-plant and on-road as a continuum.</strong> If your training
+          <strong>They can cover the road and the plant.</strong> If your training
           provider handles highway driving but refers you to someone else for forklift operations,
-          they don&rsquo;t understand transportation risk. It&rsquo;s one risk, expressed differently
-          by vehicle type and operating environment.
+          ask how the two will be joined up. It&rsquo;s the same person at risk, whichever vehicle is involved.
         </p>
 
         {/* ---- FAQ ---- */}

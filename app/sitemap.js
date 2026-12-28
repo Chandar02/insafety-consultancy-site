@@ -61,7 +61,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/heat-stress-at-work-india`,
-      lastModified: "2026-12-27",
+      lastModified: "2026-12-28",
     },
     {
       url: `${baseUrl}/resources/safety-risk-assessment`,
@@ -69,7 +69,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/hazop-lopa-sil`,
-      lastModified: "2026-12-25",
+      lastModified: "2026-12-28",
     },
     {
       url: `${baseUrl}/resources/permit-to-work-loto`,
