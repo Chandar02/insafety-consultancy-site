@@ -57,7 +57,7 @@ export default function OrganizationSchema() {
     "email": "chandarsingh@insafetyservices.com",
     "telephone": "+91-90827-66847",
     "sameAs": [
-      "https://www.linkedin.com/in/chandarsingh-mehta-3232516",
+      "https://www.linkedin.com/in/insafety-chandar/",
       "https://www.linkedin.com/company/insafety-services"
     ],
     "vatID": "27ABXPM5408L1ZX",

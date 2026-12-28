@@ -78,7 +78,7 @@ export default function ContactFooter() {
                     </p>
                     <p style={{ margin: '10px 0', color: whiteText, fontSize: '1.02em', lineHeight: '1.6' }}>
                         <span style={{ fontWeight: 'bold', color: whiteText, marginRight: '5px' }}>LinkedIn:</span>
-                        <Link href="https://linkedin.com/in/chandarsingh-mehta-3232516" target="_blank" rel="noopener noreferrer" style={{ color: linkColor, textDecoration: 'none' }}>View Profile</Link>
+                        <Link href="https://www.linkedin.com/in/insafety-chandar/" target="_blank" rel="noopener noreferrer" style={{ color: linkColor, textDecoration: 'none' }}>View Profile</Link>
                     </p>
 
                     {/* ELEVATED VENDOR COMPLIANCE BOX */}

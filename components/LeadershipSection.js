@@ -216,7 +216,7 @@ export default function LeadershipSection() {
                     <strong>Mobile:</strong> +91 90827 66847
                 </p>
                 <p style={{ margin: '5px 0 20px 0', color: '#555', lineHeight: '1.7', fontSize: '1.02em' }}>
-                    <strong>LinkedIn:</strong> <Link href="https://linkedin.com/in/chandarsingh-mehta-3232516" target="_blank" rel="noopener noreferrer" style={{ color: accentColor, textDecoration: 'none' }}>linkedin.com/in/chandarsingh-mehta-3232516</Link>
+                    <strong>LinkedIn:</strong> <Link href="https://www.linkedin.com/in/insafety-chandar/" target="_blank" rel="noopener noreferrer" style={{ color: accentColor, textDecoration: 'none' }}>linkedin.com/in/chandarsingh-mehta-3232516</Link>
                 </p>
                 {/* CTA Button */}
                 <a
