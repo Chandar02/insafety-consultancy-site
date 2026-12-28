@@ -215,3 +215,24 @@
     }
   }
 }
+
+/* Tablet and laptop: equal-width topic buttons in a neat grid (phones keep the swipe row) */
+@media (min-width: 641px) {
+  .topics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .topic {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (min-width: 1000px) {
+  .topics {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
