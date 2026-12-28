@@ -1,4 +1,5 @@
 // app/resources/confined-space-entry-training/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -106,6 +107,7 @@ export default function ConfinedSpaceArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>Confined Space Entry Training in India: Legal Requirements, Diagnosis and Rescue</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 <p>A man bends over in a pit and doesn’t get up. His mate sees it and climbs straight down to help. Now there are two casualties, and the second one walked in with his eyes open.</p>
@@ -238,7 +240,8 @@ export default function ConfinedSpaceArticle() {
 <h2>Start with a list of your spaces</h2>
 <p>Send us your confined space list, the jobs done inside them and your current permit. We’ll tell you what to fix first and who needs <a href="/safety-training-leadership">training</a>. <a href="#contact">Ask for a site review</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn’t legal advice. Check the notified text and your own approval conditions.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

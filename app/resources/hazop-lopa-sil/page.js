@@ -1,4 +1,5 @@
 // app/resources/hazop-lopa-sil/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -78,6 +79,7 @@ export default function HazopLopaSilArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>“We have 100 P&amp;IDs. Can you finish in three days? We need the report for DISH.”</p>
@@ -199,7 +201,8 @@ export default function HazopLopaSilArticle() {
 <h2>Planning a study, or sitting on an old one?</h2>
 <p>Send us your P&amp;ID list, the last report and the actions still open. We’ll tell you where to start. <a href="#contact">Ask us</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn’t legal advice. Check the notified text for your site.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

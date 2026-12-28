@@ -1,4 +1,5 @@
 // app/resources/heat-stress-at-work-india/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -98,6 +99,7 @@ export default function HeatStressArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>Heat Stress at Work in India: The Law, WBGT and What to Check</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>An EOT crane operator sits above a ladle of molten steel. The heat rises to him, and he can&rsquo;t walk away with that load on the hook. If he blacks out, what happens to the ladle?</p>
@@ -184,7 +186,8 @@ export default function HeatStressArticle() {
 <p>We measure WBGT where the work happens, map the heat sources, set the criteria your controls have to meet and train your people. Ventilation design and installation stay with your design team and specialists. We fit this into your <a href="/safety-audits-management-systems">safety audits and management system</a> and your <a href="/safety-training-leadership">safety training</a>. <a href="#contact">Talk to us before summer</a>.</p>
 <p>Read also: <a href="/resources/safety-risk-assessment">safety risk assessment</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal or medical advice. Check the notified text for your State.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

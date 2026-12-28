@@ -1,3 +1,4 @@
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -89,6 +90,7 @@ export default function FireNocArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 28 December 2026.</em></p>
 <p>A warehouse is ready to open and waiting for its fire NOC. The racks are in and the pumps run. Then the approval stalls, because the drawing that was cleared doesn’t match the building that got built. A mezzanine went in later and nobody told the fire department.</p>
@@ -228,7 +230,8 @@ export default function FireNocArticle() {
 <p><a href="#contact">Talk to me →</a></p>
 <p>You may also want <a href="/resources/fire-safety-training">Fire Safety Training</a>, <a href="/resources/electrical-safety-audit-arc-flash">Electrical Safety Audit and Arc Flash</a> or <a href="/safety-audits-management-systems">Safety Audits &amp; Management Systems</a>.</p>
 <p><em>This is general guidance, current to December 2026. It isn’t legal advice. Check the notified text and your own approval conditions.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

@@ -1,4 +1,5 @@
 // app/resources/electrical-safety-audit-arc-flash/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -66,6 +67,7 @@ export default function ElectricalAuditArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>Electrical Safety Audit and Arc Flash Study in India: What to Ask For</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 26 December 2026.</em></p>
 <p>The label on the main LT panel says 4.8 cal/cm&sup2;, dated 2019. The transformer upstream has since been replaced with a bigger one. A technician is about to rack a breaker in 8 cal/cm&sup2; PPE. Is that enough? Nobody can say, and nobody can find the study.</p>
@@ -153,7 +155,8 @@ export default function ElectricalAuditArticle() {
 <p>Tell me your State, supply voltage, connected load and what your last report left open. <a href="#contact">Get in touch</a>.</p>
 <p>See our <a href="/electrical-safety-audit">electrical safety audit service</a>, <a href="/resources/permit-to-work-loto">permit to work and LOTO</a>, and the <a href="/resources/is-14489-safety-audit">IS 14489 safety audit guide</a>.</p>
 <p><em>General guidance, current to December 2026. It isn&rsquo;t legal advice. The <a href="https://egazette.gov.in/WriteReadData/2026/271455.pdf">2026 amendment</a> comes into force on 1 April 2027 and mainly covers battery storage. Check the notified text and your State&rsquo;s notifications before you act.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

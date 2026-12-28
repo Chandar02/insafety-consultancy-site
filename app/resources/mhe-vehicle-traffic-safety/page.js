@@ -1,4 +1,5 @@
 // app/resources/mhe-vehicle-traffic-safety/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -98,6 +99,7 @@ export default function SiteTrafficArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>MHE and Vehicle Traffic Safety in Plants and Warehouses: Legal Requirements, Diagnosis and Layout Fixes</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 25 December 2026.</em></p>
 <p>It&rsquo;s ten minutes to shift change. A truck is reversing into the dispatch bay, and a man with his tiffin in hand cuts behind it. He knows there&rsquo;s a marked walkway. It goes the long way round.</p>
@@ -191,7 +193,8 @@ export default function SiteTrafficArticle() {
 <h2>Start with a site walk</h2>
 <p>Send us your site layout, shift timings, vehicle types and busiest loading hours. We&rsquo;ll tell you which crossings to look at first. <a href="#contact">Ask for a site walk</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

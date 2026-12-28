@@ -1,4 +1,5 @@
 // app/resources/incident-investigation-rca/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -78,6 +79,7 @@ export default function IncidentInvestigationArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>{headline}</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 27 December 2026.</em></p>
 <p>A maintenance fitter loses two fingers clearing a jammed conveyor chute on a night shift. Within 48 hours the report is closed. “Worker bypassed the guard and did not follow LOTO. Operator carelessness.” He gets a warning letter, his team gets a 30-minute toolbox talk, and a sign goes up on the chute.</p>
@@ -218,7 +220,8 @@ export default function IncidentInvestigationArticle() {
 <p><a href="#contact">Discuss an investigation or RCA workshop →</a></p>
 <p>See how this fits into <a href="/safety-audits-management-systems#incidents">Safety Audits &amp; Management Systems</a> and <a href="/safety-training-leadership">Safety Training &amp; Leadership</a>. You may also want <a href="/resources/safety-risk-assessment">Safety Risk Assessment</a>, <a href="/resources/permit-to-work-loto">Permit to Work and LOTO</a>, <a href="/resources/hazop-lopa-sil">HAZOP, LOPA &amp; SIL</a> or <a href="/resources/msihc-safety-audit-chemical-storage">MSIHC Safety Audit</a>.</p>
 <p><em>This is general guidance for Indian industry, current to December 2026. It isn’t legal advice. Confirm forms and deadlines against your State’s notified rules.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

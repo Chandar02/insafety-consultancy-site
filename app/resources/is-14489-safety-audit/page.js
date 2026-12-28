@@ -1,4 +1,5 @@
 // app/resources/is-14489-safety-audit/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -66,6 +67,7 @@ export default function SafetyAuditArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>IS 14489 Safety Audit in India: What a Useful Report Contains</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 26 December 2026.</em></p>
 <p>A reactor running an exothermic reaction has no pressure gauge. The audit says fit one. Six months later there&rsquo;s still no gauge, because the plant has been safe for decades.</p>
@@ -192,7 +194,8 @@ export default function SafetyAuditArticle() {
 <p>Tell me your State, what you make or store, and what happened to your last report. <a href="#contact">Get in touch</a>.</p>
 <p>See our <a href="/safety-audits-management-systems#safety-audit">safety audit service</a>, the guide to <a href="/resources/safety-risk-assessment">safety risk assessment</a> and <a href="/electrical-safety-audit">electrical safety audits</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site before you act.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

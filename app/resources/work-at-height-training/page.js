@@ -1,4 +1,5 @@
 // app/resources/work-at-height-training/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -114,6 +115,7 @@ export default function WorkAtHeightArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>Work at Height Training in India: Legal Requirements, Diagnosis and Fall Protection</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 <p>A lot of Work at Height training in India starts in the wrong place. Someone shows you how to wear a full-body harness, plays a fall video and hands out certificates. A fortnight later a contractor walks onto an asbestos sheet with no crawling board. Or he clips his lanyard at knee height, where it hasn&rsquo;t got room to work.</p>
@@ -242,7 +244,8 @@ export default function WorkAtHeightArticle() {
 <p>Start with your own roofs, racks and scaffolds. At InSafety Services we diagnose the site first, then build the training around what we find.</p>
 <p>Have a look at our <a href="/safety-training-leadership">safety training programmes</a> and <a href="/safety-audits-management-systems">safety audits</a>, or <a href="#contact">ask for a site review</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />

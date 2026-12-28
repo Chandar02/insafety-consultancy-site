@@ -1,4 +1,5 @@
 // app/resources/fire-safety-training/page.js
+import BackToResources from "../../../components/BackToResources";
 import ContactFooter from "@/components/ContactFooter";
 import styles from "./page.module.css";
 
@@ -130,6 +131,7 @@ export default function FireSafetyArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
+<BackToResources />
 <h1>Fire Safety Training in India: Legal Requirements, Diagnosis and Emergency Readiness</h1>
 <p><em>By Chandarsingh Mehta, InSafety Services. Law checked on 24 December 2026.</em></p>
 <p>A yearly extinguisher demo on the lawn is where most fire training starts and stops. People enjoy it. They put out a small tray fire in calm weather, with the right extinguisher already in their hand and someone coaching them.</p>
@@ -275,7 +277,8 @@ export default function FireSafetyArticle() {
 <h2>Start with a site walk</h2>
 <p>Send us your occupancy type, floor area, shifts and the date of your last drill. We&rsquo;ll tell you what to look at first and which training your people need. <a href="#contact">Ask for a site walk</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text and your own approval conditions.</em></p>
-      </article>
+      <BackToResources />
+</article>
 
       <div id="contact" className={styles.contactAnchor}>
         <ContactFooter />
