@@ -246,7 +246,8 @@ export default function SafetyTrainingLeadershipPage() {
             people who work around them.
           </p>
           <p>
-            Our certificate records training and assessment against OEM, Indian and international standards. It
+            Our certificate records initial or refresher training, and the assessment where we carry one out,
+            against OEM, Indian and international standards. It
             isn&apos;t a statutory competent person certificate.
           </p>
           <p>
