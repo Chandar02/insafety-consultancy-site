@@ -159,6 +159,7 @@ export default function FireSafetyArticle() {
 <h3>The National Building Code has been replaced. Your approval may not have caught up.</h3>
 <p>BIS withdrew the National Building Code 2016 on 30 April 2026 and published the National Building Construction Standards 2026 (SP 7:2026). Fire and life safety moved to Part F, which describes itself as voluntary.</p>
 <p>Maharashtra&rsquo;s Fire Act still refers to Part 4 of the National Building Code as a minimum. So don&rsquo;t swap editions on your own. Read your Fire Safety Approval, see what it names, and ask the fire authority where it&rsquo;s unclear.</p>
+<p>Applying for a fire NOC, or renewing one? Read our guide to the <a href="/resources/fire-noc-national-building-code">fire NOC and fire safety certificate</a>.</p>
 <h2>Diagnose first, then prescribe</h2>
 <p>My rule is to diagnose 80% and prescribe 20%. Walk the site, on more than one shift, before anyone buys an extinguisher or books a course. Six questions will tell you most of what you need.</p>
 <ol>
@@ -173,7 +174,7 @@ export default function FireSafetyArticle() {
 <p>Stored chemicals that could harm neighbours need more than a fire check. Start with a <a href="/resources/safety-risk-assessment">safety risk assessment</a>.</p>
 <h2>Fire extinguishers and fixed systems</h2>
 <p>For portable and mobile extinguishers, the Indian Standard is IS 2190:2024, which replaced the 2010 edition. It deals with selection, placing, inspection and maintenance. For automatic detection and alarm, it&rsquo;s IS 2189:2026, the fifth revision.</p>
-<p>Factories have their own minimums too. Rule 71-B asks for fire buckets, at least two of 9 litres for every 100 square metres of floor area and not fewer than four on each floor, along with other equipment depending on the risk. Where water can&rsquo;t be used, as with flammable liquids, the buckets hold dry sand or another inert material. The Chief Inspector can relax the bucket requirement in writing. Rule 71-B(9) requires a trained officer to be responsible for maintaining all fire-fighting equipment. Name that person, record their training and name a stand-in.</p>
+<p>Factories have their own minimums too, and they differ by State. Here’s the Maharashtra example, so check your own State’s rule. Rule 71-B of the Maharashtra Factories Rules, 1963 asks for fire buckets, at least two of 9 litres for every 100 square metres of floor area and not fewer than four on each floor, along with other equipment depending on the risk. Where water can&rsquo;t be used, as with flammable liquids, the buckets hold dry sand or another inert material. The Chief Inspector can relax the bucket requirement in writing. Rule 71-B(9) requires a trained officer to be responsible for maintaining all fire-fighting equipment. Name that person, record their training and name a stand-in.</p>
 <h3>Which extinguisher for which fire?</h3>
 <p>Fire classes, ratings and distances below follow IS 2190:2024. The &ldquo;usual choice&rdquo; column is my shorthand. Check the rating marked on the extinguisher before you buy or use it.</p>
 <div className={styles.tableWrap}>

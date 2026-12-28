@@ -73,7 +73,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/permit-to-work-loto`,
-      lastModified: "2026-12-25",
+      lastModified: '2026-12-28',
     },
     {
       url: `${baseUrl}/resources/mhe-vehicle-traffic-safety`,
@@ -81,11 +81,11 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/fire-safety-training`,
-      lastModified: "2026-12-25",
+      lastModified: '2026-12-28',
     },
     {
       url: `${baseUrl}/resources/confined-space-entry-training`,
-      lastModified: "2026-12-25",
+      lastModified: '2026-12-28',
     },
     {
       url: `${baseUrl}/resources/work-at-height-training`,
@@ -93,7 +93,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/defensive-driving-training`,
-      lastModified: "2026-12-27",
+      lastModified: '2026-12-28',
     },
   ];
 }

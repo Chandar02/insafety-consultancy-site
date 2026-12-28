@@ -167,6 +167,7 @@ export default function PermitLotoArticle() {
 <h2>If something goes wrong</h2>
 <p>In my experience, after a lost time injury or a death, DISH and the police ask for the permit. Treat it as evidence. Never backdate it, fill gaps later or sign for a check you didn&rsquo;t make. Keep it with the isolation list and briefing sheet.</p>
 <p>A breach of a safety duty under the OSH Code that causes death can bring the employer up to two years in prison, a fine of at least &#8377;5 lakh, or both (section 103).</p>
+<p>Once people are safe, find out why it happened. See <a href="/resources/incident-investigation-rca">incident investigation and root cause analysis</a>.</p>
 <h2>What each hazard adds to the permit</h2>
 <div className={styles.tableWrap}>
 <table>

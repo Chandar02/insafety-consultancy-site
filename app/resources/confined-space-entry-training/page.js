@@ -179,6 +179,7 @@ export default function ConfinedSpaceArticle() {
 </div>
 <p>For toxic limits, the circular points to the Second Schedule of the Factories Act, 1948, which has since been repealed. Check what your current rules and safety data sheets give, use the stricter figure, and write it on the permit, gas by gas.</p>
 <p>My advice is to test oxygen first, then flammables, then toxics, at the top, middle and bottom. Keep a monitor on the entrant throughout. A clean reading at 9 a.m. doesn’t promise clean air at 11. Never use pure oxygen to freshen a space.</p>
+<p>Tanks and vessels can get very hot, too. See <a href="/resources/heat-stress-at-work-india">heat stress at work</a>.</p>
 <h2>Permit and roles</h2>
 <p><em>Worked example: Maharashtra. Check what your own State asks.</em></p>
 <p>A permit is only as good as the checks behind it. This split of roles is good practice.</p>

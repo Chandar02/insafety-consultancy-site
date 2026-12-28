@@ -380,7 +380,9 @@ export default function DefensiveDrivingArticle() {
         </ul>
         <p>
           Site traffic belongs in your{" "}
-          <a href="/resources/safety-risk-assessment">safety risk assessment</a> too.
+          <a href="/resources/safety-risk-assessment">safety risk assessment</a> too. For layouts
+          and crossings, read{" "}
+          <a href="/resources/mhe-vehicle-traffic-safety">MHE and vehicle traffic safety</a>.
         </p>
 
         {/* ---- MEASURING OUTCOMES ---- */}
