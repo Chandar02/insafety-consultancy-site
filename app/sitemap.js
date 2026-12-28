@@ -40,6 +40,10 @@ export default function sitemap() {
       lastModified: "2026-12-28",
     },
     {
+      url: `${baseUrl}/resources/machine-guarding-functional-safety`,
+      lastModified: "2026-12-28",
+    },
+    {
       url: `${baseUrl}/resources/fire-noc-national-building-code`,
       lastModified: "2026-12-28",
     },

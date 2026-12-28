@@ -118,6 +118,16 @@ const articles = [
     readingTime: "10 min read",
   },
   {
+    topic: "Machine Guarding",
+    slug: "machine-guarding-functional-safety",
+    title: "Machine Guarding",
+    subtitle: "and Functional Safety",
+    description:
+      "What the law asks, PL and SIL in plain terms, and six checks before an audit or purchase.",
+    date: "2026-12-28",
+    readingTime: "6 min read",
+  },
+  {
     topic: "Heat Stress",
     slug: "heat-stress-at-work-india",
     title: "Heat Stress at Work in India",
@@ -252,6 +262,13 @@ const icons = {
       <path d="M24 7v6M7 24h6M35 24h6" />
       <path d="M24 24l8-8" stroke={gold} />
       <path d="M16 34h16" />
+    </>
+  ),
+  "machine-guarding-functional-safety": (
+    <>
+      <path d="M24 5l16 6v12c0 10-7 17-16 20C15 40 8 33 8 23V11z" />
+      <circle cx="24" cy="22" r="6" stroke={gold} />
+      <path d="M24 12v4M24 28v4M14 22h4M30 22h4" stroke={gold} />
     </>
   ),
   "safety-risk-assessment": (
