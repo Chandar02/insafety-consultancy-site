@@ -23,6 +23,7 @@ import WhyChooseUs from '../components/WhyChooseUs';
 import Methodology from '../components/Methodology';
 import RiskCalculator from '../components/RiskCalculator';
 
+import HomeResources from '../components/HomeResources';
 import PhoneFold from '../components/PhoneFold';
 import { FAQS } from '../components/faqData';
 
@@ -69,6 +70,8 @@ export default function Home() {
 </section>
 
         
+        <HomeResources />
+
         {/* FAQ SECTION – Boosts Google Featured Snippets */}
         <section
           id="faq"

@@ -41,7 +41,7 @@ export default function Header() {
         });
 
         navItems.forEach((item) => {
-            const sectionId = item.href.replace("/#", "");
+            const sectionId = item.href === "/resources" ? "resources" : item.href.replace("/#", "");
             const element = document.getElementById(sectionId);
             if (element) {
                 observer.observe(element);
@@ -111,7 +111,7 @@ return () => {
             <nav className={`main-nav ${isMenuOpen ? "nav-open" : ""}`}>
                 <ul className="nav-list">
                     {navItems.map((item) => {
-                        const sectionId = item.href.replace("/#", "");
+                        const sectionId = item.href === "/resources" ? "resources" : item.href.replace("/#", "");
                         // On the home page follow the scroll position. On other pages, highlight
                         // the item that points to that page (MNC Desk), otherwise nothing.
                         const isActive = isHome
