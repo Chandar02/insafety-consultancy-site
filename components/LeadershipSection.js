@@ -36,7 +36,7 @@ export default function LeadershipSection() {
                 textAlign: 'center'
             }}
         >
-            <h2 style={{ fontSize: '2.5em', marginBottom: '10px', color: primaryTextColor }}>
+            <h2 style={{ fontSize: '2.5em', marginBottom: '10px', color: '#1f3e66' }}>
                 Meet Our Principal Consultant
             </h2>
             <p style={{ fontSize: '1.15em', marginBottom: '60px', color: secondaryTextColor, fontWeight: '500', lineHeight: '1.5' }}>
@@ -161,7 +161,7 @@ export default function LeadershipSection() {
             }}>
                 <h4 style={{
                     fontSize: '1.4em',
-                    color: primaryTextColor,
+                    color: '#1f3e66',
                     marginBottom: '20px',
                     fontWeight: '600',
                     borderBottom: `2px solid ${yellowAccent}`,
@@ -204,7 +204,7 @@ export default function LeadershipSection() {
                     textAlign: 'center'
                 }}
             >
-                <h3 style={{ color: primaryTextColor, marginBottom: '15px' }}>
+                <h3 style={{ color: '#1f3e66', marginBottom: '15px' }}>
                     Connect Directly
                 </h3>
                 <p style={{ margin: '5px 0', color: '#555', lineHeight: '1.7', fontSize: '1.02em' }}>
