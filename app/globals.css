@@ -727,3 +727,71 @@ h1, h2, h3, h4, h5, h6 {
   .main-nav .nav-link { font-size: 0.8rem; }
   .main-nav .contact-button { font-size: 0.8rem; padding: 7px 9px; white-space: nowrap; }
 }
+/* =========================================================
+   LINKS INSIDE ARTICLE TEXT
+========================================================= */
+html article p a:not([class]),
+html article li a:not([class]),
+html article td a:not([class]) {
+  color: #1d5fbf;
+  text-decoration: underline;
+  text-decoration-color: #1d5fbf;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+article.has-side { position: relative; }
+article h2 { scroll-margin-top: 60px; }
+
+/* =========================================================
+   HOME — ONE SIZE FOR SECTION HEADINGS
+========================================================= */
+main#home h2 { font-size: 2rem !important; }
+@media (max-width: 600px) {
+  main#home h2 { font-size: 1.45rem !important; }
+}
+
+/* =========================================================
+   HOME HERO — DARKER PHOTO, WHITE TEXT
+========================================================= */
+.hero-section { text-align: left; }
+.hero-section .hero-overlay {
+  background: linear-gradient(90deg, rgba(15, 32, 56, 0.93) 0%, rgba(15, 32, 56, 0.82) 55%, rgba(15, 32, 56, 0.55) 100%);
+}
+.hero-section .hero-content { width: 100%; }
+.hero-section .hero-title,
+.hero-section .hero-tagline { text-align: left; color: #fff; }
+.hero-section .hero-title { max-width: 800px; }
+.hero-section .hero-subtitle { color: #fff; margin-left: 0; max-width: 700px; }
+.hero-section .hero-subtitle strong { color: #fff; }
+.hero-section .hero-content a.cta-outline {
+  background: transparent !important;
+  color: #fff !important;
+  border: 2px solid #fff;
+  box-shadow: none !important;
+}
+
+/* =========================================================
+   HOME — FOLDED SECTIONS ON PHONES
+========================================================= */
+.fold-button { display: none; }
+@media (max-width: 600px) {
+  main#home > section.folded {
+    max-height: 250px;
+    padding-top: 1.5rem !important;
+    padding-bottom: 0 !important;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(#000 70%, transparent);
+    mask-image: linear-gradient(#000 70%, transparent);
+  }
+  .fold-button {
+    display: block;
+    margin: 0 auto 0.5rem;
+    min-height: 44px;
+    padding: 0 1.2rem;
+    border: 2px solid var(--primary-blue);
+    border-radius: 6px;
+    background: #fff;
+    color: var(--primary-blue);
+    font: 700 0.95rem Arial, sans-serif;
+  }
+}

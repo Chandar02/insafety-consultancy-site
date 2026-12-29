@@ -24,7 +24,7 @@ export default function HeroSection() {
                 <h1 className="hero-title">
                     HSE/EHS Risk, Audits, Training and Consulting
                 </h1>
-                <p style={{ color: 'var(--primary-blue)', fontSize: '1.15em', fontStyle: 'italic', marginTop: '0', marginBottom: '10px', textAlign: 'center', opacity: 0.75 }}>
+                <p className="hero-tagline" style={{ fontSize: '1.15em', fontStyle: 'italic', marginTop: '0', marginBottom: '10px', opacity: 0.85 }}>
                     Transforming Safety from Policy to Practice
                 </p>
                 <div className="hero-subtitle">
@@ -45,7 +45,7 @@ export default function HeroSection() {
                 </div>
                 
                 {/* DUAL CTA BUTTONS */}
-                <div style={{ display: 'flex', gap: '20px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '15px' }}>
+                <div style={{ display: 'flex', gap: '20px', justifyContent: 'flex-start', flexWrap: 'wrap', marginTop: '15px' }}>
                     <a href="#contact-form-anchor" className="cta-btn">
                         Start a Risk Conversation
                     </a>
@@ -53,12 +53,7 @@ export default function HeroSection() {
                         href="/e-brochure InSafety Services RS.pdf" 
                         target="_blank" 
                         rel="noopener noreferrer" 
-                        className="cta-btn"
-                        style={{ 
-                            backgroundColor: '#ffffff', 
-                            color: 'var(--primary-blue)', 
-                            boxShadow: '0 4px 12px rgba(0,0,0,0.08)' 
-                        }}
+                        className="cta-btn cta-outline"
                     >
                         Download E-Brochure
                     </a>

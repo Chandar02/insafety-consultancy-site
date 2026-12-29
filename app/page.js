@@ -23,6 +23,7 @@ import WhyChooseUs from '../components/WhyChooseUs';
 import Methodology from '../components/Methodology';
 import RiskCalculator from '../components/RiskCalculator';
 
+import PhoneFold from '../components/PhoneFold';
 import { FAQS } from '../components/faqData';
 
 export default function Home() {
@@ -118,6 +119,7 @@ export default function Home() {
         </section>
 
         <ContactFooter />
+        <PhoneFold />
       </main>
     </div>
   );

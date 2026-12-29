@@ -242,3 +242,49 @@
     grid-template-columns: repeat(6, 1fr);
   }
 }
+
+/* ── Grouped articles ── */
+.group {
+  scroll-margin-top: 80px;
+}
+
+.groupTitle {
+  font-size: 1.35rem;
+  color: var(--primary-blue);
+  border-bottom: 3px solid var(--accent-yellow);
+  display: inline-block;
+  padding-bottom: 0.3rem;
+  margin-bottom: 1rem;
+}
+
+.grid {
+  margin-bottom: 2rem;
+}
+
+.select {
+  display: none;
+  width: 100%;
+  font: inherit;
+  font-size: 16px;
+  padding: 0.7rem;
+  border: 1px solid var(--primary-blue);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--primary-blue);
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 640px) {
+  .select {
+    display: block;
+  }
+  .topics {
+    display: none;
+  }
+}
+
+@media (min-width: 700px) {
+  .topics {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

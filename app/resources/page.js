@@ -3,6 +3,7 @@
 
 import Link from "next/link";
 import ContactFooter from "@/components/ContactFooter";
+import TopicSelect from "@/components/TopicSelect";
 import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources";
@@ -341,6 +342,18 @@ function formatDate(dateStr) {
   });
 }
 
+const groupList = [
+  ["law", "Law, audits and risk", ["fire-noc-national-building-code", "safety-risk-assessment", "is-14489-safety-audit", "electrical-safety-audit-arc-flash", "msihc-safety-audit-chemical-storage"]],
+  ["process", "Process and machine safety", ["hazop-lopa-sil", "process-safety-management", "machine-guarding-functional-safety", "permit-to-work-loto"]],
+  ["people", "People and culture", ["safety-culture-transformation", "incident-investigation-rca", "heat-stress-at-work-india"]],
+  ["work", "High-risk work and training", ["defensive-driving-training", "mhe-vehicle-traffic-safety", "work-at-height-training", "fire-safety-training", "confined-space-entry-training"]],
+];
+const groups = groupList.map(([id, name, slugs]) => ({
+  id,
+  name,
+  items: articles.filter((a) => slugs.includes(a.slug)),
+}));
+
 export default function ResourcesPage() {
   return (
     <>
@@ -356,18 +369,22 @@ export default function ResourcesPage() {
       </section>
 
       <main className={styles.shell}>
-        {/* ── Topic buttons ── */}
-        <nav className={styles.topics} aria-label="Article topics">
-          {articles.map((article) => (
-            <Link key={article.slug} href={`/resources/${article.slug}`} className={styles.topic}>
-              {article.topic}
-            </Link>
+        {/* ── Topic picker: a list on phones, group buttons on wider screens ── */}
+        <TopicSelect groups={groups} className={styles.select} />
+        <nav className={styles.topics} aria-label="Article groups">
+          {groups.map((g) => (
+            <a key={g.id} href={`#${g.id}`} className={styles.topic}>
+              {g.name}
+            </a>
           ))}
         </nav>
 
         {/* ── Article cards ── */}
-        <section className={styles.grid}>
-          {articles.map((article) => (
+        {groups.map((g) => (
+        <section key={g.id} id={g.id} className={styles.group}>
+          <h2 className={styles.groupTitle}>{g.name}</h2>
+          <div className={styles.grid}>
+          {g.items.map((article) => (
             <Link
               key={article.slug}
               href={`/resources/${article.slug}`}
@@ -378,10 +395,10 @@ export default function ResourcesPage() {
                   {icons[article.slug]}
                 </svg>
               </span>
-              <h2 className={styles.cardTitle}>
+              <h3 className={styles.cardTitle}>
                 {article.title}{" "}
                 <span className={styles.cardSubtitle}>{article.subtitle}</span>
-              </h2>
+              </h3>
               <p className={styles.cardDesc}>{article.description}</p>
               <div className={styles.cardMeta}>
                 <span className={styles.date}>{formatDate(article.date)}</span>
@@ -391,7 +408,9 @@ export default function ResourcesPage() {
               <span className={styles.readLink}>Read article →</span>
             </Link>
           ))}
+          </div>
         </section>
+        ))}
 
         <ContactFooter />
       </main>
