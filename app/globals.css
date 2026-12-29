@@ -757,7 +757,7 @@ main#home h2 { font-size: 2rem !important; }
 .hero-section .hero-overlay {
   background: linear-gradient(90deg, rgba(15, 32, 56, 0.93) 0%, rgba(15, 32, 56, 0.82) 55%, rgba(15, 32, 56, 0.55) 100%);
 }
-.hero-section .hero-content { width: 100%; }
+.hero-section .hero-content { width: 100%; padding-top: 2rem; padding-bottom: 2.5rem; }
 .hero-section .hero-title,
 .hero-section .hero-tagline { text-align: left; color: #fff; }
 .hero-section .hero-title { max-width: 800px; }
