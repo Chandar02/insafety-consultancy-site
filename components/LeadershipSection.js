@@ -4,11 +4,9 @@ import Link from 'next/link';
 import Image from 'next/image'; 
 
 const specializations = [
-    'Contractor Safety & High-Risk Workforce Management',
-    'Contractor Safety & Supply Chain Risk Management',
-    'Crisis, Emergency & Business Continuity Management',
+    'Contractor Safety, High-Risk Workforce & Supply Chain Risk Management',
+    'Crisis, Emergency, Incident Command & Business Continuity Management',
     'Digital EHS/Safety Technology Implementation',
-    'Emergency, Crisis & Incident Command Systems',
     'Environmental, Social, and Governance (ESG) Integration',
     'Executive Coaching, Training, and Wellbeing Programs',
     'Fire & Life Safety Engineering Governance',
@@ -60,7 +58,7 @@ export default function LeadershipSection() {
 >
                 {/* Left Column: Biography */}
                 <div>
-                    <h3 style={{ fontSize: '1.8em', marginBottom: '15px', color: accentColor }}>
+                    <h3 style={{ fontSize: '1.8em', marginBottom: '15px', color: '#1f3e66' }}>
                         Global Leadership in Risk, Safety & Resilience
                     </h3>
                     
@@ -104,7 +102,7 @@ export default function LeadershipSection() {
 
                 {/* Right Column: Specializations */}
                 <div>
-                    <h3 style={{ fontSize: '1.8em', marginBottom: '15px', color: accentColor }}>
+                    <h3 style={{ fontSize: '1.8em', marginBottom: '15px', color: '#1f3e66' }}>
                         Areas of Leadership & Specialization
                     </h3>
                     <ul style={{ listStyleType: 'none', paddingLeft: 0, marginBottom: '20px' }}>
@@ -216,7 +214,7 @@ export default function LeadershipSection() {
                     <strong>Mobile:</strong> +91 90827 66847
                 </p>
                 <p style={{ margin: '5px 0 20px 0', color: '#555', lineHeight: '1.7', fontSize: '1.02em' }}>
-                    <strong>LinkedIn:</strong> <Link href="https://www.linkedin.com/in/insafety-chandar/" target="_blank" rel="noopener noreferrer" style={{ color: accentColor, textDecoration: 'none' }}>linkedin.com/in/chandarsingh-mehta-3232516</Link>
+                    <strong>LinkedIn:</strong> <Link href="https://www.linkedin.com/in/insafety-chandar/" target="_blank" rel="noopener noreferrer" style={{ color: accentColor, textDecoration: 'none' }}>linkedin.com/in/insafety-chandar</Link>
                 </p>
                 {/* CTA Button */}
                 <a

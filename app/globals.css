@@ -822,3 +822,13 @@ main#home h2 { font-size: 2rem !important; }
   .hero-section .hero-subtitle p { line-height: 1.45; margin-bottom: 7px; }
   .hero-section .hero-content .cta-btn { padding: 11px 22px; font-size: 0.95rem; }
 }
+
+/* Menu scrolls when the screen is short, such as a phone held sideways */
+@media (max-width: 992px) {
+  .main-header .main-nav.nav-open {
+    max-height: min(450px, calc(100vh - 90px));
+    max-height: min(450px, calc(100dvh - 90px));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}

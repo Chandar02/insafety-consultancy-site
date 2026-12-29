@@ -6,8 +6,8 @@ import { usePathname } from "next/navigation";
 export default function Header() {
     const pathname = usePathname();
     const isHome = pathname === "/";
-    // Article pages get a one-tap way back to the list, on screens that use the hamburger.
-    const isArticle = pathname.startsWith("/resources/");
+    // A one-tap way to Resources on screens that use the hamburger, except on the list itself.
+    const showResources = pathname !== "/resources";
     const [activeSection, setActiveSection] = useState("home");
     const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -72,7 +72,7 @@ return () => {
     const closeMenu = () => setIsMenuOpen(false);
 
     return (
-        <header className={`main-header ${isArticle ? "has-back" : ""}`}>
+        <header className={`main-header ${showResources ? "has-back" : ""}`}>
             {/* LOGO */}
             <a href="/#home" className="header-logo-link" onClick={closeMenu}>
                 <span className="header-logo-badge">
@@ -92,7 +92,7 @@ return () => {
                 </span>
             </a>
 
-            {isArticle && (
+            {showResources && (
                 <a href="/resources" className="header-back" onClick={closeMenu}>
                     Resources
                 </a>

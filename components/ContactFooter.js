@@ -48,6 +48,11 @@ export default function ContactFooter() {
                     <p style={{ color: whiteText, lineHeight: '1.6', fontSize: '0.98em' }}>
                         Thane, Maharashtra
                     </p>
+                    <p style={{ marginTop: '20px' }}>
+                        <Link href="/resources" style={{ display: 'inline-block', padding: '10px 0', color: yellowAccent, fontWeight: 'bold', textDecoration: 'underline' }}>
+                            Resources: practical safety guides
+                        </Link>
+                    </p>
                 </div>
 
                 {/* Column 2: Contact Form */}
