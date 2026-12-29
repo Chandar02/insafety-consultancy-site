@@ -353,6 +353,10 @@ const groups = groupList.map(([id, name, slugs]) => ({
   name,
   items: articles.filter((a) => slugs.includes(a.slug)),
 }));
+// An article nobody has put in a group still shows, so it can't vanish.
+const grouped = groupList.flatMap((g) => g[2]);
+const others = articles.filter((a) => !grouped.includes(a.slug));
+if (others.length) groups.push({ id: "more", name: "More guides", items: others });
 
 export default function ResourcesPage() {
   return (
