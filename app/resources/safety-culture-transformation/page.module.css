@@ -488,3 +488,81 @@
   padding: 0.7rem;
   border-radius: 6px;
 }
+
+/* ---------- in-text links ---------- */
+.article p a {
+  color: var(--primary-blue);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-yellow);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+/* ---------- side panel, wide screens only ---------- */
+.shell {
+  position: relative;
+}
+
+.side {
+  display: none;
+}
+
+.article h2 {
+  scroll-margin-top: 60px;
+}
+
+@media (min-width: 1200px) {
+  .side {
+    display: block;
+    position: absolute;
+    top: 114px;
+    bottom: 4rem;
+    left: calc(50% + 370px);
+    width: min(230px, calc(50% - 390px));
+  }
+
+  .sideInner {
+    position: sticky;
+    top: 114px;
+    font-size: 0.88rem;
+    line-height: 1.4;
+  }
+
+  .sideTitle {
+    font-weight: 700;
+    color: var(--primary-blue);
+    margin-bottom: 0.5rem;
+  }
+
+  .sideInner ul {
+    list-style: none;
+    padding: 0 0 0 0.8rem;
+    margin: 0 0 1.2rem;
+    border-left: 3px solid var(--accent-yellow);
+  }
+
+  .sideInner li {
+    margin-bottom: 0.45rem;
+  }
+
+  .sideInner li a {
+    color: var(--text-dark);
+    text-decoration: none;
+  }
+
+  .sideInner li a:hover {
+    color: var(--primary-blue);
+    text-decoration: underline;
+  }
+
+  .sideCta {
+    display: block;
+    text-align: center;
+    background: var(--primary-blue);
+    color: var(--text-light);
+    border-radius: 6px;
+    padding: 0.7rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+}
