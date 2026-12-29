@@ -37,11 +37,15 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources`,
-      lastModified: "2026-12-28",
+      lastModified: "2026-12-29",
     },
     {
       url: `${baseUrl}/resources/machine-guarding-functional-safety`,
       lastModified: "2026-12-28",
+    },
+    {
+      url: `${baseUrl}/resources/safety-culture-transformation`,
+      lastModified: "2026-12-29",
     },
     {
       url: `${baseUrl}/resources/fire-noc-national-building-code`,

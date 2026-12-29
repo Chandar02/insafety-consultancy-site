@@ -108,6 +108,16 @@ const articles = [
     readingTime: "6 min read",
   },
   {
+    topic: "Safety Culture",
+    slug: "safety-culture-transformation",
+    title: "Safety Culture Transformation",
+    subtitle: "Diagnose Before You Train",
+    description:
+      "Incident data, a perception survey, the Hudson ladder and six questions before you launch anything.",
+    date: "2026-12-29",
+    readingTime: "4 min read",
+  },
+  {
     topic: "Permit & LOTO",
     slug: "permit-to-work-loto",
     title: "Permit to Work and LOTO",
@@ -269,6 +279,13 @@ const icons = {
       <path d="M24 5l16 6v12c0 10-7 17-16 20C15 40 8 33 8 23V11z" />
       <circle cx="24" cy="22" r="6" stroke={gold} />
       <path d="M24 12v4M24 28v4M14 22h4M30 22h4" stroke={gold} />
+    </>
+  ),
+  "safety-culture-transformation": (
+    <>
+      <path d="M6 40h9v-9h9v-9h9v-9h9" />
+      <circle cx="12" cy="20" r="4" stroke={gold} />
+      <path d="M6 32c0-8 12-8 12 0" stroke={gold} />
     </>
   ),
   "safety-risk-assessment": (
