@@ -5,7 +5,7 @@ import styles from "./page.module.css";
 
 const pageUrl = "https://www.insafetyservices.com/resources/safety-culture-transformation";
 const pageTitle = "Safety Culture Transformation in India";
-const pageDescription = "Diagnose before you train. Incident data, a perception survey, the Hudson ladder and a plan your site can keep up.";
+const pageDescription = "Understand your site first. Incident data, a perception survey, the Hudson ladder and a plan your people can keep up.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 export const metadata = {
@@ -79,7 +79,7 @@ export default function SafetyCultureArticle() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <article className={styles.article}>
-<h1>Safety Culture Transformation in India: Diagnose Before You Train</h1>
+<h1>Safety Culture Transformation in India: From Rules on Paper to Habits on the Floor</h1>
 <p><em>By Chandarsingh Mehta. Law checked 29 December 2026.</em></p>
 
 <p>We don&rsquo;t hurt or kill people to do business. I&rsquo;ve worked in safety since 1991, and I&rsquo;m here to save lives.</p>
@@ -97,7 +97,7 @@ export default function SafetyCultureArticle() {
 
 <h2>Start with what&rsquo;s already happened</h2>
 <p>Take three to five years of fatalities, lost time injuries and recordable cases. Then go further. Pull out the near misses that could&rsquo;ve killed, include every contractor case, and list the high-energy jobs where nothing has happened yet. For structuring what your past incidents are really telling you, see <a href="/resources/incident-investigation-rca">Incident Investigation and RCA</a>.</p>
-<p>Don&rsquo;t let a low injury rate comfort you. The <a href="https://www.csra.colorado.edu/news-2/the-tyranny-of-trir">Construction Safety Research Alliance</a> found recordable rates statistically invalid for comparing companies or teams in nearly all practical cases.</p>
+<p>Don&rsquo;t let a low injury rate comfort you. A <a href="https://cms.eei.org/-/media/Project/EEI/Documents/Issues-and-Policy/Power-to-Prevent-SIF/PSJ---TRIR-Paper.pdf">peer-reviewed study in Professional Safety</a> by Matthew Hallowell and colleagues found it statistically invalid to use recordable injury rates to compare companies, projects or teams.</p>
 <p>If you find a broken control that can kill, such as a bypassed interlock or a loose <a href="/resources/permit-to-work-loto">permit-to-work and LOTO</a> system, fix it now. Don&rsquo;t wait for a survey.</p>
 
 <h2>Then ask people</h2>

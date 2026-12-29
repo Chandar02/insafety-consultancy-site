@@ -111,7 +111,7 @@ const articles = [
     topic: "Safety Culture",
     slug: "safety-culture-transformation",
     title: "Safety Culture Transformation",
-    subtitle: "Diagnose Before You Train",
+    subtitle: "From Rules on Paper to Habits on the Floor",
     description:
       "Incident data, a perception survey, the Hudson ladder and six questions before you launch anything.",
     date: "2026-12-29",
