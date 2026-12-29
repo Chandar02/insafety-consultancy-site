@@ -97,7 +97,7 @@ export default function SafetyCultureArticle() {
 
 <h2>Start with what&rsquo;s already happened</h2>
 <p>Take three to five years of fatalities, lost time injuries and recordable cases. Then go further. Pull out the near misses that could&rsquo;ve killed, include every contractor case, and list the high-energy jobs where nothing has happened yet. For structuring what your past incidents are really telling you, see <a href="/resources/incident-investigation-rca">Incident Investigation and RCA</a>.</p>
-<p>Don&rsquo;t let a low injury rate comfort you. The <a href="https://www.csra.colorado.edu/_files/ugd/2a9917_87ead050de0348d2be37612cf41d0172.pdf">Construction Safety Research Alliance</a> found recordable rates statistically invalid for comparing companies or teams in nearly all practical cases.</p>
+<p>Don&rsquo;t let a low injury rate comfort you. The <a href="https://www.csra.colorado.edu/news-2/the-tyranny-of-trir">Construction Safety Research Alliance</a> found recordable rates statistically invalid for comparing companies or teams in nearly all practical cases.</p>
 <p>If you find a broken control that can kill, such as a bypassed interlock or a loose <a href="/resources/permit-to-work-loto">permit-to-work and LOTO</a> system, fix it now. Don&rsquo;t wait for a survey.</p>
 
 <h2>Then ask people</h2>
@@ -129,7 +129,7 @@ export default function SafetyCultureArticle() {
 <p>Watch what gets reported, how fast actions close, and whether stopped jobs are thanked or punished. Repeat the survey after a year or so. Cultures slide back when leaders look away.</p>
 
 <h2>Which law applies?</h2>
-<p>I haven&rsquo;t found an Indian law that requires a culture programme or a maturity survey. The <a href="https://www.indiacode.nic.in/bitstream/123456789/22041/1/2020-37.pdf">OSH Code, 2020</a>, in force from 21 November 2025, sets the floor.</p>
+<p>I haven&rsquo;t found an Indian law that requires a culture programme or a maturity survey. The <a href="https://dgfasli.gov.in/public/Admin/Cms/AllPdf/650059fbb8f1a9.98699174.pdf">OSH Code, 2020</a>, in force from 21 November 2025, sets the floor.</p>
 <div className={styles.tableWrap}>
 <table>
 <thead><tr><th>OSH Code, 2020</th><th>What it says, in short</th></tr></thead>
