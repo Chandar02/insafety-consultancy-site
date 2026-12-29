@@ -795,3 +795,30 @@ main#home h2 { font-size: 2rem !important; }
     font: 700 0.95rem Arial, sans-serif;
   }
 }
+
+/* =========================================================
+   HEADER TAGLINE — TWO TIDY LINES AT EVERY SIZE
+========================================================= */
+.main-header .site-tagline {
+  text-transform: none;
+  white-space: nowrap;
+  max-width: none;
+  line-height: 1.35;
+}
+.main-header .site-tagline span { display: block; }
+@media (max-width: 400px) {
+  .main-header.has-back .site-tagline { font-size: 0.52rem; }
+}
+
+/* =========================================================
+   PHONE HERO — BOTH BUTTONS ON THE FIRST SCREEN
+========================================================= */
+@media (max-width: 600px) and (orientation: portrait) {
+  .hero-section { min-height: 0; }
+  .hero-section .hero-content { padding-top: 1.5rem; padding-bottom: 1.25rem; }
+  .hero-section .hero-title { font-size: 1.5rem; }
+  .hero-section .hero-tagline { font-size: 1rem !important; line-height: 1.35; }
+  .hero-section .hero-subtitle { font-size: 0.92rem; line-height: 1.45; }
+  .hero-section .hero-subtitle p { line-height: 1.45; margin-bottom: 7px; }
+  .hero-section .hero-content .cta-btn { padding: 11px 22px; font-size: 0.95rem; }
+}

@@ -87,7 +87,7 @@ return () => {
                 <span className="header-logo-text">
                     <div className="site-title">InSafety Services</div>
                     <div className="site-tagline">
-                        Solutions for Today's Challenges, <br className="hidden md:block" />Assurance for Tomorrow
+                        <span>Solutions for Today&apos;s Challenges,</span> <span>Assurance for Tomorrow</span>
                     </div>
                 </span>
             </a>
