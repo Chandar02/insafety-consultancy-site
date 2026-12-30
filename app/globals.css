@@ -843,3 +843,9 @@ main#home h2 { font-size: 2rem !important; }
 @media (pointer: coarse) and (max-width: 767px), (pointer: coarse) and (max-height: 500px) {
   input, select, textarea { font-size: 16px !important; }
 }
+
+/* Laptop and iPad: stop a little lower on jumps to the contact section,
+   so its headings are not tucked under the fixed header */
+@media (min-width: 768px) and (min-height: 501px) {
+  #contact-form-anchor, #contact { scroll-margin-top: 30px; }
+}
