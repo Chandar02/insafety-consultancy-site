@@ -832,3 +832,14 @@ main#home h2 { font-size: 2rem !important; }
     overscroll-behavior: contain;
   }
 }
+
+/* Phones: when the footer is one column, show the form before the company details,
+   so Contact Us opens on the form. 689px is where two 320px columns stop fitting. */
+@container (max-width: 689px) {
+  .footer-form { order: -1; }
+}
+
+/* Phones: iPhone Safari zooms into any field with text below 16px */
+@media (pointer: coarse) and (max-width: 767px), (pointer: coarse) and (max-height: 500px) {
+  input, select, textarea { font-size: 16px !important; }
+}
