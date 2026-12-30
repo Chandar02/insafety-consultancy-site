@@ -74,6 +74,8 @@ return () => {
     return (
         <header className={`main-header ${showResources ? "has-back" : ""}`}>
             {/* LOGO */}
+            {/* Plain link on purpose: full load so the section scroll works */}
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
             <a href="/#home" className="header-logo-link" onClick={closeMenu}>
                 <span className="header-logo-badge">
                     <Image
@@ -132,6 +134,8 @@ return () => {
                     })}
                     {/* CONTACT BUTTON */}
                     <li className="nav-item contact-button-wrapper">
+                        {/* Plain link on purpose: full load so the section scroll works */}
+                        {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
                         <a
                             href="/#contact-form-anchor"
                             className="contact-button"

@@ -54,7 +54,7 @@ export default function RiskCalculator() {
     return (
         <div style={{ maxWidth: '800px', margin: '60px auto', padding: '40px 20px', backgroundColor: '#f8f9fa', borderRadius: '12px', boxShadow: '0 4px 6px rgba(0,0,0,0.05)', textAlign: 'center' }}>
             <h2 style={{ fontSize: '2em', color: '#1f3e66', marginBottom: '10px', fontWeight: '700' }}>Safety Risk Calculator</h2>
-            <p style={{ color: '#555', marginBottom: '30px', fontSize: '1.1em' }}>Find out your facility's safety score in 60 seconds.</p>
+            <p style={{ color: '#555', marginBottom: '30px', fontSize: '1.1em' }}>Find out your facility&apos;s safety score in 60 seconds.</p>
 
             {/* Quiz Section */}
             {!showForm && !showResult && (
@@ -76,7 +76,7 @@ export default function RiskCalculator() {
             {/* Lead Capture Form */}
             {showForm && (
                 <form onSubmit={handleSubmit} style={{ maxWidth: '400px', margin: '0 auto', textAlign: 'left' }}>
-                    <h3 style={{ fontSize: '1.3em', color: '#1f3e66', marginBottom: '20px', textAlign: 'center' }}>You're done! Where should we send your Risk Score?</h3>
+                    <h3 style={{ fontSize: '1.3em', color: '#1f3e66', marginBottom: '20px', textAlign: 'center' }}>You&apos;re done! Where should we send your Risk Score?</h3>
                     <input type="text" placeholder="Your Name" required maxLength={100} value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
                     <input type="email" placeholder="Your Email" required maxLength={254} value={formData.email} onChange={(e) => setFormData({...formData, email: e.target.value})} style={{ width: '100%', padding: '12px', marginBottom: '15px', border: '1px solid #ccc', borderRadius: '6px' }} />
                     <input type="text" name="hp_check" value={formData.company} onChange={(e) => setFormData({...formData, company: e.target.value})} style={{ display: 'none' }} tabIndex="-1" autoComplete="off" aria-hidden="true" data-lpignore="true" data-1p-ignore="true" data-bwignore="true" data-form-type="other" />
