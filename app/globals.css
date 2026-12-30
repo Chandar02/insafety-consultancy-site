@@ -849,3 +849,9 @@ main#home h2 { font-size: 2rem !important; }
 @media (min-width: 768px) and (min-height: 501px) {
   #contact-form-anchor, #contact { scroll-margin-top: 30px; }
 }
+
+/* iPad and tablets only: real extra space above the contact headings. Padding works
+   however the browser scrolls to the section. */
+@media (pointer: coarse) and (min-width: 700px) and (min-height: 501px) {
+  #contact-form-anchor { padding-top: 80px !important; }
+}
