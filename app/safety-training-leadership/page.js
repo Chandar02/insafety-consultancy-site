@@ -41,6 +41,7 @@ export const metadata = {
    ============================ */
 const faqs = [
   ["Do you come to our site?", "Yes, anywhere in India."],
+  ["Do you train online?", "Yes, on request, for classroom and awareness topics. Anything hands-on is done at your site."],
   ["Which languages?", "English, Hindi and Marathi, mixed within one session if the group needs it."],
   ["Are these open-enrolment courses?", "No. These are in-house sessions for your people."],
   [
@@ -330,6 +331,10 @@ export default function SafetyTrainingLeadershipPage() {
             <li><strong>Assess, if you need it:</strong> a short test and an observed task, with results in a separate report.</li>
             <li><strong>Evaluate:</strong> feedback on the day and, if you agree, a visit 30 to 90 days later to see what stuck.</li>
           </ul>
+          <p>
+            <strong>Online, on request:</strong> classroom and awareness sessions can run live on Teams, Zoom or a
+            similar platform. Practical work, drills and assessment on equipment happen at your site.
+          </p>
           <p>Certificates record participation only. Some courses are delivered by InSafety&apos;s associate trainers.</p>
         </section>
 
