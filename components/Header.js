@@ -18,7 +18,7 @@ export default function Header() {
         { name: "Why Choose Us", href: "/#why-us" },
         { name: "Methodology", href: "/#methodology" },
         { name: "About Us", href: "/#about-us" },
-        { name: "Risk Calculator", href: "/#risk-calculator" },
+        { name: "Training", href: "/safety-training-leadership" },
         { name: "Resources", href: "/resources" },
         { name: "MNC Desk", href: "/mnc-desk" }
     ];
@@ -55,7 +55,7 @@ export default function Header() {
     }
     // The contact section is not a menu item, and the page ends before it can reach
     // the observer band above. Without this, the last menu item above it
-    // (Risk Calculator) stays underlined while the contact form is on screen.
+    // stays underlined while the contact form is on screen.
     const contactEl = document.getElementById("contact-form-anchor");
     if (contactEl && contactEl.getBoundingClientRect().top < window.innerHeight * 0.5) {
         setActiveSection("contact-form-anchor");

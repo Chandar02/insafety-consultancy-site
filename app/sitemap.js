@@ -5,7 +5,7 @@ export default function sitemap() {
   return [
     {
       url: `${baseUrl}/`,
-      lastModified: "2026-12-25",
+      lastModified: "2027-01-01",
     },
     {
       url: `${baseUrl}/mnc-desk`,
@@ -17,7 +17,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/safety-training-leadership`,
-      lastModified: "2026-12-28",
+      lastModified: "2027-01-01",
     },
     {
       url: `${baseUrl}/safety-audits-management-systems`,

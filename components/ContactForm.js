@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function ContactForm() {
     const [formData, setFormData] = useState({
@@ -12,6 +12,22 @@ export default function ContactForm() {
     });
 
     const [status, setStatus] = useState("");
+
+    // An "Enquire" button marked data-enquiry starts the message with its topic.
+    // Anything the visitor has typed themselves is left alone.
+    useEffect(() => {
+        const onClick = (e) => {
+            const topic = e.target.closest("[data-enquiry]")?.dataset.enquiry;
+            if (!topic) return;
+            setFormData((f) =>
+                f.message && !/^Training enquiry: [^\n]*\n$/.test(f.message)
+                    ? f
+                    : { ...f, message: `Training enquiry: ${topic}\n` }
+            );
+        };
+        document.addEventListener("click", onClick);
+        return () => document.removeEventListener("click", onClick);
+    }, []);
 
     const handleChange = (e) => {
         setFormData({

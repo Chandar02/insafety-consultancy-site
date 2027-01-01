@@ -1,11 +1,11 @@
-import Link from "next/link";
+import ContactFooter from "@/components/ContactFooter";
 // app/safety-training-leadership/page.js
 export const dynamic = "force-static";
 
 const pageUrl = "https://www.insafetyservices.com/safety-training-leadership";
-const pageTitle = "Safety and Leadership Training in India";
+const pageTitle = "Industrial Safety Training in India";
 const pageDescription =
-  "In-house safety, defensive driving, operator, POSH and leadership training for Indian companies, on site across India in English, Hindi and Marathi.";
+  "Safety training at your site across India: work at height, permits, lifting, driving and NFPA 101 Life Safety. English, Hindi, Marathi.";
 const shareImage = "https://www.insafetyservices.com/insafety-share-hse.png";
 
 /* ============================
@@ -36,20 +36,42 @@ export const metadata = {
 };
 
 /* ============================
-   "WHICH TRAINING?" GUIDE
+   COMMON QUESTIONS
+   The same text feeds the page and the FAQ schema.
    ============================ */
-const guide = [
-  ["Shop floor and site teams", "In-house safety training", "site-safety"],
-  ["Forklift, crane or MHE operators", "Operator training", "operators"],
-  ["Company drivers", "Defensive driving", "driving"],
-  ["Testing your emergency plan", "Drills", "drills"],
-  ["Work at height", "Height and rescue", "height"],
-  ["Changing how people think about safety", "Culture", "culture"],
-  ["Plant heads and managers", "Leadership", "leadership"],
-  ["HR and compliance", "POSH", "posh"],
-  ["Quality, environment and safety together", "IMS awareness", "ims"],
-  ["New joiners and contractors", "Induction", "induction"],
+const faqs = [
+  ["Do you come to our site?", "Yes, anywhere in India."],
+  ["Which languages?", "English, Hindi and Marathi, mixed within one session if the group needs it."],
+  ["Are these open-enrolment courses?", "No. These are in-house sessions for your people."],
+  [
+    "Do you assess people as well as teach them?",
+    "Yes. We can add a practical assessment at your site, so you know who can do the job, not only who attended.",
+  ],
+  ["Can you tailor the content to our site?", "Yes. We use your procedures, equipment and incidents."],
 ];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      name: pageTitle,
+      serviceType: "Safety training",
+      url: pageUrl,
+      description: pageDescription,
+      areaServed: { "@type": "Country", name: "India" },
+      provider: { "@type": "Organization", name: "InSafety Services", url: "https://www.insafetyservices.com/" },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map(([q, a]) => ({
+        "@type": "Question",
+        name: q,
+        acceptedAnswer: { "@type": "Answer", text: a },
+      })),
+    },
+  ],
+};
 
 /* ============================
    STYLES
@@ -62,12 +84,14 @@ const css = `
     text-align: center;
   }
   .stl-hero h1 {
+    text-wrap: balance;
     color: #ffffff;
     font-size: clamp(1.6rem, 4vw, 2.4rem);
     max-width: 820px;
     margin: 0 auto 20px;
   }
   .stl-hero p {
+    text-wrap: balance;
     color: #e3ebf6;
     max-width: 700px;
     margin: 0 auto 16px;
@@ -86,20 +110,13 @@ const css = `
   .stl-block p a { color: #1f3e66; text-decoration: underline; }
   .stl-block ul { padding-left: 20px; }
   .stl-block li { line-height: 1.7; margin-bottom: 8px; }
-  .stl-guide { list-style: none; }
-  .stl-block ul.stl-guide { padding-left: 0; }
-  .stl-guide li { margin: 0; border-top: 1px solid #e0e6ee; }
-  .stl-guide a {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    padding: 11px 4px;
-    text-decoration: none;
-    color: #333333;
+  .stl-story { font-size: 1.08rem; }
+  .stl-block p.stl-note2 { font-size: 0.92rem; font-style: italic; color: #555555; }
+  .stl-enq {
+    display: inline-block; margin-top: 6px; padding: 10px 18px; border: 2px solid #1f3e66;
+    border-radius: 4px; color: #1f3e66; font-weight: 700; text-decoration: none;
   }
-  .stl-guide a strong { color: #1f3e66; text-align: right; flex: 0 0 38%; }
-  .stl-guide a:hover { background: #f4f7fa; }
+  .stl-enq:hover { background: #1f3e66; color: #ffffff; }
   .stl-buy { background: #f4f7fa; border-left: 4px solid #ffc107; border-radius: 6px; padding: 24px; margin: 34px 0; }
   .stl-buy h2 { color: #1f3e66; font-size: 1.3rem; margin-bottom: 12px; }
   .stl-buy p { line-height: 1.7; margin-bottom: 12px; }
@@ -109,8 +126,6 @@ const css = `
   @media (max-width: 600px) {
     .stl-hero { padding: 107px 5% 40px; }
     .stl-block { scroll-margin-top: 90px; }
-    .stl-guide a { flex-direction: column; align-items: flex-start; gap: 3px; }
-    .stl-guide a strong { text-align: left; flex: none; }
   }
   @supports (-moz-appearance: none) or (-webkit-touch-callout: none) {
     @media (max-width: 600px) {
@@ -119,19 +134,6 @@ const css = `
   }
 `;
 
-function CallToAction() {
-  return (
-    <>
-      <Link href="/#contact-form-anchor" className="cta-btn">
-        Discuss your training
-      </Link>
-      <p className="stl-note">
-        Send a short note on who needs training, how many, where, and in which language.
-      </p>
-    </>
-  );
-}
-
 /* ============================
    PAGE
    ============================ */
@@ -139,34 +141,196 @@ export default function SafetyTrainingLeadershipPage() {
   return (
     <div className="stl">
       <style>{css}</style>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
       <section className="stl-hero">
-        <h1>In-house Safety Training for Leaders, Teams and Drivers</h1>
-        <p>
-          We train people to work safely, and we help companies build the skill to keep it that way. Sessions run at
-          your plant, warehouse, port or office, anywhere in India, in English, Hindi and Marathi.
-        </p>
-        <p>
-          Chandarsingh Mehta leads the work, with 35 years in health, safety and environment behind it.
-        </p>
+        <h1>Safety Training in India That Holds Up on the Job</h1>
+        <p>Chandarsingh Mehta leads the work, with 35 years in health, safety and environment behind it.</p>
         <p className="stl-quals">B.Sc. Chemistry, PGDEE, ADIS, DIS, TechIOSH</p>
-        <CallToAction />
+        <a href="#contact-form-anchor" className="cta-btn" data-enquiry="General">
+          Discuss your training
+        </a>
+        <p className="stl-note">Send a short note on who needs training, how many, where, and in which language.</p>
       </section>
 
       <div className="stl-wrap">
+        <section className="stl-block stl-story">
+          <p>
+            Two people go up in a MEWP. Both wear full body harnesses, with restraint lanyards clipped to the anchor
+            points the maker provided. So far, so good.
+          </p>
+          <p>
+            They reach the top and the job is just out of reach. One of them climbs over the guard rail and steps
+            outside the basket. He isn&apos;t worried. He&apos;s got his harness on, and the harness will take care of
+            everything.
+          </p>
+          <p>
+            Will it? That lanyard was there to stop him getting to the edge. If it let him climb out, it was never
+            restraining him, and nobody has checked that it can safely catch his fall.
+          </p>
+          <p>This is serious business. He had the right kit and the wrong idea of what it could do. Closing that gap is our job.</p>
+          <p>
+            <strong>
+              That&apos;s the work of InSafety Services: industrial safety training at your plant, warehouse, port or
+              office, anywhere in India, in English, Hindi or Marathi.
+            </strong>
+          </p>
+        </section>
+
+        <section className="stl-block" id="life-safety">
+          <h2>NFPA 101 Life Safety Code training</h2>
+          <p>
+            When the alarm goes off, what your team knows about the code can decide whether people walk out or stand
+            there wondering which way to go.
+          </p>
+          <p>
+            NFPA 101 can feel like a thick book written for somebody else. I take your engineers and facility teams
+            through it using a real building, so they can work out what their occupancy needs, keep exit routes clear
+            and explain the calls they make. You&apos;ll find your way around the code. Better still, you&apos;ll start
+            spotting risks while they&apos;re cheap to fix, long before an inspector or a fire finds them. There are
+            job aids to take back with you.
+          </p>
+          <p>Everyone who walks through your door expects to get out again. Your team keeps that promise.</p>
+          <p className="stl-note2">
+            NFPA 101 doesn&apos;t replace your State&apos;s fire law. SP 7:2026 took over from the withdrawn NBC 2016,
+            and its fire part (Part F) is voluntary unless your State, authority, approval or contract adopts it. This
+            training doesn&apos;t get you a <a href="/resources/fire-noc-national-building-code">Fire NOC</a>.
+          </p>
+          <a className="stl-enq" href="#contact-form-anchor" data-enquiry="NFPA 101 Life Safety Code">
+            Enquire about this training
+          </a>
+        </section>
+
+        <section className="stl-block" id="height">
+          <h2>High-risk work</h2>
+          <p>
+            Permit to work (PTW), lockout and tagout (LOTO), work at height, scaffolding, confined space entry and gas
+            testing, hot work, excavation and simultaneous operations (SIMOPS).
+          </p>
+          <p>Height training includes rescue planning, so a fall doesn&apos;t turn into a second emergency.</p>
+          <p>This isn&apos;t IPAF operator certification or IRATA rope access technician training.</p>
+          <p>
+            Guides: <a href="/resources/permit-to-work-loto">permit to work and LOTO</a>, <a href="/resources/work-at-height-training">work at height</a> and{" "}
+            <a href="/resources/confined-space-entry-training">confined space entry</a>.
+          </p>
+          <a className="stl-enq" href="#contact-form-anchor" data-enquiry="High-risk work">
+            Enquire about this training
+          </a>
+        </section>
+
+        <section className="stl-block" id="operators">
+          <h2>Lifting and transport</h2>
+          <p>
+            <strong>Operators:</strong> forklift and MHE operators, EOT and mobile cranes, rigging and slinging, lift
+            supervisors and signalmen. Initial and refresher training covers pre-shift checks, load and mast
+            stability, pedestrians, ramps, reversing, parking, and battery or LPG handling.
+          </p>
+          <p>
+            Our certificate records initial or refresher training. It isn&apos;t a statutory competent person
+            certificate.
+          </p>
+          <p id="driving">
+            <strong>Drivers:</strong> defensive driving for car, light commercial and heavy vehicle drivers, and
+            Train-the-Trainer. Chandarsingh has taught it since 2001. We teach from Smith System principles. We
+            aren&apos;t a Smith System licensee.
+          </p>
+          <p>
+            Guides: <a href="/resources/defensive-driving-training">defensive driving</a> and{" "}
+            <a href="/resources/mhe-vehicle-traffic-safety">vehicle and pedestrian traffic</a>. For a whole site, see{" "}
+            <a href="/workplace-transport-fleet-safety">workplace transport and fleet safety</a>.
+          </p>
+          <a className="stl-enq" href="#contact-form-anchor" data-enquiry="Lifting and transport">
+            Enquire about this training
+          </a>
+        </section>
+
+        <section className="stl-block" id="process">
+          <h2>Process, electrical and machines</h2>
+          <p>
+            Process safety management (PSM), management of change and pre-startup safety review, and awareness of
+            HAZOP, LOPA, SIL and QRA.
+          </p>
+          <p>
+            Electrical safety and arc flash for plant and maintenance staff: shock, isolation, proving dead and
+            emergency response. It doesn&apos;t make anyone a licensed electrician.
+          </p>
+          <p>Machine guarding and interlocks.</p>
+          <p>
+            Guides: <a href="/resources/process-safety-management">PSM</a>, <a href="/resources/hazop-lopa-sil">HAZOP, LOPA and SIL</a>,{" "}
+            <a href="/resources/electrical-safety-audit-arc-flash">arc flash</a> and{" "}
+            <a href="/resources/machine-guarding-functional-safety">machine guarding</a>.
+          </p>
+          <a className="stl-enq" href="#contact-form-anchor" data-enquiry="Process, electrical and machines">
+            Enquire about this training
+          </a>
+        </section>
+
+        <section className="stl-block" id="drills">
+          <h2>Fire and emergency</h2>
+          <p>
+            Fire safety and fire wardens, emergency response teams, chemical spills and safety data sheets, dangerous
+            goods awareness, crisis management and business continuity.
+          </p>
+          <p>
+            We also help you plan, run and review mock drills. Afterwards you get a plain account of what worked and
+            what didn&apos;t. A drill tests a plan. If you don&apos;t have one yet, see{" "}
+            <a href="/major-hazard-risk-studies">major hazard and risk studies</a>.
+          </p>
+          <p>
+            Guides: <a href="/resources/fire-safety-training">fire safety training</a> and{" "}
+            <a href="/resources/msihc-safety-audit-chemical-storage">hazardous chemical storage</a>.
+          </p>
+          <a className="stl-enq" href="#contact-form-anchor" data-enquiry="Fire and emergency">
+            Enquire about this training
+          </a>
+        </section>
+
+        <section className="stl-block" id="site-safety">
+          <h2>Systems</h2>
+          <p>
+            Hazard identification and risk assessment (HIRA), job safety analysis, toolbox talks, incident
+            investigation and root cause analysis, internal auditor, contractor safety, safety committee
+            orientation, and the OSH Code, 2020 with your statutory duties.
+          </p>
+          <p>
+            Guides: <a href="/resources/safety-risk-assessment">risk assessment</a>, <a href="/resources/incident-investigation-rca">incident investigation</a> and{" "}
+            <a href="/resources/is-14489-safety-audit">IS 14489 audits</a>. See also{" "}
+            <a href="/safety-audits-management-systems">safety audits and management systems</a>.
+          </p>
+          <a className="stl-enq" href="#contact-form-anchor" data-enquiry="Systems">
+            Enquire about this training
+          </a>
+        </section>
+
         <section className="stl-block">
-          <h2>Which training do you need?</h2>
-          <p>Start with who needs it.</p>
-          <ul className="stl-guide">
-            {guide.map(([who, training, id]) => (
-              <li key={id}>
-                <a href={`#${id}`}>
-                  <span>{who}</span>
-                  <strong>{training}</strong>
-                </a>
-              </li>
-            ))}
+          <h2>Leadership</h2>
+          <p>
+            Safety leadership, executive coaching, safety culture, behaviour based safety (BBS) and human factors.
+          </p>
+          <p>Guide: <a href="/resources/safety-culture-transformation">safety culture transformation</a>.</p>
+          <a className="stl-enq" href="#contact-form-anchor" data-enquiry="Leadership">
+            Enquire about this training
+          </a>
+        </section>
+
+        <section className="stl-block">
+          <h2>Also on request</h2>
+          <p>
+            <a href="/resources/heat-stress-at-work-india">Heat stress</a>, first aid awareness, PPE, manual handling and ergonomics,
+            industrial hygiene, induction, 5S, POSH, ISPS and construction safety.
+          </p>
+        </section>
+
+        <section className="stl-block" id="how-we-work">
+          <h2>How we work</h2>
+          <ul>
+            <li><strong>Plan:</strong> who&apos;s at risk, what&apos;s gone wrong before and what the law asks of you.</li>
+            <li><strong>Prepare:</strong> with your own photos and permits.</li>
+            <li><strong>Train:</strong> in the classroom, on the floor or both.</li>
+            <li><strong>Assess, if you need it:</strong> a short test and an observed task, with results in a separate report.</li>
+            <li><strong>Evaluate:</strong> feedback on the day and, if you agree, a visit 30 to 90 days later to see what stuck.</li>
           </ul>
+          <p>Certificates record participation only. Some courses are delivered by InSafety&apos;s associate trainers.</p>
         </section>
 
         <section className="stl-block" id="training-or-competence">
@@ -192,116 +356,6 @@ export default function SafetyTrainingLeadershipPage() {
           </p>
         </section>
 
-        <section className="stl-block" id="site-safety">
-          <h2>In-house industrial safety training</h2>
-          <p>
-            Practical sessions for shop floor teams, supervisors and contract workers. We build them around your
-            procedures and equipment, so people recognise their own work.
-          </p>
-          <p>
-            <strong>Site and work hazards:</strong> permit to work (PTW), confined space entry, hot work, lockout and
-            tagout (LOTO) for controlling hazardous energy, safe isolation, and machine guarding and interlocks. Work at height has its own section below.
-          </p>
-          <p>
-            <strong>Electrical safety training:</strong> On-site electrical safety training for plant and maintenance
-            staff working around panels and cables: shock, arc flash, LOTO, isolation, proving dead, and emergency
-            response. It does not make anyone a licensed electrician.
-          </p>
-          <p>
-            Read our guide to <a href="/resources/confined-space-entry-training">confined space entry training in India</a>.
-          </p>
-          <p>
-            <strong>People and systems:</strong> hazard identification and job safety analysis for supervisors, incident
-            investigation and root cause analysis, contractor and contract worker safety, toolbox talks and supervisor
-            skills, safety committee orientation, and behaviour based safety (BBS).
-          </p>
-          <p>
-            <strong>Health and handling:</strong> chemical handling, GHS and safety data sheets, manual handling and
-            ergonomics, PPE, heat stress and first aid awareness. Read our guide to{" "}
-            <a href="/resources/heat-stress-at-work-india">heat stress at work in India</a>.
-          </p>
-          <p>
-            <strong>Emergencies:</strong> emergency response, fire safety and dangerous goods awareness.
-          </p>
-          <p>
-            Training sticks best when it&apos;s paired with a ground-level check of how work is actually done. See our{" "}
-            <a href="/safety-audits-management-systems">safety audits and management systems</a>.
-          </p>
-        </section>
-
-        <section className="stl-block" id="operators">
-          <h2>Forklift and crane operator training</h2>
-          <p>
-            For operators of material handling equipment (MHE) and container handling equipment (CHE) in warehouses,
-            factories, ports and container freight stations. Classroom first, then a practical assessment at your site
-            where we agree it.
-          </p>
-          <p>
-            <strong>Forklift &amp; MHE operator safety training:</strong> On-site initial and refresher training for plant
-            and warehouse operators: pre-shift checks, load and mast stability, pedestrians, ramps, reversing, parking,
-            and battery or LPG handling.
-          </p>
-          <p>
-            We cover forklifts, EOT cranes and mobile cranes. Rigging, slinging and signalling are covered for the
-            people who work around them.
-          </p>
-          <p>
-            Our certificate records initial or refresher training, and the assessment where we carry one out,
-            against OEM, Indian and international standards. It
-            isn&apos;t a statutory competent person certificate.
-          </p>
-          <p>
-            For vehicle and pedestrian separation across a whole site, see our{" "}
-            <a href="/workplace-transport-fleet-safety">workplace transport and fleet safety</a> work.
-          </p>
-        </section>
-
-        <section className="stl-block" id="driving">
-          <h2>Defensive driving training</h2>
-          <p>
-            For company car, light commercial and heavy vehicle drivers. We can also train your own trainers, so the
-            skill stays in the company, and we run sessions in Hindi and Marathi.
-          </p>
-          <p>
-            Chandarsingh has taught defensive driving since 2001. We teach from Smith System principles. We aren&apos;t
-            a Smith System licensee.
-          </p>
-          <p>
-            Read our guide to{" "}
-            <a href="/resources/defensive-driving-training">defensive driving training for industrial fleets</a>.
-          </p>
-        </section>
-
-        <section className="stl-block" id="drills">
-          <h2>Emergency drill facilitation</h2>
-          <p>
-            We help you plan, run and review mock drills: fire, evacuation, chemical spill, or whatever your emergency
-            plan covers. Your emergency response team gets practical sessions too. Afterwards you get a plain account
-            of what worked and what didn&apos;t.
-          </p>
-          <p>
-            A drill tests a plan. If you don&apos;t have one yet, our{" "}
-            <a href="/major-hazard-risk-studies">major hazard and risk studies</a> page covers on-site emergency
-            plans.
-          </p>
-          <p>
-            Read our guide to <a href="/resources/fire-safety-training">fire safety training in India</a>.
-          </p>
-        </section>
-
-        <section className="stl-block" id="height">
-          <h2>Work at height (WAH) and rescue</h2>
-          <p>
-            Training for people who work above ground: fall protection, ladders, scaffold and mobile elevated work
-            platform awareness, harness use and suspension trauma awareness. Then rescue planning, so a fall
-            doesn&apos;t turn into a second emergency while someone hangs in a harness.
-          </p>
-          <p>This isn&apos;t IRATA rope access technician training.</p>
-          <p>
-            Read our guide to <a href="/resources/work-at-height-training">work at height training in India</a>.
-          </p>
-        </section>
-
         <section className="stl-block" id="culture">
           <h2>Safety culture transformation</h2>
           <p>
@@ -319,7 +373,7 @@ export default function SafetyTrainingLeadershipPage() {
         </section>
 
         <section className="stl-block" id="leadership">
-          <h2>Safety leadership</h2>
+          <h2>Safety leadership on the floor</h2>
           <p>
             For CxOs, plant heads and line managers. The core tool is the gemba walk: leaders go to where the work
             happens, watch, ask, listen and act on what they learn.
@@ -379,31 +433,18 @@ export default function SafetyTrainingLeadershipPage() {
 
         <section className="stl-block">
           <h2>Common questions</h2>
-          <h3>Do you come to our site?</h3>
-          <p>Yes, anywhere in India.</p>
-          <h3>Which languages?</h3>
-          <p>English, Hindi and Marathi, mixed within one session if the group needs it.</p>
-          <h3>Are these open-enrolment courses?</h3>
-          <p>No. These are in-house sessions for your people.</p>
-          <h3>Do you assess people as well as teach them?</h3>
-          <p>
-            Yes. We can add a practical assessment at your site, so you know who can do the job, not only who attended.
-          </p>
-          <h3>Can you tailor the content to our site?</h3>
-          <p>Yes. We use your procedures, equipment and incidents.</p>
+          {faqs.map(([q, a]) => (
+            <div key={q}>
+              <h3>{q}</h3>
+              <p>{a}</p>
+            </div>
+          ))}
         </section>
       </div>
 
-      <section className="stl-hero" style={{ paddingTop: "50px" }}>
-        <p>
-          Prefer email? Write to{" "}
-          <a className="stl-mail" href="mailto:chandarsingh@insafetyservices.com">
-            chandarsingh@insafetyservices.com
-          </a>{" "}
-          or call +91 90827 66847.
-        </p>
-        <CallToAction />
-      </section>
+      <div id="contact">
+        <ContactFooter />
+      </div>
     </div>
   );
 }

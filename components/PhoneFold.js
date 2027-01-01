@@ -6,7 +6,7 @@ export default function PhoneFold() {
   useEffect(() => {
     if (!window.matchMedia("(max-width: 600px)").matches) return;
     const parts = [...document.querySelectorAll("main#home > section[id]")].filter(
-      (s) => !s.matches(".hero-section, #vision-mission, #about-us, #risk-calculator, #faq, #resources")
+      (s) => !s.matches(".hero-section, #vision-mission, #about-us, #faq, #resources")
     );
     const buttons = new Map();
     const set = (s, folded) => {
