@@ -101,7 +101,7 @@ export default function sitemap() {
     },
     {
       url: `${baseUrl}/resources/work-at-height-training`,
-      lastModified: "2026-12-27",
+      lastModified: "2027-01-01",
     },
     {
       url: `${baseUrl}/resources/defensive-driving-training`,

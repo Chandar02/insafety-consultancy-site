@@ -140,6 +140,7 @@ export default function WorkAtHeightArticle() {
 <p>People want one number. I can&rsquo;t give you an honest one.</p>
 <p>The old Factories Act, in Section 32(c), named no height at all. If you were likely to fall, you had to be protected. Construction rules give different figures for different things. In Maharashtra, for example, Rule 109(b) says a runway or ramp more than 3 m up needs a guardrail at least 1 m high on its open sides.</p>
 <p>Maharashtra factories do have a figure to work to. <a href="https://mahadish.in/media/post_image/Circular-15-2020.pdf">DISH Circular 15 of 2020</a> says that in general, fall protection is required for any height change of 4 feet or more. That&rsquo;s about 1.2 m. The circular calls its measures suggested while directing factories to follow them, so it isn&rsquo;t a rule under the Factories Rules. I still wouldn&rsquo;t start a factory permit any higher.</p>
+<p>Got people working above this height? See our <a href="/safety-training-leadership#height">work at height training</a>.</p>
 <p>Plenty of companies elsewhere start at 1.8 m, close to the US OSHA construction figure of 6 feet. Call that a company rule. A 1.5 m fall onto rebar can still kill, so look at what&rsquo;s underneath.</p>
 <h2>Diagnose first (80%), then prescribe (20%)</h2>
 <p>Training can&rsquo;t repair bad access or conjure up an anchor. Spend 80% of your effort understanding the job and the site. The other 20%, the training and the kit, gets much easier to choose and to enforce.</p>
@@ -241,7 +242,7 @@ export default function WorkAtHeightArticle() {
 <p>Not under the Acts and Rules cited in this article. It can still be required. The steel industry standard for chimney work, IPSS 1-11-036-20, calls for IRATA certified rope access personnel, and clients may write it into contracts.</p>
 <h2>Want your height work looked at?</h2>
 <p>Start with your own roofs, racks and scaffolds. At InSafety Services we diagnose the site first, then build the training around what we find.</p>
-<p>Have a look at our <a href="/safety-training-leadership">safety training programmes</a> and <a href="/safety-audits-management-systems">safety audits</a>, or <a href="#contact">ask for a site review</a>.</p>
+<p>Have a look at our <a href="/safety-training-leadership#height">safety training programmes</a> and <a href="/safety-audits-management-systems">safety audits</a>, or <a href="#contact">ask for a site review</a>.</p>
 <p><em>This article is general guidance, current to December 2026. It isn&rsquo;t legal advice. Check the notified text for your site.</em></p>
       <BackToResources />
 </article>
