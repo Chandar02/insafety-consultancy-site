@@ -370,6 +370,9 @@ export default function SafetyTrainingLeadershipPage() {
             one tool, not the whole answer.
           </p>
           <p>Chandarsingh learned much of this working in global shipping and logistics.</p>
+          <p>
+            Read our guide to <a href="/resources/safety-culture-transformation">safety culture transformation</a>.
+          </p>
         </section>
 
         <section className="stl-block" id="leadership">
